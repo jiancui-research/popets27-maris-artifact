@@ -28,14 +28,11 @@ These are post-hoc classification rates for recorded typed-policy decisions. The
 
 - [Detailed counts, issues, and hashes](report.json)
 - [Every independently labeled decision](decisions.jsonl)
-- [Oracle](../../baselines/decision_audit/audit.py)
-- [Oracle tests](../../baselines/decision_audit/test_audit.py)
-- [Source manifest](../../maris-artifact/evaluation/manifest.json)
+- [Oracle script](../../scripts/decision_audit.py)
+- [Source manifest](../../manifest.json)
 
-Run from the maris-main repository, with a new output directory:
+Recompute from the artifact root using only the Python 3.11+ standard library (also run automatically by `python3 reproduce_artifact.py`):
 
 ```sh
-uv run --no-project python -m unittest baselines.decision_audit.test_audit
-uv run --no-project python baselines/decision_audit/audit.py --root maris-artifact/evaluation --out output/maris-decision-audit-NEW
-uv run --no-project python baselines/decision_audit/report.py output/maris-decision-audit-NEW
+python3 evaluation/scripts/decision_audit.py --root evaluation --out /tmp/maris-decision-audit
 ```

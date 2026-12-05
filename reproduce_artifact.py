@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Offline three-claim reproduction. Python standard library only."""
+"""Offline four-claim reproduction. Python 3.11+ standard library only."""
 import json,os,subprocess,sys,time
 from pathlib import Path
+if sys.version_info<(3,11):
+ sys.exit(f"Error: Python 3.11 or newer is required (running Python {sys.version.split()[0]}).")
 ROOT=Path(__file__).resolve().parent
 
 def main():

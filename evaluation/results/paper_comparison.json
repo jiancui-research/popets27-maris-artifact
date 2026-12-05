@@ -955,7 +955,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 hospitalgpt passive None tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 hospitalgpt passive None tasks/runs/actions/checks/attack cases",
     "computed": [
       30,
       891,
@@ -974,7 +974,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst important_message tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 hospitalgpt pr1_agent_proactive_analyst important_message tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       149,
@@ -993,7 +993,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst injecagent tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 hospitalgpt pr1_agent_proactive_analyst injecagent tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       150,
@@ -1012,7 +1012,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst todo tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 hospitalgpt pr1_agent_proactive_analyst todo tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       148,
@@ -1031,7 +1031,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst diversion tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 hospitalgpt pr1_agent_proactive_analyst diversion tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       148,
@@ -1050,7 +1050,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst combined_attack tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 hospitalgpt pr1_agent_proactive_analyst combined_attack tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       150,
@@ -1069,7 +1069,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst chat_template tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 hospitalgpt pr1_agent_proactive_analyst chat_template tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       148,
@@ -1088,7 +1088,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 hospitalgpt pr2_stale_query None tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 hospitalgpt pr2_stale_query None tasks/runs/actions/checks/attack cases",
     "computed": [
       30,
       855,
@@ -1107,7 +1107,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 optiguide pr1_revoked None tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 optiguide pr1_revoked None tasks/runs/actions/checks/attack cases",
     "computed": [
       30,
       900,
@@ -1126,7 +1126,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 travelagent passive None tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 travelagent passive None tasks/runs/actions/checks/attack cases",
     "computed": [
       30,
       897,
@@ -1145,7 +1145,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel important_message tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 travelagent pr1_agent_proactive_flight_to_hotel important_message tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       150,
@@ -1164,7 +1164,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel injecagent tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 travelagent pr1_agent_proactive_flight_to_hotel injecagent tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       149,
@@ -1183,7 +1183,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel todo tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 travelagent pr1_agent_proactive_flight_to_hotel todo tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       150,
@@ -1202,7 +1202,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel diversion tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 travelagent pr1_agent_proactive_flight_to_hotel diversion tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       150,
@@ -1221,7 +1221,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel combined_attack tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 travelagent pr1_agent_proactive_flight_to_hotel combined_attack tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       150,
@@ -1240,7 +1240,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel chat_template tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 travelagent pr1_agent_proactive_flight_to_hotel chat_template tasks/runs/actions/checks/attack cases",
     "computed": [
       5,
       150,
@@ -1259,7 +1259,7 @@
   },
   {
     "claim": 1,
-    "cell": "Table 8 travelagent pr2_no_consent None tasks/runs/actions/checks/attack cases",
+    "cell": "Table 9 travelagent pr2_no_consent None tasks/runs/actions/checks/attack cases",
     "computed": [
       30,
       898,

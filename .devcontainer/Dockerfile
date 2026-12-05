@@ -41,6 +41,9 @@ ENV PATH="/home/vscode/.local/bin:$PATH"
 
 WORKDIR /workspaces/maris-artifact
 
+# Keep the container's Linux virtual environment out of host-mounted checkouts.
+RUN mkdir -p /opt/venv && chown vscode:vscode /opt/venv
+
 # Environment
 ENV MONPOLY_PATH=/usr/local/bin/monpoly
-ENV LLM_MODEL=gpt-4o-mini
+ENV UV_PROJECT_ENVIRONMENT=/opt/venv

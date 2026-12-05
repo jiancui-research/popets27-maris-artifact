@@ -19,7 +19,7 @@
       }
     }
   },
-  "postCreateCommand": "uv sync",
+  "postCreateCommand": "uv sync --frozen --all-extras",
   "remoteUser": "vscode",
   "workspaceFolder": "/workspaces/maris-artifact",
   "containerEnv": {

@@ -61,7 +61,7 @@ def run():
   check(3,suite+' validation/serialization/check/total ms; check count',vals,e['components'])
  counts={(r['suite'],r['scenario'],r['technique']):r for r in load('table8.json')['rows']}
  for key,expected in COUNTS.items():
-  r=counts[key];check(1,'Table 8 '+' '.join(str(k) for k in key)+' tasks/runs/actions/checks/attack cases',tuple(r[k] for k in ('tasks','runs','executed_actions','policy_checks','attack_cases')),expected)
+  r=counts[key];check(1,'Table 9 '+' '.join(str(k) for k in key)+' tasks/runs/actions/checks/attack cases',tuple(r[k] for k in ('tasks','runs','executed_actions','policy_checks','attack_cases')),expected)
  stress=load('stress_audit.json')
  for key,expected in STRESS.items():
   r=stress['by_suite_family'][key];check(4,'Stress '+key+' histories/permitted/blocked',(r['histories'],r['permitted'],r['blocked']),expected)

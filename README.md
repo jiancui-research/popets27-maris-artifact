@@ -12,10 +12,10 @@ Python 3.11+, standard library only: no API key, network, or installation. It ta
 
 | Claim | Paper | Evidence |
 |---|---|---|
-| C1 Effectiveness | Main results, scenario counts | 11,628 recorded agent runs |
-| C2 Baseline comparison | GuardAgent / ShieldAgent comparison | 759 turns × 10 repetitions |
-| C3 Overhead | Latency and token costs | Recorded timings and usage |
-| C4 Stress tests | 1,316 synthetic histories | Frozen run, also re-executable |
+| C1 Effectiveness | Table 1, §6.3, §6.6, Table 9 | 11,628 recorded agent runs + 2,400 NL-policy runs |
+| C2 Baseline comparison | Table 3, Table 11 | 759 turns × 10 repetitions + 173,967 Maris decisions |
+| C3 Overhead | Table 2, Fig. 7, Tables 6, 7, 12 | Recorded timings and usage |
+| C4 Stress tests | Table 10 | 1,316 synthetic histories (frozen + live re-executable) |
 
 ## Optional
 

@@ -1,4 +1,5 @@
-"""Paper-displayed values transcribed from the hashed 2026-11-14 source snapshot.
+"""Paper-displayed values verified against the accepted PoPETs 2027.2 camera-ready PDF
+(originally frozen from the hashed 2026-11-14 source snapshot).
 Numbers here are validation targets only, never scorer inputs.
 """
 MAIN={

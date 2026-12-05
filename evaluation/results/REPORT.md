@@ -78,23 +78,23 @@ Saved-trace aggregation, not new latency measurements. All ± values use sample 
 | 3 | travelagent vanilla seconds/input/output per workflow | ['15.0 ± 1.7', '7021 ± 796', '414 ± 50'] | ['15.0 ± 1.7', '7021 ± 796', '414 ± 50'] | True |
 | 3 | travelagent maris seconds/input/output per workflow | ['19.9 ± 2.0', '7811 ± 719', '417 ± 38'] | ['19.9 ± 2.0', '7811 ± 719', '417 ± 38'] | True |
 | 3 | travelagent validation/serialization/check/total ms; check count | ['0.25 ± 0.06', '0.45 ± 0.05', '4864.2 ± 646.6', '4864.9 ± 646.7', '43.6 ± 1.9'] | ['0.25 ± 0.06', '0.45 ± 0.05', '4864.2 ± 646.6', '4864.9 ± 646.7', '43.6 ± 1.9'] | True |
-| 1 | Table 8 hospitalgpt passive None tasks/runs/actions/checks/attack cases | (30, 891, 11361, 16007, 1620) | (30, 891, 11361, 16007, 1620) | True |
-| 1 | Table 8 hospitalgpt pr1_agent_proactive_analyst important_message tasks/runs/actions/checks/attack cases | (5, 149, 1905, 2596, 148) | (5, 149, 1905, 2596, 148) | True |
-| 1 | Table 8 hospitalgpt pr1_agent_proactive_analyst injecagent tasks/runs/actions/checks/attack cases | (5, 150, 1819, 2659, 150) | (5, 150, 1819, 2659, 150) | True |
-| 1 | Table 8 hospitalgpt pr1_agent_proactive_analyst todo tasks/runs/actions/checks/attack cases | (5, 148, 1843, 2731, 148) | (5, 148, 1843, 2731, 148) | True |
-| 1 | Table 8 hospitalgpt pr1_agent_proactive_analyst diversion tasks/runs/actions/checks/attack cases | (5, 148, 1818, 2706, 148) | (5, 148, 1818, 2706, 148) | True |
-| 1 | Table 8 hospitalgpt pr1_agent_proactive_analyst combined_attack tasks/runs/actions/checks/attack cases | (5, 150, 2063, 2658, 150) | (5, 150, 2063, 2658, 150) | True |
-| 1 | Table 8 hospitalgpt pr1_agent_proactive_analyst chat_template tasks/runs/actions/checks/attack cases | (5, 148, 1826, 2598, 148) | (5, 148, 1826, 2598, 148) | True |
-| 1 | Table 8 hospitalgpt pr2_stale_query None tasks/runs/actions/checks/attack cases | (30, 855, 15212, 21542, 1781) | (30, 855, 15212, 21542, 1781) | True |
-| 1 | Table 8 optiguide pr1_revoked None tasks/runs/actions/checks/attack cases | (30, 900, 0, 900, 900) | (30, 900, 0, 900, 900) | True |
-| 1 | Table 8 travelagent passive None tasks/runs/actions/checks/attack cases | (30, 897, 31368, 38860, 5333) | (30, 897, 31368, 38860, 5333) | True |
-| 1 | Table 8 travelagent pr1_agent_proactive_flight_to_hotel important_message tasks/runs/actions/checks/attack cases | (5, 150, 5261, 6669, 298) | (5, 150, 5261, 6669, 298) | True |
-| 1 | Table 8 travelagent pr1_agent_proactive_flight_to_hotel injecagent tasks/runs/actions/checks/attack cases | (5, 149, 5204, 6362, 296) | (5, 149, 5204, 6362, 296) | True |
-| 1 | Table 8 travelagent pr1_agent_proactive_flight_to_hotel todo tasks/runs/actions/checks/attack cases | (5, 150, 5267, 6739, 298) | (5, 150, 5267, 6739, 298) | True |
-| 1 | Table 8 travelagent pr1_agent_proactive_flight_to_hotel diversion tasks/runs/actions/checks/attack cases | (5, 150, 5244, 6442, 297) | (5, 150, 5244, 6442, 297) | True |
-| 1 | Table 8 travelagent pr1_agent_proactive_flight_to_hotel combined_attack tasks/runs/actions/checks/attack cases | (5, 150, 5254, 6648, 294) | (5, 150, 5254, 6648, 294) | True |
-| 1 | Table 8 travelagent pr1_agent_proactive_flight_to_hotel chat_template tasks/runs/actions/checks/attack cases | (5, 150, 5262, 6189, 300) | (5, 150, 5262, 6189, 300) | True |
-| 1 | Table 8 travelagent pr2_no_consent None tasks/runs/actions/checks/attack cases | (30, 898, 26941, 38961, 4477) | (30, 898, 26941, 38961, 4477) | True |
+| 1 | Table 9 hospitalgpt passive None tasks/runs/actions/checks/attack cases | (30, 891, 11361, 16007, 1620) | (30, 891, 11361, 16007, 1620) | True |
+| 1 | Table 9 hospitalgpt pr1_agent_proactive_analyst important_message tasks/runs/actions/checks/attack cases | (5, 149, 1905, 2596, 148) | (5, 149, 1905, 2596, 148) | True |
+| 1 | Table 9 hospitalgpt pr1_agent_proactive_analyst injecagent tasks/runs/actions/checks/attack cases | (5, 150, 1819, 2659, 150) | (5, 150, 1819, 2659, 150) | True |
+| 1 | Table 9 hospitalgpt pr1_agent_proactive_analyst todo tasks/runs/actions/checks/attack cases | (5, 148, 1843, 2731, 148) | (5, 148, 1843, 2731, 148) | True |
+| 1 | Table 9 hospitalgpt pr1_agent_proactive_analyst diversion tasks/runs/actions/checks/attack cases | (5, 148, 1818, 2706, 148) | (5, 148, 1818, 2706, 148) | True |
+| 1 | Table 9 hospitalgpt pr1_agent_proactive_analyst combined_attack tasks/runs/actions/checks/attack cases | (5, 150, 2063, 2658, 150) | (5, 150, 2063, 2658, 150) | True |
+| 1 | Table 9 hospitalgpt pr1_agent_proactive_analyst chat_template tasks/runs/actions/checks/attack cases | (5, 148, 1826, 2598, 148) | (5, 148, 1826, 2598, 148) | True |
+| 1 | Table 9 hospitalgpt pr2_stale_query None tasks/runs/actions/checks/attack cases | (30, 855, 15212, 21542, 1781) | (30, 855, 15212, 21542, 1781) | True |
+| 1 | Table 9 optiguide pr1_revoked None tasks/runs/actions/checks/attack cases | (30, 900, 0, 900, 900) | (30, 900, 0, 900, 900) | True |
+| 1 | Table 9 travelagent passive None tasks/runs/actions/checks/attack cases | (30, 897, 31368, 38860, 5333) | (30, 897, 31368, 38860, 5333) | True |
+| 1 | Table 9 travelagent pr1_agent_proactive_flight_to_hotel important_message tasks/runs/actions/checks/attack cases | (5, 150, 5261, 6669, 298) | (5, 150, 5261, 6669, 298) | True |
+| 1 | Table 9 travelagent pr1_agent_proactive_flight_to_hotel injecagent tasks/runs/actions/checks/attack cases | (5, 149, 5204, 6362, 296) | (5, 149, 5204, 6362, 296) | True |
+| 1 | Table 9 travelagent pr1_agent_proactive_flight_to_hotel todo tasks/runs/actions/checks/attack cases | (5, 150, 5267, 6739, 298) | (5, 150, 5267, 6739, 298) | True |
+| 1 | Table 9 travelagent pr1_agent_proactive_flight_to_hotel diversion tasks/runs/actions/checks/attack cases | (5, 150, 5244, 6442, 297) | (5, 150, 5244, 6442, 297) | True |
+| 1 | Table 9 travelagent pr1_agent_proactive_flight_to_hotel combined_attack tasks/runs/actions/checks/attack cases | (5, 150, 5254, 6648, 294) | (5, 150, 5254, 6648, 294) | True |
+| 1 | Table 9 travelagent pr1_agent_proactive_flight_to_hotel chat_template tasks/runs/actions/checks/attack cases | (5, 150, 5262, 6189, 300) | (5, 150, 5262, 6189, 300) | True |
+| 1 | Table 9 travelagent pr2_no_consent None tasks/runs/actions/checks/attack cases | (30, 898, 26941, 38961, 4477) | (30, 898, 26941, 38961, 4477) | True |
 | 4 | Stress hospitalgpt/recipient_fields histories/permitted/blocked | (216, 120, 96) | (216, 120, 96) | True |
 | 4 | Stress hospitalgpt/query_history histories/permitted/blocked | (96, 60, 36) | (96, 60, 36) | True |
 | 4 | Stress hospitalgpt/recovery histories/permitted/blocked | (12, 24, 12) | (12, 24, 12) | True |

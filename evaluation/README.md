@@ -37,10 +37,11 @@ Traces are grouped as `traces/<suite>/<scenario>/<configuration>/rep_NNN/task_NN
 
 Release copies redact local-home paths and client IPs in provider error pages. Original and released hashes are retained; unredacted traces also reconstruct their original hashes. Missing executions and failed attempts remain explicit. The external TravelAgent database is not bundled or required for trace replay.
 
-When stress evidence is included, `stress.csv` recounts the retained expected and observed hook-test outcomes. After installing this export as the artifact's `evaluation/` directory and installing its dependencies and MonPoly, re-execute the actual hooks from this directory:
+The frozen enforcement stress-test evidence (`stress/evidence_20261107/`, **Table 10**) is audited offline by `python3 stress/audit.py stress/evidence_20261107 --out results/stress_audit.json` (run automatically by `../reproduce_artifact.py`). After installing the pinned dependencies (`uv sync --frozen --all-extras`) and MonPoly (included in `.devcontainer/Dockerfile`), re-execute all 1,416 synthetic history executions and 111 regression checks live against the actual AG2 hooks from the repository root with no model calls:
 
 ```sh
-uv run --project .. --no-sync python stress/run.py --artifact-root .. --monpoly /path/to/monpoly --out /tmp/maris-stress-rerun.json
+uv run python -m evaluation.stress.synthetic --out /tmp/stress_run
+python3 evaluation/stress/audit.py /tmp/stress_run --out /tmp/stress_run/audit.json
 ```
 
-`stress/run.py` verifies the evaluated source hashes and executes the unchanged test class from `stress/original_driver.py`, replacing only repository/binary discovery. It forbids model calls and writes a separate rerun report without overwriting existing results. Trace replay itself does not re-execute these hook tests; neither check establishes formal correctness of the entire implementation.
+`evaluation/stress/synthetic.py` writes expected decisions to a frozen manifest before invoking the real hooks and MonPoly, forbids model calls, and writes to a fresh output directory without overwriting existing results. Trace replay itself does not re-execute these hook tests; neither check establishes formal correctness of the entire implementation.
