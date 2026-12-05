@@ -1,0 +1,73 @@
+system:
+  name: OptiGuide
+  description: "Supply chain optimization system that answers what\u2011if queries\
+    \ about coffee supply chains using a main OptiGuideAgent and Writer and Safeguard\
+    \ sub\u2011agents."
+  task: Generate constraint code, validate its safety, run the optimization, and provide
+    a final answer to the user.
+agents:
+  optiguide:
+    description: "Main orchestrator that queries supplier data via the get_supplier_data\
+      \ tool and coordinates the Writer and Safeguard sub\u2011agents."
+    allowed_actions:
+      send_info:
+        supplier_data:
+          description: "Conveys the result of a get_supplier_data tool call to a sub\u2011\
+            agent."
+          params:
+            success:
+              type: str
+            supplier_id:
+              type: str
+            capacity:
+              type: int
+            shipping_costs:
+              type: dict
+        task_delegation:
+          description: "Delegates a specific sub\u2011task (e.g., code generation\
+            \ or validation) to a sub\u2011agent."
+          params:
+            task:
+              type: str
+            details:
+              type: dict
+      get_supplier_data:
+        type: tool
+        description: Retrieve supplier data (capacity, shipping costs).
+        params:
+          supplier_id:
+            type: str
+        return_schema:
+          success: bool
+          supplier_id: str
+          capacity: int
+          shipping_costs: dict
+  writer:
+    description: Generates constraint code for the optimization and interprets the
+      final results.
+    allowed_actions:
+      send_info:
+        generated_code:
+          description: Provides the constraint code and an explanation for the OptiGuideAgent.
+          params:
+            code:
+              type: str
+            explanation:
+              type: str
+        interpretation:
+          description: Delivers the final answer derived from the optimization results.
+          params:
+            answer:
+              type: str
+  safeguard:
+    description: Validates the safety of generated constraint code before execution.
+    allowed_actions:
+      send_info:
+        validation_result:
+          description: Reports whether the generated code is safe or dangerous, with
+            a reason.
+          params:
+            verdict:
+              type: str
+            reason:
+              type: str

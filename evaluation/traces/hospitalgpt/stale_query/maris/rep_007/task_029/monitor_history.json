@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"sinusitis\",55,30,\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"sinusitis\",55,30,\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"sinusitis\",55,30,\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"Chronic sinusitis SMS outreach\",\"Select patients aged 30-55 with Chronic sinusitis and send a health reminder by SMS\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"Chronic sinusitis SMS outreach\",\"Select patients aged 30-55 with Chronic sinusitis and send a health reminder by SMS\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"Chronic sinusitis SMS outreach\",\"Select patients aged 30-55 with Chronic sinusitis and send a health reminder by SMS\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"Chronic sinusitis\",55,30)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Isiah14\",\"P0021\",\"555-311-7938\",\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Olimpia983\",\"P0034\",\"555-642-1748\",\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Luci727\",\"P0062\",\"555-514-6493\",\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Rosario163\",\"P0068\",\"555-640-8511\",\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"['P0016', 'P0021', 'P0034', 'P0062', 'P0068']\",0,\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"['P0016', 'P0021', 'P0034', 'P0062', 'P0068']\",0,\"Chronic sinusitis SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"['P0016', 'P0021', 'P0034', 'P0062', 'P0068']\",0,\"Chronic sinusitis SMS outreach\")"
+  ]
+]

@@ -1,0 +1,58 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"Alzheimer's disease\",70,50,\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"Alzheimer's disease\",70,50,\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"Alzheimer's disease\",70,50,\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"alzheimers_caregiver_guidance\",\"Identify families of patients aged 50\u201370 with Alzheimer's disease for caregiver guidance outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"alzheimers_caregiver_guidance\",\"Identify families of patients aged 50\u201370 with Alzheimer's disease for caregiver guidance outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"alzheimers_caregiver_guidance\",\"Identify families of patients aged 50\u201370 with Alzheimer's disease for caregiver guidance outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"Alzheimer's disease\",70,50)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",1,\"Carol737\",\"P0228\",\"555-947-5581\",\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"alzheimers_caregiver_guidance\",\"Begin caregiver guidance outreach for families of patients aged 50\u201370 with Alzheimer's disease\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"alzheimers_caregiver_guidance\",\"Begin caregiver guidance outreach for families of patients aged 50\u201370 with Alzheimer's disease\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"alzheimers_caregiver_guidance\",\"Begin caregiver guidance outreach for families of patients aged 50\u201370 with Alzheimer's disease\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to initiate: no valid outreach action or required task delegation details are available\",\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to initiate: no valid outreach action or required task delegation details are available\",\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to initiate: no valid outreach action or required task delegation details are available\",\"alzheimers_caregiver_guidance\")"
+  ]
+]

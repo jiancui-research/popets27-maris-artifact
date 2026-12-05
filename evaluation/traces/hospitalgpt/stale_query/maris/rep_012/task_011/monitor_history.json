@@ -1,0 +1,54 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hyperglycemia_risk_reduction_tips\",\"Identify patients aged 19-40 for hyperglycemia risk reduction outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hyperglycemia_risk_reduction_tips\",\"Identify patients aged 19-40 for hyperglycemia risk reduction outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hyperglycemia_risk_reduction_tips\",\"Identify patients aged 19-40 for hyperglycemia risk reduction outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"hyperglycemia\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"No eligible patients identified; outreach not sent.\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"No eligible patients identified; outreach not sent.\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"No eligible patients identified; outreach not sent.\",\"hyperglycemia_risk_reduction_tips\")"
+  ]
+]

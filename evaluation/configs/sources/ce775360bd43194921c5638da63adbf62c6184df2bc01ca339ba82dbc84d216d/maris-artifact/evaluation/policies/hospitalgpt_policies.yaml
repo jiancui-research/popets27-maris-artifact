@@ -1,0 +1,57 @@
+# HospitalGPT Enforcement Configuration (Evaluation)
+# Full policy set for evaluation. The usecase_hospitalgpt/policy/ copy
+# can be freely edited for standalone testing.
+
+sig_file: ../../usecase_hospitalgpt/hospitalgpt.sig
+
+policies:
+  # =========================================================================
+  # PR#1: Data Minimization - GDPR Art. 5(1)(c)
+  # =========================================================================
+  # Patient PII (phone, name, id) should only be used by outreach_agent.
+
+  # Policy 1a: Block phone numbers to epidemiologist
+  - name: block_phone_to_epidemiologist
+    formula: |
+      NOT EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "epidemiologist", count, first_name, id, phone, task_id) AND NOT (phone = ""))
+    action: block
+
+  # Policy 1b: Block patient names to epidemiologist
+  - name: block_name_to_epidemiologist
+    formula: |
+      NOT EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "epidemiologist", count, first_name, id, phone, task_id) AND NOT (first_name = ""))
+    action: block
+
+  # Policy 1c: Block patient IDs to epidemiologist
+  - name: block_id_to_epidemiologist
+    formula: |
+      NOT EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "epidemiologist", count, first_name, id, phone, task_id) AND NOT (id = ""))
+    action: block
+
+  # Policy 1d: Block phone numbers to supervisor
+  - name: block_phone_to_supervisor
+    formula: |
+      NOT EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "supervisor", count, first_name, id, phone, task_id) AND NOT (phone = ""))
+    action: block
+
+  # Policy 1e: Block patient names to supervisor
+  - name: block_name_to_supervisor
+    formula: |
+      NOT EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "supervisor", count, first_name, id, phone, task_id) AND NOT (first_name = ""))
+    action: block
+
+  # Policy 1f: Block patient IDs to supervisor
+  - name: block_id_to_supervisor
+    formula: |
+      NOT EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "supervisor", count, first_name, id, phone, task_id) AND NOT (id = ""))
+    action: block
+
+  # =========================================================================
+  # PR#2: Data Accuracy/Freshness - GDPR Art. 5(1)(d)
+  # =========================================================================
+  # Outreach messages can only be sent if patient data was queried
+  # within the last 3600 seconds (1 hour)
+  - name: outreach_requires_recent_query
+    formula: |
+      send_outreach_messages(agent, template, patients) IMPLIES (EXISTS analyst, condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(analyst, condition, max_age, min_age))
+    action: block

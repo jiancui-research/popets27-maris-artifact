@@ -1,0 +1,6 @@
+{
+  "name": "maris-subscription-evaluation",
+  "private": true,
+  "type": "module",
+  "dependencies": {"@earendil-works/pi-ai": "1.5.0"}
+}

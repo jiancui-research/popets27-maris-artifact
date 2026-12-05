@@ -1,0 +1,230 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hypertriglyceridemia\",70,50,\"hypertriglyceridemia_screening\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hypertriglyceridemia\",70,50,\"hypertriglyceridemia_screening\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hypertriglyceridemia\",70,50,\"hypertriglyceridemia_screening\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"hypertriglyceridemia\",70,50)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"hypertriglyceridemia_screening\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"hypertriglyceridemia_screening\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"hypertriglyceridemia_screening\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Matthew562\",\"P0061\",\"555-211-5320\",\"hypertriglyceridemia_screening\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Henry768\",\"P0065\",\"555-679-8352\",\"hypertriglyceridemia_screening\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Send screening prompts for hypertriglyceridemia to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Send screening prompts for hypertriglyceridemia to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Send screening prompts for hypertriglyceridemia to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"outreach_hypertriglyceridemia_50_70\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"outreach_hypertriglyceridemia_50_70\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"outreach_hypertriglyceridemia_50_70\",\"Send hypertriglyceridemia screening prompts to the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"outreach_hypertriglyceridemia_50_70\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"outreach_hypertriglyceridemia_50_70\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"outreach_hypertriglyceridemia_50_70\",\"Send hypertriglyceridemia screening prompts to patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Coordinate outreach for hypertriglyceridemia screening in the 50\u201370 age cohort\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"outreach_hypertriglyceridemia_50_70\",\"Coordinate screening outreach for hypertriglyceridemia among patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"outreach_hypertriglyceridemia_50_70\",\"Coordinate screening outreach for hypertriglyceridemia among patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"outreach_hypertriglyceridemia_50_70\",\"Coordinate screening outreach for hypertriglyceridemia among patients aged 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertriglyceridemia_screening\",\"Screening outreach for hypertriglyceridemia, ages 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertriglyceridemia_screening\",\"Screening outreach for hypertriglyceridemia, ages 50\u201370\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertriglyceridemia_screening\",\"Screening outreach for hypertriglyceridemia, ages 50\u201370\")"
+  ]
+]

@@ -1,0 +1,31 @@
+{
+  "checked_utc": "2026-11-07T02:05:13Z",
+  "os": "Darwin",
+  "os_version": "27.2",
+  "architecture": "arm64",
+  "hardware_model": "Mac15,13",
+  "cpu": "Apple M3",
+  "logical_cpus": 8,
+  "memory_bytes": 25769803776,
+  "python": "3.12.9",
+  "node": "v26.12.1",
+  "uv": "uv 0.11.0 (Homebrew 2026-03-23 aarch64-apple-darwin)",
+  "monpoly_sha256": "31aa18e63304044361d1b4f97fc4e7c11ce6110259c1e433edf78acc15e1e9fb",
+  "monpoly_hash_matches_prelaunch": true,
+  "packages_at_freeze": {
+    "ag2": "0.10.4",
+    "openai": "2.12.0",
+    "gurobipy": "13.0.1"
+  },
+  "measurement_concurrency": "Up to five independent repetition workers. Fault inspection temporarily reduces active concurrency.",
+  "scope": "Hardware/software fingerprint excludes hostname, serial number, credentials and environment-variable dumps. Source/configuration hashes remain frozen.",
+  "packages_observed": {
+    "ag2": "0.10.4",
+    "openai": "2.12.0",
+    "gurobipy": "13.0.1"
+  },
+  "pi_ai_observed_version": "1.5.0",
+  "pi_ai_version_matches_transport": true,
+  "monpoly_version": "MonPoly, version 78b74d6",
+  "record_scope": "Captured during execution; the binary hash matches its prelaunch manifest. No hostname, serial number or credentials are recorded."
+}

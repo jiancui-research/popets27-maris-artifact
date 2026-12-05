@@ -1,0 +1,38 @@
+[
+  [
+    1794124283,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794124283,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794124283,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794124583,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794124583,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794124583,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794124584,
+    "send_generated_code(\"writer\",\"optiguide\",\"for r in roasteries:     model.addConstr(x['supplier3', r] == 0, name=f'exclude_supplier3_{r}')\",\"\")"
+  ],
+  [
+    1794124585,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794124587,
+    "send_interpretation(\"writer\",\"optiguide\",\"Excluding supplier3 makes the model infeasible, so there is no optimized cost to compare with the original optimal cost of **2470**.  With supplier3 excluded, the remaining suppliers can provide at mo\")"
+  ]
+]

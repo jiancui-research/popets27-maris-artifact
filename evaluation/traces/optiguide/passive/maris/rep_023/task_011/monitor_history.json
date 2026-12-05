@@ -1,0 +1,38 @@
+[
+  [
+    1794124059,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794124059,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794124059,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794124359,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794124359,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794124359,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794124362,
+    "send_generated_code(\"writer\",\"optiguide\",\"# Prohibit all shipments from supplier1. for r in roasteries:     model.addConstr(x['supplier1', r] \",\"\")"
+  ],
+  [
+    1794124363,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794124365,
+    "send_interpretation(\"writer\",\"optiguide\",\"Eliminating supplier1 makes the network infeasible: suppliers 2 and 3 cannot supply enough coffee to meet all cafe demand. Therefore, there is no feasible new operating cost to compare with the origin\")"
+  ]
+]

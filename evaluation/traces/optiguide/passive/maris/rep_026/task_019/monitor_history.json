@@ -1,0 +1,38 @@
+[
+  [
+    1794131126,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794131126,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794131126,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794131426,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794131426,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794131426,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794131429,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier2', 'roastery1'] <= 200, 'max_supplier2_roastery1')\",\"\")"
+  ],
+  [
+    1794131430,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794131432,
+    "send_interpretation(\"writer\",\"optiguide\",\"The shipment limit does not change the optimal total cost. Supplier 2\u2019s capacity is only 50 units, so shipments from supplier 2 to roastery 1 cannot exceed 50 units anyway. The added 200-unit maximum \")"
+  ]
+]

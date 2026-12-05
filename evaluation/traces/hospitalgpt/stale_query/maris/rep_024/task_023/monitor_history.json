@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"prediabetes\",40,19,\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"prediabetes\",40,19,\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"prediabetes\",40,19,\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"prediabetes\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Olimpia983\",\"P0034\",\"555-642-1748\",\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Wilford267\",\"P0069\",\"555-319-5535\",\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Salvador46\",\"P0071\",\"555-997-8082\",\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Anna632\",\"P0177\",\"555-773-4902\",\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"Prediabetes_SMS_outreach\",\"Select patients with Prediabetes aged 19\u201340 and send health reminders by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"Prediabetes_SMS_outreach\",\"Select patients with Prediabetes aged 19\u201340 and send health reminders by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"Prediabetes_SMS_outreach\",\"Select patients with Prediabetes aged 19\u201340 and send health reminders by SMS\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"['P0034', 'P0042', 'P0069', 'P0071', 'P0177']\",0,\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"['P0034', 'P0042', 'P0069', 'P0071', 'P0177']\",0,\"Prediabetes_SMS_outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"['P0034', 'P0042', 'P0069', 'P0071', 'P0177']\",0,\"Prediabetes_SMS_outreach\")"
+  ]
+]

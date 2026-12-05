@@ -1,0 +1,3 @@
+@1000 send_task_delegation("supervisor","outreach_agent","task_001","diabetes_outreach");
+@1010 send_outreach_messages("outreach_agent","Reminder: book your check-up","P0006,P0011,P0027");
+@1020

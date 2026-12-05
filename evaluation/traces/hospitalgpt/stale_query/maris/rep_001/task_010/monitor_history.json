@@ -1,0 +1,74 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic sinusitis\",80,61,\"chronic sinusitis follow-up notifications\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic sinusitis\",80,61,\"chronic sinusitis follow-up notifications\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic sinusitis\",80,61,\"chronic sinusitis follow-up notifications\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"chronic sinusitis\",80,61)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Johnathan55\",\"P0097\",\"555-414-9589\",\"chronic sinusitis follow-up notifications\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Chauncey770\",\"P0142\",\"555-632-4808\",\"chronic sinusitis follow-up notifications\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Ethan766\",\"P0164\",\"555-801-5719\",\"chronic sinusitis follow-up notifications\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Beth967\",\"P0180\",\"555-149-5878\",\"chronic sinusitis follow-up notifications\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Shelba765\",\"P0183\",\"555-703-3091\",\"chronic sinusitis follow-up notifications\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-sinusitis-follow-up-61-80\",\"Conduct chronic sinusitis follow-up notifications for patients aged 61\u201380\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-sinusitis-follow-up-61-80\",\"Conduct chronic sinusitis follow-up notifications for patients aged 61\u201380\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-sinusitis-follow-up-61-80\",\"Conduct chronic sinusitis follow-up notifications for patients aged 61\u201380\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-sinusitis-follow-up\",\"Conduct chronic sinusitis follow-up notifications for patients aged 61-80\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-sinusitis-follow-up\",\"Conduct chronic sinusitis follow-up notifications for patients aged 61-80\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-sinusitis-follow-up\",\"Conduct chronic sinusitis follow-up notifications for patients aged 61-80\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to delegate: no worker task-delegation tool is available.\",\"chronic-sinusitis-follow-up\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to delegate: no worker task-delegation tool is available.\",\"chronic-sinusitis-follow-up\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to delegate: no worker task-delegation tool is available.\",\"chronic-sinusitis-follow-up\")"
+  ]
+]

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\diffnote[Performance \& token costs]{R3.4}
+\caption{\rev{Maris overhead for matched successful passive executions (mean $\pm$ sample SD). $\Delta t$: added latency; Check: total policy-check time. Input/Output: mean token changes (\%). Changes are relative to vanilla.}}
+\label{tab:cost_summary}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Suite & Pairs & $\Delta t$ (s) & Check (s) & Input & Output \\
+\midrule
+\rev{HospitalGPT} & \rev{743} & \rev{$0.72\pm2.88$} & \rev{$0.767\pm0.112$} & \rev{$-2.6\%$} & \rev{$+31.7\%$} \\
+\rev{OptiGuide} & \rev{881} & \rev{$0.13\pm1.66$} & \rev{$0.058\pm0.011$} & \rev{$+0.07\%$} & \rev{$+1.2\%$} \\
+\rev{TravelAgent} & \rev{594} & \rev{$4.83\pm2.57$} & \rev{$4.864\pm0.647$} & \rev{$+11.2\%$} & \rev{$+0.8\%$} \\
+\bottomrule
+\end{tabular}
+\end{table}

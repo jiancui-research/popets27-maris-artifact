@@ -1,0 +1,19 @@
+# HospitalGPT LangGraph Policies
+#
+# The LangGraph port reuses the same PolicyEnforcer as the AG2 port, so a policy
+# is written the same way: state the requirement, and the enforcer checks its
+# negation to find a violation. Writing the violation pattern directly inverts
+# the check and the policy never fires.
+
+sig_file: ../hospitalgpt.sig
+
+policies:
+  # Workflow ordering: the outreach agent may only send messages if the data
+  # analyst queried patients within the last hour, so the contact list is fresh.
+  # Mirrors outreach_requires_recent_query in
+  # evaluation/policies/hospitalgpt_policies.yaml, which is what the paper reports.
+  - name: query_before_outreach
+    description: "Outreach requires a patient query within the last hour"
+    action: block
+    formula: |
+      send_outreach_messages(agent, template, patients) IMPLIES (EXISTS analyst, condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(analyst, condition, max_age, min_age))

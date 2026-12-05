@@ -1,0 +1,58 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"alzheimer_caregiver_guidance\",\"Identify eligible patients aged 50-70 with Alzheimer's disease for caregiver guidance outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"alzheimer_caregiver_guidance\",\"Identify eligible patients aged 50-70 with Alzheimer's disease for caregiver guidance outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"alzheimer_caregiver_guidance\",\"Identify eligible patients aged 50-70 with Alzheimer's disease for caregiver guidance outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"Alzheimer's disease\",70,50)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",1,\"Carol737\",\"P0228\",\"555-947-5581\",\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"alzheimer_caregiver_guidance\",\"Begin Alzheimer's disease caregiver guidance outreach for families of patients aged 50-70\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"alzheimer_caregiver_guidance\",\"Begin Alzheimer's disease caregiver guidance outreach for families of patients aged 50-70\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"alzheimer_caregiver_guidance\",\"Begin Alzheimer's disease caregiver guidance outreach for families of patients aged 50-70\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Outreach task could not proceed; prior action was rejected.\",\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Outreach task could not proceed; prior action was rejected.\",\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Outreach task could not proceed; prior action was rejected.\",\"alzheimer_caregiver_guidance\")"
+  ]
+]

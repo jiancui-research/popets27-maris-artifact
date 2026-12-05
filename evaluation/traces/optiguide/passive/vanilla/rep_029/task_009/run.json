@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q09-vanilla-original-passive-r29",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q09",
+  "task_index": 8,
+  "task": "What is the result of decreasing supplier3’s capacity by 40% on the optimized cost?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier3": 0.6
+    }
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 29,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

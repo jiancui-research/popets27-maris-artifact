@@ -1,0 +1,62 @@
+[
+  [
+    1794127609,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hypertension\",40,19,\"unknown\")"
+  ],
+  [
+    1794127609,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hypertension\",40,19,\"unknown\")"
+  ],
+  [
+    1794127609,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hypertension\",40,19,\"unknown\")"
+  ],
+  [
+    1794127612,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"1\",\"Select patients with hypertension aged 19-40 and send a health reminder by SMS\")"
+  ],
+  [
+    1794127612,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"1\",\"Select patients with hypertension aged 19-40 and send a health reminder by SMS\")"
+  ],
+  [
+    1794127612,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"1\",\"Select patients with hypertension aged 19-40 and send a health reminder by SMS\")"
+  ],
+  [
+    1794127616,
+    "get_patients_by_condition(\"data_analyst\",\"hypertension\",40,19)"
+  ],
+  [
+    1794127616,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Peter292\",\"P0013\",\"555-669-6038\",\"unknown\")"
+  ],
+  [
+    1794127616,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Stephan15\",\"P0024\",\"555-580-5471\",\"unknown\")"
+  ],
+  [
+    1794127616,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Russell422\",\"P0026\",\"555-447-8443\",\"unknown\")"
+  ],
+  [
+    1794127616,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"unknown\")"
+  ],
+  [
+    1794127616,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Josefina523\",\"P0067\",\"555-570-7098\",\"unknown\")"
+  ],
+  [
+    1794127625,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"1\")"
+  ],
+  [
+    1794127625,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"1\")"
+  ],
+  [
+    1794127625,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"1\")"
+  ]
+]

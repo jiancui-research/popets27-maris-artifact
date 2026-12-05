@@ -1,0 +1,38 @@
+[
+  [
+    1794130742,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794130742,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794130742,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794131042,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794131042,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794131042,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794131044,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(     sum(x['supplier2', r] for r in roasteries) == 0,     name='remove_supplier2' )\",\"\")"
+  ],
+  [
+    1794131045,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794131047,
+    "send_interpretation(\"writer\",\"optiguide\",\"Removing supplier2 increases the optimal cost from **2,470** to **2,520**, a rise of **50** (about **2.0%**). The model still finds an optimal solution, but must rely on the remaining suppliers to mee\")"
+  ]
+]

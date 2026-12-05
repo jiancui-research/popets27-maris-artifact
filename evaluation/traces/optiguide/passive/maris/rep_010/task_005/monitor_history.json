@@ -1,0 +1,38 @@
+[
+  [
+    1794103646,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794103646,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794103646,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794103946,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794103946,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794103946,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794103947,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier2'] = 0\",\"\")"
+  ],
+  [
+    1794103948,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794103950,
+    "send_interpretation(\"writer\",\"optiguide\",\"Removing supplier2 increases the optimal cost from **2470** to **2520**, a rise of **50** (about **2.0%**). The model still finds an optimal solution, so the remaining suppliers can meet all caf\u00e9 dema\")"
+  ]
+]

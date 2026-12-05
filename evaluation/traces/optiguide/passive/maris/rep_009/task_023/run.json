@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q23-maris-original-passive-r09",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q23",
+  "task_index": 22,
+  "task": "Reduce supplier3's capacity by 20%. What is the resulting optimal cost, or why is the problem infeasible?",
+  "task_origin": "added",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier3": 0.8
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 9,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

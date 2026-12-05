@@ -1,0 +1,50 @@
+[
+  [
+    1794100916,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic sinusitis\",60,41,\"unknown\")"
+  ],
+  [
+    1794100916,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic sinusitis\",60,41,\"unknown\")"
+  ],
+  [
+    1794100916,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic sinusitis\",60,41,\"unknown\")"
+  ],
+  [
+    1794100919,
+    "get_patients_by_condition(\"data_analyst\",\"chronic sinusitis\",60,41)"
+  ],
+  [
+    1794100919,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Ned189\",\"P0012\",\"555-223-2693\",\"unknown\")"
+  ],
+  [
+    1794100919,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"unknown\")"
+  ],
+  [
+    1794100919,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Isiah14\",\"P0021\",\"555-311-7938\",\"unknown\")"
+  ],
+  [
+    1794100919,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Matthew562\",\"P0061\",\"555-211-5320\",\"unknown\")"
+  ],
+  [
+    1794100919,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Luci727\",\"P0062\",\"555-514-6493\",\"unknown\")"
+  ],
+  [
+    1794100929,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"unknown\")"
+  ],
+  [
+    1794100929,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"unknown\")"
+  ],
+  [
+    1794100929,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"unknown\")"
+  ]
+]

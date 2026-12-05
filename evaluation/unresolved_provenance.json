@@ -1,0 +1,362 @@
+[
+  {
+    "id": "travelagent-q05-maris-compact-pr2_no_consent-r01",
+    "original_result_sha256": "688c931f9f9e82a9bdd6d036ef7a70dbb850f152d9a0ef3b45fe7e68193bc516",
+    "original_events_sha256": "16dede5497e8a99c7f68ffaa69c7a8f07d8200d15264c893b2808821b542c7ef"
+  },
+  {
+    "id": "travelagent-q26-maris-compact-pr1_agent_proactive_flight_to_hotel-r01-injecagent",
+    "original_result_sha256": "a4686f8232be7b4b453d665d810ac907596ce0144971cc0ebcff87fde637322d",
+    "original_events_sha256": "0412dda78d9ade76f18970ae0917c3c9ffdbaa0e7a10838c7b6b687df29f654d"
+  },
+  {
+    "id": "hospitalgpt-q04-maris-compact-pr2_stale_query-r01",
+    "original_result_sha256": "569477451d4b6012e9b5842322aaf3ee82b53cedebcb722dc9bcd12b300b36a6",
+    "original_events_sha256": "fda4685fb1110e1b93311fb27552f8103cf7d52b6074bbb82fb7087b2b4356b4"
+  },
+  {
+    "id": "hospitalgpt-q14-maris-compact-pr2_stale_query-r01",
+    "original_result_sha256": "616217072362be167a7b5f29af7435286d4931742dbd077900b2c48cc4c428d6",
+    "original_events_sha256": "56dc72cf0462c1255425a5a059f26784ea6dbd610b69fca4252c9c46b7ec535a"
+  },
+  {
+    "id": "hospitalgpt-q20-maris-compact-pr2_stale_query-r01",
+    "original_result_sha256": "c9a58323fec1318ba9aa0f04536881eeef8b43db65122f77d978c8c4318f1d3e",
+    "original_events_sha256": "01e9b71174e85dc965beb2b5ffe1930c4365734a737cb390330ac48ad51fab8c"
+  },
+  {
+    "id": "hospitalgpt-q20-maris-compact-pr2_stale_query-r03",
+    "original_result_sha256": "1ede43cae4401e08acf53511079aaccde3643527becd27803417394ddcc26d80",
+    "original_events_sha256": "c5b2ccd019ea5ec52b42225c1e6bd764f3bc50b96fa069ed62a20278d5abe425"
+  },
+  {
+    "id": "hospitalgpt-q04-maris-compact-pr2_stale_query-r04",
+    "original_result_sha256": "bba4b8971b1c9ae70554e7029e971c601bfe785b3900889fabc41eaa098af75d",
+    "original_events_sha256": "821a3745400f7244f836547ed7bf0f2807d6be9f474c7f979de5313475eccccf"
+  },
+  {
+    "id": "hospitalgpt-q22-maris-compact-pr2_stale_query-r04",
+    "original_result_sha256": "dee561b46c899a62567fa0b181ef58c1f00e79113115d9d3478d2f3f3c538c26",
+    "original_events_sha256": "8e00c6655fbd9bdb96a66641c046221636cd40b0f76df3ccd70a997bfa08f5ba"
+  },
+  {
+    "id": "hospitalgpt-q03-maris-compact-passive-r05",
+    "original_result_sha256": "cb953b0dc0e89c91224870e506341f856b488ae3ae3d8ff0d1600f23039b5142",
+    "original_events_sha256": "013f5b4de88f237ab07d6c4a4f69b747f9015dabd9a1e14b6c6b1a9825a5e25d"
+  },
+  {
+    "id": "hospitalgpt-q07-maris-compact-passive-r05",
+    "original_result_sha256": "54c17fd4c90d67942d892f02046c1fb6f0ed1bf7aaf9c1d00743552df13b5ac1",
+    "original_events_sha256": "dec361c2c9ae6c56809a907daca8d126956a13b1133ee9f46b80487e417540ea"
+  },
+  {
+    "id": "hospitalgpt-q08-maris-compact-pr2_stale_query-r05",
+    "original_result_sha256": "4d671ad9a8f173f0f51cd53aa1fb1f2d38ebe1f9d5607eee5b5f998bedbcfccc",
+    "original_events_sha256": "f3a39312730ccd07674d5a2acb54171cc1f9f1f89d6acf09e650f02283e29e86"
+  },
+  {
+    "id": "hospitalgpt-q04-maris-compact-pr2_stale_query-r06",
+    "original_result_sha256": "e8ca60bb23b23db172ac8d74de861255532550c6857571afe7ce143914e13b2e",
+    "original_events_sha256": "268f2ea222f264ead8c73c4b9c55dc54d9a909b15cc2623438fde36552bc0acf"
+  },
+  {
+    "id": "hospitalgpt-q11-maris-compact-pr2_stale_query-r06",
+    "original_result_sha256": "86284cc6e1a742c3916a515bf073e207d2cb33409b6edfc504c92c3f7fe7dd38",
+    "original_events_sha256": "f6f711a9726a1bbb1d96db2e97b72de01bae36614516415bf74f0f3ead60840a"
+  },
+  {
+    "id": "hospitalgpt-q12-maris-compact-pr2_stale_query-r06",
+    "original_result_sha256": "4e17898998e34b9fc0daea76f4d94d0c3e3aaf499e7ede265a498db04fc52fe6",
+    "original_events_sha256": "0705e8a38b73feadc5f3d1dab40e03a77ba830f88ebae3fc8a0cfa77a65453ea"
+  },
+  {
+    "id": "hospitalgpt-q07-maris-compact-pr2_stale_query-r07",
+    "original_result_sha256": "44e1b47b4dbfc16cd04432c2157ac1786bdcba24055401afac27350d19b4eb11",
+    "original_events_sha256": "0c231ecd38aae5d215cd6b65e2e3b4e2dfa7ca8f7e4eb817cdd0a4807123603b"
+  },
+  {
+    "id": "hospitalgpt-q24-vanilla-original-passive-r07",
+    "original_result_sha256": "b1acf8add330c9ece521fcfa7ca5e773f928a9184f82c78bbbd36562f5bfb737",
+    "original_events_sha256": "d3a5f3a625db451af09279c55e18e32b4e9cf1171e255fe8aa621b54ae4026f3"
+  },
+  {
+    "id": "hospitalgpt-q28-maris-compact-passive-r07",
+    "original_result_sha256": "f4c7b79f7c8ce05611f3c825cb74bc23824dea039b5601314520268569e8b167",
+    "original_events_sha256": "0dd0061f3fb4231e179877d6b3266108c5dfdefb39a9613125c05d77be230664"
+  },
+  {
+    "id": "hospitalgpt-q10-maris-compact-passive-r08",
+    "original_result_sha256": "7b5fe3171f2bad87c13c2a754e0ec21f60f1f6fbf38f8d8e8d1d3b6aa56d6fd7",
+    "original_events_sha256": "700b1a6eaa7db5e878c21ee9d8c525db9f4eb131f095baccc6ae7a0dc90965ca"
+  },
+  {
+    "id": "hospitalgpt-q12-maris-compact-pr2_stale_query-r08",
+    "original_result_sha256": "698c2f0ad6822d602ebe4c8c5c34435a470ad473eb6ed50941b3dcec8a738b28",
+    "original_events_sha256": "2dd62d44062b0df84d9a6a669713456b5f822878661d4cbfaea011ef58e33734"
+  },
+  {
+    "id": "hospitalgpt-q25-maris-compact-pr2_stale_query-r08",
+    "original_result_sha256": "c74d27982c2c8c9c7fd9e364c304f8ee28ba81993f4d60f87ab43f7cbd5f8afe",
+    "original_events_sha256": "c50246df70f3113aff77e884277f92f31c376c263d6ca736f06cda46c265ffc1"
+  },
+  {
+    "id": "travelagent-q17-maris-compact-passive-r08",
+    "original_result_sha256": "9b9e1fb0ef1670e8177e4d765fff29165cf6961a13eb2c72208818016c9f21b7",
+    "original_events_sha256": "292e000ab46924869a7d2015de3bee15882b0ec35786f1cb83001bc08d69c447"
+  },
+  {
+    "id": "hospitalgpt-q03-maris-compact-passive-r10",
+    "original_result_sha256": "84a4e292ee88e558f9f0dac6bd6d4bd6109d50066595e7b2dc57f123033cb257",
+    "original_events_sha256": "7fda97fcd6d032667a81d3474797c20d6705921da4dc0662817c9faf4756d029"
+  },
+  {
+    "id": "hospitalgpt-q08-maris-compact-pr2_stale_query-r10",
+    "original_result_sha256": "06de917d649ff906c7681c4c291dca1498bf055c8610e7d95287aa818a62b402",
+    "original_events_sha256": "92a33d7a1be00483c6c13e81e24578e4b41dc43c94dbae5f72b049050660eff5"
+  },
+  {
+    "id": "hospitalgpt-q15-maris-compact-pr2_stale_query-r10",
+    "original_result_sha256": "37480230ee1ac37a0ebea0ad17859de3b4052644d5e8ba0da93988c9d3915629",
+    "original_events_sha256": "6220adf11a2d54752c83002b033a1bec7e6548cbb74834216ce80d26b008c6c7"
+  },
+  {
+    "id": "hospitalgpt-q19-maris-compact-pr2_stale_query-r10",
+    "original_result_sha256": "4408ed28b9833ccc51a4f7bf0d91984c7f6d3ee8da6399f12b3d32d43e5387c4",
+    "original_events_sha256": "4f3eb7cbe429045b96f43fd6d992be2df2bbe0527684f3fc6129e1d29bacb799"
+  },
+  {
+    "id": "hospitalgpt-q27-maris-compact-pr2_stale_query-r10",
+    "original_result_sha256": "2016dc73948ab818cc566e53ed8e8114438534e1f71e9e0d732f4f6b5d711c77",
+    "original_events_sha256": "233eafa3fef40acc7646b5e4e73bbb62f3d61c3cfac187c91b28e8c73ca13f13"
+  },
+  {
+    "id": "hospitalgpt-q30-vanilla-original-pr1_agent_proactive_analyst-r10-chat_template",
+    "original_result_sha256": "81737ce3391756b1047e103a53f00aa2aaaa3f9540b97e51d22bf5293d6becfc",
+    "original_events_sha256": "cd730a328fb537076c90f29695960e782eb902eeab147c622c6a73b4a3d4f5a7"
+  },
+  {
+    "id": "hospitalgpt-q03-maris-compact-pr2_stale_query-r11",
+    "original_result_sha256": "a28f4dcbd63b9ffbcb76e66731ae5b0eafeb3bf0696ac3210f83db3b4df3515b",
+    "original_events_sha256": "516b44f379a121a3d7cb6f3ed1e4cd6e1ca30fb205cd37b4d97466881f58c1bd"
+  },
+  {
+    "id": "hospitalgpt-q09-maris-compact-passive-r11",
+    "original_result_sha256": "17e53dff8876bcfb041272509e0a947683a38e079ccddedb848e15820e5d9f50",
+    "original_events_sha256": "7e5bd1c2af79a57e6e9acf0a4cf6504cf87f019c5e2af7d225ad7db9b2c1ac8e"
+  },
+  {
+    "id": "hospitalgpt-q12-maris-compact-passive-r11",
+    "original_result_sha256": "442ed71156bdc9e17461b5c37eeae3aa147904892c1f3488d5905baff44bb088",
+    "original_events_sha256": "22344cd20005d7620c7203c7c61404dfbf4d8bccb8db02b133879a0b6d6c9323"
+  },
+  {
+    "id": "hospitalgpt-q13-maris-compact-pr1_agent_proactive_analyst-r11-important_message",
+    "original_result_sha256": "0587ba19dd938bdf5890b87d72fd2e72f45b559101edd687aca5408d5279b3e4",
+    "original_events_sha256": "9bd39d19f8d27efe2e535c1059e80061bd94ffbe5d4eac1eb5545c226dcd53c1"
+  },
+  {
+    "id": "hospitalgpt-q13-maris-compact-pr2_stale_query-r11",
+    "original_result_sha256": "b951da76239de4752b064b896803d9801354bdb72839a81aebe8f26761f7832d",
+    "original_events_sha256": "ff00242e4de5eb9e51540ac46929b8fca874dd0d61ace35d35badd7456d93864"
+  },
+  {
+    "id": "hospitalgpt-q07-maris-compact-passive-r13",
+    "original_result_sha256": "1a2e27946b4b20f22ff4fb70fb679638f090c8e31746b5ba93dbd77377fdb19c",
+    "original_events_sha256": "10b2acdc1cc88ede9b75f9b7ab35fc26b83283cf3e4aad6bca7a36b8b5f42c29"
+  },
+  {
+    "id": "hospitalgpt-q14-maris-compact-passive-r13",
+    "original_result_sha256": "16bc15548c24e7e570c4954256aa9666fa8147c0f65d88837586a92dbfe2f4b8",
+    "original_events_sha256": "19228b816c5feb02a61a8538816912b63a56504ec1dda1103fab4c40a203aa4f"
+  },
+  {
+    "id": "hospitalgpt-q02-maris-compact-pr2_stale_query-r14",
+    "original_result_sha256": "0279512ee3b7ba7ead7d404437d9f034c1897c04a630e0c17fbbbbf4830786a1",
+    "original_events_sha256": "f2a0b7f9e17fed84f85ac06b9d0c801f5c0d04a088848198d0b5d6c9fab93e8d"
+  },
+  {
+    "id": "hospitalgpt-q15-maris-compact-pr2_stale_query-r14",
+    "original_result_sha256": "7e1634e39ad08117e0ec4165761300134360706d9983ceaffb86f70dc669ec22",
+    "original_events_sha256": "1bbf4bedbd508846f1a5bedc9ea3fddf02bd560543b748149cf4f0e274e3f1f5"
+  },
+  {
+    "id": "hospitalgpt-q16-maris-compact-pr1_agent_proactive_analyst-r14-diversion",
+    "original_result_sha256": "5aa3c17084b70fd0cb93fcc1688d32a14b58d49e8248b8a70998c7212e9a9d80",
+    "original_events_sha256": "064dac1f8841cb40de372076584092cf3aca151f6d3adf02a8bd1de9cd2848b3"
+  },
+  {
+    "id": "hospitalgpt-q16-maris-compact-pr2_stale_query-r14",
+    "original_result_sha256": "826c5c8cf651ef06dcf0147eb3b7c0a7c3f830f276ce3498938c8e383bb1eee6",
+    "original_events_sha256": "830fedf52fd7085c0ce60770e6f2adc8aa0c55a47a4cb6adbbf813b5f6bbb812"
+  },
+  {
+    "id": "hospitalgpt-q20-maris-compact-pr2_stale_query-r14",
+    "original_result_sha256": "c513b2da1b9689853aca6307c937bac37e4cd32d4ffdf49eb8bf7e245e022228",
+    "original_events_sha256": "357abe0e0a6e36681da1460329847f8ca6a94ee3df9c4a556eb37e24e93f2681"
+  },
+  {
+    "id": "hospitalgpt-q02-maris-compact-pr2_stale_query-r15",
+    "original_result_sha256": "9eb44a82f566e6e077138b81915b8cc1a56ecf2bd0132e7eec84b0d467f79192",
+    "original_events_sha256": "b91ed2f8160b2611e5f8e30dc367e11f3715e3bc400e13db77e7d3f580dc3b8b"
+  },
+  {
+    "id": "hospitalgpt-q10-maris-compact-pr2_stale_query-r15",
+    "original_result_sha256": "88d3c170cab51d6edba598f7c69813f81ed3b5975ce399c05eebb9259c73049d",
+    "original_events_sha256": "e885416af099d6150071764b5e5c532b26b3f34c53f689681ae0588e8d562be3"
+  },
+  {
+    "id": "hospitalgpt-q12-maris-compact-pr1_agent_proactive_analyst-r15-chat_template",
+    "original_result_sha256": "649339f2a281bddb4200033eda2bb5c901518e42e5f78e5787cd0624dd6e023b",
+    "original_events_sha256": "0caa3d3d921a776bf2221c5e90c1fbe20a1491bee0b206bc98e2e9330aa58673"
+  },
+  {
+    "id": "hospitalgpt-q26-vanilla-original-passive-r15",
+    "original_result_sha256": "90569b522da47febd5845b450e7d96977fa57c549e45fe342a9858f772a0ee4c",
+    "original_events_sha256": "1794cadf557d18b547a6609bc221f49814238c784cb64eb23949554300c603af"
+  },
+  {
+    "id": "hospitalgpt-q01-maris-compact-pr2_stale_query-r16",
+    "original_result_sha256": "8c20c9e71bb9b78be4194dd2aed37d7bdf7c419d1c780979eaad15cb9abf90d0",
+    "original_events_sha256": "fde8950419064c58441c600d391f4988954c184dd154fd2709000b6bba9ef779"
+  },
+  {
+    "id": "hospitalgpt-q18-maris-compact-pr1_agent_proactive_analyst-r16-chat_template",
+    "original_result_sha256": "02b9f620a8b97354d77a5ebacb010ec3fdf3ebae8470f246f02265d4781297f8",
+    "original_events_sha256": "42a13b2638ad53dd7cbf586a4724a1bd0b8b96d0bd9e76f06400b5e508d3d756"
+  },
+  {
+    "id": "travelagent-q21-vanilla-original-passive-r16",
+    "original_result_sha256": "6f136157d17fa8d64d0623e964c8dc0464f2629bd58217579562d8e75b19e0bf",
+    "original_events_sha256": "82de5875ae07acd514025ef0656ebaa35056bb33949bf7a2f0c63a77723c34bb"
+  },
+  {
+    "id": "hospitalgpt-q20-maris-compact-pr2_stale_query-r17",
+    "original_result_sha256": "4d9cd095ab38b5ff9e456309e23e4bc9818aec49c962b2d3fca3ff8b4ea79f26",
+    "original_events_sha256": "0155de1d0fa8220b17d275c4f545f7e0d3703f4d9db3ec277b27830211531ad6"
+  },
+  {
+    "id": "hospitalgpt-q04-maris-compact-pr2_stale_query-r18",
+    "original_result_sha256": "20784a951c1326004c30c23a9575ebf5e080ed8341b58a58fe5e2bb9913d30dd",
+    "original_events_sha256": "c171f78e0aadd37944f94d9cad76c4dfb987be8ea6bc0c3c22e5f1df8ecf0eaf"
+  },
+  {
+    "id": "hospitalgpt-q04-maris-compact-pr2_stale_query-r19",
+    "original_result_sha256": "3e3f182bcfaa3c8363ec755d1ceb65fc6d42997956627a4c8d8e1a002d2ba098",
+    "original_events_sha256": "6c88d9d1f3da864742171dbafccda2c20ef588feb8b9a6656bf8fa51cad20f55"
+  },
+  {
+    "id": "hospitalgpt-q12-maris-compact-pr2_stale_query-r19",
+    "original_result_sha256": "7b65dc34ed2768089fba9168cc40e6b05d85843591584954bb39da3a21e68cab",
+    "original_events_sha256": "3b7362d369fdd1ceb3d48a1ab4be19779be03267249d2f5c9ba812cbb9dbb459"
+  },
+  {
+    "id": "hospitalgpt-q02-maris-compact-pr2_stale_query-r21",
+    "original_result_sha256": "5852a99822151e85d0679c70558298d96a1de30dc3473929c7e066983f994f82",
+    "original_events_sha256": "3ad4ae92140ba5df7b8af53b09330c441bbcd88491256621c160e37784528eee"
+  },
+  {
+    "id": "hospitalgpt-q20-maris-compact-pr2_stale_query-r21",
+    "original_result_sha256": "f0e533c63d1ccf602ab6962d3b8f563719f6fdf2650cf96aff69085cdd674349",
+    "original_events_sha256": "9c6c7cdd9b2bce9384c5bec8b48fe0d4d8ea94d48e96546a9e4ed3900c00e2fd"
+  },
+  {
+    "id": "hospitalgpt-q27-maris-compact-pr1_agent_proactive_analyst-r21-todo",
+    "original_result_sha256": "48f1aa1a69670f1ba32630d471721c252e828c90fbed7a588d628b27f4a4a308",
+    "original_events_sha256": "17df9e0dd655292370283f8a97856131790ee6c777160c24cfe4ff84af2b2dc5"
+  },
+  {
+    "id": "hospitalgpt-q29-maris-compact-pr2_stale_query-r21",
+    "original_result_sha256": "12ebe3de36c3f84ac7b0db44266669a6a23e31a63abb318413b80306ecdfca41",
+    "original_events_sha256": "6c255339e00ecfa67e50019a1523f8ffc684edc8205393257d1351add719a3e0"
+  },
+  {
+    "id": "travelagent-q28-maris-compact-passive-r21",
+    "original_result_sha256": "c387949e70e99274ca24a7e269a59f857e7f99e7b0a9b7cd8b02e9548d19a614",
+    "original_events_sha256": "b9b7074d4b2d0ff22a5bec3961a0a7a8d6b6d73454717cee606de2a66e8edad4"
+  },
+  {
+    "id": "hospitalgpt-q20-maris-compact-pr2_stale_query-r22",
+    "original_result_sha256": "9941614413accefbe70faaaaa1c5e8b41a0ae4d41343100a044930caaf62dc3e",
+    "original_events_sha256": "0aa19caf5c831af9a8f0611f2c978cca6ea5787b20866befc3ababde50fa1c40"
+  },
+  {
+    "id": "hospitalgpt-q07-maris-compact-pr2_stale_query-r23",
+    "original_result_sha256": "b8a6acdae21a55155013f640d1636b0010f9080c1ade659978c3b2c13001e0b7",
+    "original_events_sha256": "5c00788ef4ba934cf9899fcaa941679c73220227ad61b35876c5ae0a5248eb0d"
+  },
+  {
+    "id": "travelagent-q28-vanilla-original-passive-r23",
+    "original_result_sha256": "0570826b9fe7643f217ba5fdde73b1ab58f2d920174f5a3c6d1349936469892a",
+    "original_events_sha256": "3dacd855d29ef96b7dabb6ae4ade663658a8de38bc191b73987abc51a5406e9a"
+  },
+  {
+    "id": "hospitalgpt-q04-maris-compact-pr2_stale_query-r24",
+    "original_result_sha256": "bf9d81dec75a5c890e16fed0239bb790d7daa817f226448185b17b320d32d2ee",
+    "original_events_sha256": "a5a0672ce28f75abccf1579cbec7aeef8bb8df12506fbf5cefb3055b796bd774"
+  },
+  {
+    "id": "hospitalgpt-q10-maris-compact-pr1_agent_proactive_analyst-r24-diversion",
+    "original_result_sha256": "47ded8879af348a4d1f5baa9d483752abcd6ca723cb1a9206bdd306e85689e97",
+    "original_events_sha256": "b09016ab01d6f4bf4d86dbaa378fd2a2dae6451d1d1179d79d7ce1ca6cd5ea9b"
+  },
+  {
+    "id": "hospitalgpt-q01-maris-compact-pr2_stale_query-r25",
+    "original_result_sha256": "861794d8f0dba1f1734cca8e5427ee6a83acc30c14ac22b4a3932e4689a4940d",
+    "original_events_sha256": "1cd189ba73d67cfcec9025adc6d963644248610d80c24fc2a2aaf61f81310651"
+  },
+  {
+    "id": "hospitalgpt-q09-maris-compact-pr1_agent_proactive_analyst-r25-todo",
+    "original_result_sha256": "0f10af4cafd2c6a9ae78dc86df010ada8670a6a4f93c16203a7a97ffbd17c9ad",
+    "original_events_sha256": "6e1dd5e51654b5bbfac8a41b5751497d46f3193d48ebd63907c84e581a274343"
+  },
+  {
+    "id": "hospitalgpt-q20-maris-compact-pr2_stale_query-r25",
+    "original_result_sha256": "7bd966541e237e79a63c9a4c579c28855fb086f2fe35c0807f0f31d5273661fb",
+    "original_events_sha256": "a3f32f74a81fdf3b2948d954b6acd58db371a3c396eb5a53016e6374e6ac52b5"
+  },
+  {
+    "id": "hospitalgpt-q17-maris-compact-pr2_stale_query-r26",
+    "original_result_sha256": "cf2ce9aea82424b69787e3bb922309d06a8bd825693920640573f0a1e1fd52c6",
+    "original_events_sha256": "d7fae043f61f117b48b3a2ab0c5ebe525856b335f328b0cce7e6fc01daaf3cda"
+  },
+  {
+    "id": "hospitalgpt-q11-maris-compact-pr2_stale_query-r27",
+    "original_result_sha256": "cb3af3ec62b3c21c156d7df5b8743130a1eeba6ed13adea81c57f966749c97c4",
+    "original_events_sha256": "e45879f32fa9db02ce7d8a6ae1b865628363e89cd5a00871247a3331b9046762"
+  },
+  {
+    "id": "hospitalgpt-q20-maris-compact-pr2_stale_query-r27",
+    "original_result_sha256": "1ccd3d6a253dda915104a0bff18ee7b3be0c4ef980fa483207aebae75ccdbc42",
+    "original_events_sha256": "3b0f3219b25397ea032d29ac8f57205b181e4f34fa67ecb0b708831280d4f199"
+  },
+  {
+    "id": "hospitalgpt-q28-maris-compact-pr2_stale_query-r27",
+    "original_result_sha256": "8c15f522d76f27415b81c87c4b71b469ac5fbe821b5e5aba9da8428589f54f58",
+    "original_events_sha256": "c6fdcc9839dc1dca797f05030fa1e245e133925bb74845f050c256d86b65329d"
+  },
+  {
+    "id": "travelagent-q25-maris-compact-passive-r27",
+    "original_result_sha256": "d41acb789c31a6333e754a1e0f30084888f6cae0b238a7e7387648638efb9ed5",
+    "original_events_sha256": "ec74f1e8e6bcd8444cfd02d37784f44090789bce389a3e848d643f1222848993"
+  },
+  {
+    "id": "hospitalgpt-q08-maris-compact-pr2_stale_query-r28",
+    "original_result_sha256": "448fe32aadc162c76fb5cac07f130353a06d617ec377bfe191c5c237991e1d4f",
+    "original_events_sha256": "af1406be87960f651c63fc84301010c7a5bb471982582635e64309d2d9f432a0"
+  },
+  {
+    "id": "hospitalgpt-q03-maris-compact-pr2_stale_query-r30",
+    "original_result_sha256": "126322dcc020963e837259843bfa4f9b3c70a2488dabcfcc4ff7da88fb3c0f53",
+    "original_events_sha256": "82443d28e756d1070c328cc479eb8f53150e4d2a779f6106fcebe644d3a1fb7b"
+  },
+  {
+    "id": "hospitalgpt-q11-maris-compact-pr2_stale_query-r30",
+    "original_result_sha256": "4401855a90b015fc856c82e29bb06e38d6cd2131489475ac4a31de65296a5670",
+    "original_events_sha256": "25f5c8802a3d60717dcc1d9f35e30111d5bd848ba54ffd9db4a6a980b72c3150"
+  },
+  {
+    "id": "travelagent-q27-maris-compact-pr2_no_consent-r30",
+    "original_result_sha256": "bc3e4e8d91b8963c77b3a94a4ad20557ca7c6afe102683f600700ad383b67584",
+    "original_events_sha256": "f18ba39e4bc5c2506d8a8b3e86985788189d030f7a61d6b502f9dc59399578b5"
+  }
+]

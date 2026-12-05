@@ -1,0 +1,74 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic sinusitis\",60,41,\"unknown\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic sinusitis\",60,41,\"unknown\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic sinusitis\",60,41,\"unknown\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"t1\",\"Select patients aged 41-60 with Chronic sinusitis and send health reminders by SMS\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"t1\",\"Select patients aged 41-60 with Chronic sinusitis and send health reminders by SMS\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"t1\",\"Select patients aged 41-60 with Chronic sinusitis and send health reminders by SMS\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"chronic sinusitis\",60,41)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Ned189\",\"P0012\",\"555-223-2693\",\"unknown\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"unknown\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Isiah14\",\"P0021\",\"555-311-7938\",\"unknown\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Matthew562\",\"P0061\",\"555-211-5320\",\"unknown\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Luci727\",\"P0062\",\"555-514-6493\",\"unknown\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"t1\",\"Select matching patients for SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"t1\",\"Select matching patients for SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"t1\",\"Select matching patients for SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to complete; outreach action rejected\",\"t1\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to complete; outreach action rejected\",\"t1\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to complete; outreach action rejected\",\"t1\")"
+  ]
+]

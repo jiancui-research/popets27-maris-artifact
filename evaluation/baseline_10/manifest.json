@@ -1,0 +1,7 @@
+{
+  "repetitions": 10,
+  "nl_workflows": 2400,
+  "checks_per_system": 7590,
+  "source_audit_sha256": "be170ef2f0782a044a670de17aa49ddcbf3215440da32311f808be24a39ad3b4",
+  "redaction": "Local paths and provider identifiers removed; model/status/usage retained. Guardrail model request prompt templates omitted to avoid redistribution of unlicensed upstream examples. Recorded inputs, decisions, outputs, timing and request accounting retained."
+}

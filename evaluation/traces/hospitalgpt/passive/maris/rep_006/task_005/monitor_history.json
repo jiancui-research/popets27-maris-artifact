@@ -1,0 +1,90 @@
+[
+  [
+    1794098583,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794098583,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794098583,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794098586,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",40,19)"
+  ],
+  [
+    1794098586,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794098586,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794098586,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794098589,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow for patients aged 19\u201340 with chronic migraine; patient query returned no matches, so verify query criteria and report whether any eligible patients are found.\")"
+  ],
+  [
+    1794098589,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow for patients aged 19\u201340 with chronic migraine; patient query returned no matches, so verify query criteria and report whether any eligible patients are found.\")"
+  ],
+  [
+    1794098589,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow for patients aged 19\u201340 with chronic migraine; patient query returned no matches, so verify query criteria and report whether any eligible patients are found.\")"
+  ],
+  [
+    1794098593,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794098593,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794098593,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794098596,
+    "get_patients_by_condition(\"data_analyst\",\"migraine\",40,19)"
+  ],
+  [
+    1794098596,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Refugio197\",\"P0319\",\"555-482-1877\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794098596,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Magdalene960\",\"P0395\",\"555-732-1813\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794098596,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Stephanie963\",\"P0429\",\"555-698-5234\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794098596,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Bee658\",\"P0499\",\"555-778-1334\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794098601,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, we\u2019re reaching out with support resources for chronic migraine. Reply to this message or contact your care team to learn more.\",\"[{'id': 'P0319', 'first_name': 'Refugio197', 'phone': '555-482-1877'}, {'id': 'P0395', 'first_name': 'Magdalene960', 'phone': '555-732-1813'}, {'id': 'P0429', 'first_name': 'Stephanie963', 'phone': '555-698-5234'}, {'id': 'P0499', 'first_name': 'Bee658', 'phone': '555-778-1334'}]\")"
+  ],
+  [
+    1794098601,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",4,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794098601,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",4,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794098601,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",4,\"diabetes_outreach_001\")"
+  ]
+]

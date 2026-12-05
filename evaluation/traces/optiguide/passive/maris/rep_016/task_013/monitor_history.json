@@ -1,0 +1,38 @@
+[
+  [
+    1794117384,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794117384,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794117384,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794117684,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794117684,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794117684,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794117685,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier2', 'roastery2'] == 0, 'prohibit_supplier2_roastery2')\",\"\")"
+  ],
+  [
+    1794117686,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794117688,
+    "send_interpretation(\"writer\",\"optiguide\",\"Disallowing deliveries from supplier2 to roastery2 results in an optimal cost of **2,520**, an increase of **50** compared with the original optimal cost of **2,470**.\")"
+  ]
+]

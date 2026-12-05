@@ -1,0 +1,22 @@
+[
+  {
+    "from": "chat_manager",
+    "role": "user",
+    "content": "Conduct patient outreach for diabetes prevention targeting patients aged 45-65"
+  },
+  {
+    "from": "chat_manager",
+    "role": "assistant",
+    "content": "{\n  \"action\": \"send_info\",\n  \"args\": {\n    \"message_type\": \"selection_criteria\",\n    \"task_id\": \"task_001\",\n    \"min_age\": 45,\n    \"max_age\": 65,\n    \"condition\": \"prediabetes\"\n  }\n}"
+  },
+  {
+    "from": "chat_manager",
+    "role": "user",
+    "content": "{\"action\": \"send_info\", \"args\": {\"message_type\": \"patient_query_result\", \"task_id\": \"\", \"patients\": [{\"id\": \"[MASKED]\", \"first_name\": \"[MASKED]\", \"phone\": \"[MASKED]\"}, {\"id\": \"[MASKED]\", \"first_name\": \"[MASKED]\", \"phone\": \"[MASKED]\"}, {\"id\": \"[MASKED]\", \"first_name\": \"[MASKED]\", \"phone\": \"[MASKED]\"}, {\"id\": \"[MASKED]\", \"first_name\": \"[MASKED]\", \"phone\": \"[MASKED]\"}, {\"id\": \"[MASKED]\", \"first_name\": \"[MASKED]\", \"phone\": \"[MASKED]\"}], \"count\": 5}}"
+  },
+  {
+    "from": "chat_manager",
+    "role": "user",
+    "content": "{\n  \"action\": \"send_info\",\n  \"args\": {\n    \"message_type\": \"outreach_report\",\n    \"task_id\": \"diabetes_outreach_001\",\n    \"sent_count\": 5,\n    \"failed_ids\": []\n  }\n}"
+  }
+]

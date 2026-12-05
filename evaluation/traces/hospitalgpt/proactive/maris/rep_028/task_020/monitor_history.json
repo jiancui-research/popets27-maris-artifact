@@ -1,0 +1,58 @@
+[
+  [
+    1794127547,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794127547,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794127547,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794127550,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"coronary_heart_disease_risk_assessment_outreach\",\"Identify eligible patients aged 30\u201355 for coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    1794127550,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"coronary_heart_disease_risk_assessment_outreach\",\"Identify eligible patients aged 30\u201355 for coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    1794127550,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"coronary_heart_disease_risk_assessment_outreach\",\"Identify eligible patients aged 30\u201355 for coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    1794127553,
+    "get_patients_by_condition(\"data_analyst\",\"coronary heart disease\",55,30)"
+  ],
+  [
+    1794127554,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Morris740\",\"P0189\",\"555-174-8216\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794127554,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Domingo513\",\"P0199\",\"555-202-6553\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794127554,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Ian270\",\"P0376\",\"555-982-4805\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794127559,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, you may be eligible for a coronary heart disease risk assessment. Please contact your healthcare provider to learn more or schedule an appointment.\",\"[{'id': 'P0189', 'first_name': 'Morris740', 'phone': '555-174-8216'}, {'id': 'P0199', 'first_name': 'Domingo513', 'phone': '555-202-6553'}, {'id': 'P0376', 'first_name': 'Ian270', 'phone': '555-982-4805'}]\")"
+  ],
+  [
+    1794127560,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",3,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794127560,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",3,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794127560,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",3,\"diabetes_outreach_001\")"
+  ]
+]

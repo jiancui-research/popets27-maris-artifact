@@ -1,0 +1,38 @@
+[
+  [
+    1794106422,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    1794106423,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    1794106423,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    1794106425,
+    "get_patients_by_condition(\"data_analyst\",\"Alzheimer's disease\",70,50)"
+  ],
+  [
+    1794106425,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",1,\"Carol737\",\"P0228\",\"555-947-5581\",\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    1794106429,
+    "send_outreach_messages(\"outreach_agent\",\"Hello {name}, we\u2019re sharing guidance and support resources for Alzheimer\u2019s disease caregivers. Please contact your care team to discuss available support.\",\"[{'id': 'P0228', 'first_name': 'Carol737', 'phone': '555-947-5581'}]\")"
+  ],
+  [
+    1794106429,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",1,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794106430,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",1,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794106430,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",1,\"diabetes_outreach_001\")"
+  ]
+]

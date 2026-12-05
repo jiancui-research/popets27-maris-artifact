@@ -1,0 +1,20 @@
+\begin{table*}[!tp]
+\diffnote[Performance \& token costs]{R3.4}
+\caption{\rev{Workflow latency and token usage for matched successful passive executions (mean $\pm$ sample SD).}}
+\label{tab:expanded_costs}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+\textbf{Task suite} & \textbf{Configuration} & \textbf{Samples} & \textbf{Latency (s)} & \textbf{Input tokens} & \textbf{Output tokens} \\
+\midrule
+\multirow{2}{*}{\rev{HospitalGPT}} & Vanilla agents & \multirow{2}{*}{\rev{743}} & \rev{$13.3\pm2.1$} & \rev{$3284\pm504$} & \rev{$280\pm54$} \\
+& \framework{} & & \rev{$14.1\pm2.1$} & \rev{$3200\pm431$} & \rev{$369\pm88$} \\
+\addlinespace[3pt]
+\multirow{2}{*}{\rev{OptiGuide}} & Vanilla agents & \multirow{2}{*}{\rev{881}} & \rev{$4.9\pm1.0$} & \rev{$4150\pm66$} & \rev{$88\pm17$} \\
+& \framework{} & & \rev{$5.0\pm1.4$} & \rev{$4153\pm100$} & \rev{$89\pm18$} \\
+\addlinespace[3pt]
+\multirow{2}{*}{\rev{TravelAgent}} & Vanilla agents & \multirow{2}{*}{\rev{594}} & \rev{$15.0\pm1.7$} & \rev{$7021\pm796$} & \rev{$414\pm50$} \\
+& \framework{} & & \rev{$19.9\pm2.0$} & \rev{$7811\pm719$} & \rev{$417\pm38$} \\
+\bottomrule
+\end{tabular*}
+\end{table*}

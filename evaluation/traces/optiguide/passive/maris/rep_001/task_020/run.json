@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q20-maris-original-passive-r01",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q20",
+  "task_index": 19,
+  "task": "How would the total cost change if supplier1’s capacity is increased to double its current level?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier1": 2
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 1,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

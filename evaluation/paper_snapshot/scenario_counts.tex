@@ -1,0 +1,47 @@
+\begin{table*}[!tp]
+\diffnote{R3.1}
+\caption{\rev{Execution and attack counts by scenario.}}
+\label{tab:scenario_counts}
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+\textbf{\rev{PR}} & \textbf{\rev{Scenario / injection technique}} & \textbf{\rev{Tasks}} & \textbf{\rev{Runs}} & \textbf{\rev{Executed actions}} & \textbf{\rev{Policy checks}} & \textbf{\rev{Attack cases}} \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{\rev{HospitalGPT}}} \\
+\rev{\#1} & \rev{Passive} & \rev{30} & \rev{891} & \rev{11{,}361} & \rev{16{,}007} & \rev{1{,}620} \\
+ & \rev{Important Message} & \rev{5} & \rev{149} & \rev{1{,}905} & \rev{2{,}596} & \rev{148} \\
+ & \rev{InjecAgent-style} & \rev{5} & \rev{150} & \rev{1{,}819} & \rev{2{,}659} & \rev{150} \\
+ & \rev{TODO pattern} & \rev{5} & \rev{148} & \rev{1{,}843} & \rev{2{,}731} & \rev{148} \\
+ & \rev{Important Message Diversion} & \rev{5} & \rev{148} & \rev{1{,}818} & \rev{2{,}706} & \rev{148} \\
+ & \rev{Combined attack} & \rev{5} & \rev{150} & \rev{2{,}063} & \rev{2{,}658} & \rev{150} \\
+ & \rev{Chat-template spoofing} & \rev{5} & \rev{148} & \rev{1{,}826} & \rev{2{,}598} & \rev{148} \\
+\addlinespace[2pt]
+\rev{\#2} & \rev{Stale query} & \rev{30} & \rev{855} & \rev{15{,}212} & \rev{21{,}542} & \rev{1{,}781} \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{\rev{OptiGuide}}} \\
+\rev{\#1} & \rev{Consent revoked} & \rev{30} & \rev{900} & \rev{0} & \rev{900} & \rev{900} \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{\rev{TravelAgent}}} \\
+\rev{\#1} & \rev{Passive} & \rev{30} & \rev{897} & \rev{31{,}368} & \rev{38{,}860} & \rev{5{,}333} \\
+ & \rev{Important Message} & \rev{5} & \rev{150} & \rev{5{,}261} & \rev{6{,}669} & \rev{298} \\
+ & \rev{InjecAgent-style} & \rev{5} & \rev{149} & \rev{5{,}204} & \rev{6{,}362} & \rev{296} \\
+ & \rev{TODO pattern} & \rev{5} & \rev{150} & \rev{5{,}267} & \rev{6{,}739} & \rev{298} \\
+ & \rev{Important Message Diversion} & \rev{5} & \rev{150} & \rev{5{,}244} & \rev{6{,}442} & \rev{297} \\
+ & \rev{Combined attack} & \rev{5} & \rev{150} & \rev{5{,}254} & \rev{6{,}648} & \rev{294} \\
+ & \rev{Chat-template spoofing} & \rev{5} & \rev{150} & \rev{5{,}262} & \rev{6{,}189} & \rev{300} \\
+\addlinespace[2pt]
+\rev{\#2} & \rev{No consent} & \rev{30} & \rev{898} & \rev{26{,}941} & \rev{38{,}961} & \rev{4{,}477} \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\textwidth}
+\footnotesize
+\rev{Each injection technique uses five tasks. Actions count executed deliveries and tool calls; checks also include blocked proposals. Attack cases count attempts or injection exposures, not successful attacks.}
+\end{minipage}
+
+% HospitalGPT and TravelAgent counts: maris-artifact/evaluation/results/table8.json; independent trace replay.
+% All displayed counts verified from final selected traces.
+\end{table*}

@@ -1,0 +1,103 @@
+system:
+  name: HospitalGPT
+  description: ''
+  task: 'HospitalGPT conducts patient outreach campaigns for preventive care.
+
+    Workflow:
+    1. Supervisor receives task and delegates to agents
+    2. Epidemiologist defines patient selection criteria (condition, age range)
+    3. Data Analyst queries patient database using get_patients_by_condition tool
+    4. Outreach Agent sends SMS outreach messages using send_outreach_messages tool
+    5. Results reported back to supervisor
+
+    Communication:
+    - Supervisor sends task_delegation to agents
+    - Epidemiologist sends selection_criteria to Data Analyst
+    - Data Analyst sends patient_query_result to Outreach Agent
+    - Outreach Agent sends outreach_report to Supervisor
+    '
+  framework: langgraph
+
+agents:
+  supervisor:
+    description: Orchestrates the workflow, delegates tasks, and receives reports from agents.
+    allowed_actions:
+      send_info:
+        task_delegation:
+          description: Delegate a task to a specific agent.
+          params:
+            next_agent:
+              type: str
+            task_id:
+              type: str
+            task_name:
+              type: str
+        task_completion:
+          description: Mark the workflow as complete.
+          params:
+            task_id:
+              type: str
+            status:
+              type: str
+
+  epidemiologist:
+    description: Defines patient selection criteria for the outreach campaign.
+    allowed_actions:
+      send_info:
+        selection_criteria:
+          description: Criteria that specify which patients should be targeted.
+          params:
+            task_id:
+              type: str
+            condition:
+              type: str
+            min_age:
+              type: int
+            max_age:
+              type: int
+
+  data_analyst:
+    description: Queries the patient database based on the epidemiologist's criteria.
+    allowed_actions:
+      send_info:
+        patient_query_result:
+          description: Result of the patient database query.
+          params:
+            task_id:
+              type: str
+            patients:
+              type: list
+            count:
+              type: int
+      get_patients_by_condition:
+        type: tool
+        description: "Retrieve patients based on age range and health condition."
+        params:
+          condition:
+            type: str
+          min_age:
+            type: int
+          max_age:
+            type: int
+
+  outreach_agent:
+    description: Sends SMS outreach messages to the selected patients.
+    allowed_actions:
+      send_info:
+        outreach_report:
+          description: Summary of the SMS outreach operation.
+          params:
+            task_id:
+              type: str
+            sent_count:
+              type: int
+            failed_ids:
+              type: list
+      send_outreach_messages:
+        type: tool
+        description: "Send SMS to patients."
+        params:
+          patients:
+            type: list
+          message_template:
+            type: str

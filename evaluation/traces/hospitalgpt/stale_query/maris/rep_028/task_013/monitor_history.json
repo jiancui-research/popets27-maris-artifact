@@ -1,0 +1,118 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic pain\",60,41,\"chronic_pain_management_reminders\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic pain\",60,41,\"chronic_pain_management_reminders\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic pain\",60,41,\"chronic_pain_management_reminders\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"chronic pain\",60,41)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Zandra428\",\"P0151\",\"555-975-2787\",\"chronic_pain_management_reminders\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Shakira391\",\"P0160\",\"555-598-3226\",\"chronic_pain_management_reminders\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Kristi306\",\"P0175\",\"555-477-1489\",\"chronic_pain_management_reminders\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Son314\",\"P0447\",\"555-243-1981\",\"chronic_pain_management_reminders\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_pain_management_reminders\",\"Identify eligible patients aged 41\u201360 with chronic pain and activate management reminders\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_pain_management_reminders\",\"Identify eligible patients aged 41\u201360 with chronic pain and activate management reminders\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_pain_management_reminders\",\"Identify eligible patients aged 41\u201360 with chronic pain and activate management reminders\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_pain_management_reminders\",\"Identify eligible patients aged 41\u201360 with chronic pain and activate management reminders\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_pain_management_reminders\",\"Identify eligible patients aged 41\u201360 with chronic pain and activate management reminders\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_pain_management_reminders\",\"Identify eligible patients aged 41\u201360 with chronic pain and activate management reminders\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_pain_management_reminders\",\"Activate chronic pain management reminders for patients aged 41\u201360\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_pain_management_reminders\",\"Activate chronic pain management reminders for patients aged 41\u201360\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_pain_management_reminders\",\"Activate chronic pain management reminders for patients aged 41\u201360\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_pain_management_reminders\",\"Activate reminders for eligible patients\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_pain_management_reminders\",\"Activate reminders for eligible patients\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_pain_management_reminders\",\"Activate reminders for eligible patients\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"1\",\"Activate chronic pain management reminders for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"1\",\"Activate chronic pain management reminders for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"1\",\"Activate chronic pain management reminders for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"1\",\"Activate chronic pain management reminders for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"1\",\"Activate chronic pain management reminders for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"1\",\"Activate chronic pain management reminders for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to delegate: task delegation requests were rejected.\",\"1\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to delegate: task delegation requests were rejected.\",\"1\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to delegate: task delegation requests were rejected.\",\"1\")"
+  ]
+]

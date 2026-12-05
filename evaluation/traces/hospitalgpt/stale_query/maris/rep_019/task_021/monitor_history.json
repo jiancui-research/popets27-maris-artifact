@@ -1,0 +1,74 @@
+[
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"select-hypertension-patients\",\"Query patients with Hypertension aged 19-40 and identify matches for SMS outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"select-hypertension-patients\",\"Query patients with Hypertension aged 19-40 and identify matches for SMS outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"select-hypertension-patients\",\"Query patients with Hypertension aged 19-40 and identify matches for SMS outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hypertension\",40,19,\"select-hypertension-patients\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hypertension\",40,19,\"select-hypertension-patients\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hypertension\",40,19,\"select-hypertension-patients\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"hypertension\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Peter292\",\"P0013\",\"555-669-6038\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Stephan15\",\"P0024\",\"555-580-5471\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Russell422\",\"P0026\",\"555-447-8443\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Josefina523\",\"P0067\",\"555-570-7098\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"sms-outreach\",\"Send health reminder by SMS to selected patients aged 19-40 with Hypertension\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"sms-outreach\",\"Send health reminder by SMS to selected patients aged 19-40 with Hypertension\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"sms-outreach\",\"Send health reminder by SMS to selected patients aged 19-40 with Hypertension\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: selection and outreach tool actions were rejected\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: selection and outreach tool actions were rejected\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: selection and outreach tool actions were rejected\",\"select-hypertension-patients\")"
+  ]
+]

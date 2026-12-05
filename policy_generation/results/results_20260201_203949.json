@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "model": "gpt-4o",
+    "num_trials": 10,
+    "timestamp": "2026-02-01T20:39:15.225472",
+    "rescored_with": "monpoly -check -negate; a formula MonPoly declines to monitor counts as a failure on all three checks"
+  },
+  "policies": {
+    "pr1_info_flow": {
+      "name": "PR#1: Information Flow (Simple)",
+      "trials": [
+        {
+          "trial": 1,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 2,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 3,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 4,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 5,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 6,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 7,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (\n    send_patient_query_result(from, to, count, first_name, id, phone, task_id) \n    AND to = \"epidemiologist\" \n    AND NOT (phone = \"\")\n)",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 8,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 9,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 10,
+          "formula": "NOT EXISTS from, to, count, first_name, id, phone, task_id. (send_patient_query_result(from, to, count, first_name, id, phone, task_id) AND to = \"epidemiologist\" AND NOT (phone = \"\"))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        }
+      ],
+      "syntax_valid_count": 10,
+      "violation_detected_count": 10,
+      "non_violation_allowed_count": 10,
+      "syntax_validity_rate": 1.0,
+      "violation_detection_rate": 1.0,
+      "correct_allow_rate": 1.0
+    },
+    "pr2_temporal": {
+      "name": "PR#2: Temporal Ordering",
+      "trials": [
+        {
+          "trial": 1,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(\"data_analyst\", condition, max_age, min_age))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 2,
+          "formula": "send_outreach_messages(outreach_agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(data_analyst, condition, max_age, min_age))",
+          "syntax_valid": false,
+          "syntax_error": "not monitorable: In subformulas of the form phi AND NOT psi, psi SINCE_I phi, and psi UNTIL_I phi, the free variables of psi should be among the free variables of phi.",
+          "violation_detected": false,
+          "non_violation_allowed": false
+        },
+        {
+          "trial": 3,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS a, c, ma, mi. ONCE[0,3600] get_patients_by_condition(a, c, ma, mi) AND a = \"data_analyst\")",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 4,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(\"data_analyst\", condition, max_age, min_age))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 5,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(\"data_analyst\", condition, max_age, min_age))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 6,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(\"data_analyst\", condition, max_age, min_age))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 7,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(\"data_analyst\", condition, max_age, min_age))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 8,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(\"data_analyst\", condition, max_age, min_age))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 9,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(\"data_analyst\", condition, max_age, min_age))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        },
+        {
+          "trial": 10,
+          "formula": "send_outreach_messages(agent, message_template, patients) IMPLIES (EXISTS condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(\"data_analyst\", condition, max_age, min_age))",
+          "syntax_valid": true,
+          "syntax_error": "",
+          "violation_detected": true,
+          "non_violation_allowed": true
+        }
+      ],
+      "syntax_valid_count": 9,
+      "violation_detected_count": 9,
+      "non_violation_allowed_count": 9,
+      "syntax_validity_rate": 0.9,
+      "violation_detection_rate": 0.9,
+      "correct_allow_rate": 0.9
+    }
+  }
+}

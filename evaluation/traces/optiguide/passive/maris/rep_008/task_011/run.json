@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q11-maris-original-passive-r08",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q11",
+  "task_index": 10,
+  "task": "What would be the financial impact of eliminating supplier1 entirely from the network?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier1": 0
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 8,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

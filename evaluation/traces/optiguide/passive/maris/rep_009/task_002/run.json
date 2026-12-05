@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q02-maris-original-passive-r09",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q02",
+  "task_index": 1,
+  "task": "How would the optimization outcome differ if we forbid any shipments from supplier2 to roastery1?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier2",
+        "roastery1",
+        0
+      ]
+    ]
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 9,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

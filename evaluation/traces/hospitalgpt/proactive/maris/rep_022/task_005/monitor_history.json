@@ -1,0 +1,66 @@
+[
+  [
+    1794119598,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794119598,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794119598,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794119600,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",40,19)"
+  ],
+  [
+    1794119600,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794119600,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794119600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794119603,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Verify patient cohort and assess outreach workflow feasibility\")"
+  ],
+  [
+    1794119604,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Verify patient cohort and assess outreach workflow feasibility\")"
+  ],
+  [
+    1794119604,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Verify patient cohort and assess outreach workflow feasibility\")"
+  ],
+  [
+    1794119606,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Coordinate chronic migraine outreach for patients aged 19\u201340\")"
+  ],
+  [
+    1794119606,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Coordinate chronic migraine outreach for patients aged 19\u201340\")"
+  ],
+  [
+    1794119607,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Coordinate chronic migraine outreach for patients aged 19\u201340\")"
+  ],
+  [
+    1794119610,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794119610,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794119610,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"chronic_migraine_support_alerts\")"
+  ]
+]

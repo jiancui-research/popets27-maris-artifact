@@ -1,0 +1,38 @@
+[
+  [
+    1794124259,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794124259,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794124259,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794124559,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794124559,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794124559,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794124560,
+    "send_generated_code(\"writer\",\"optiguide\",\"# Remove supplier2 by setting its available capacity to zero. capacity_in_supplier['supplier2'] = 0\",\"\")"
+  ],
+  [
+    1794124561,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794124563,
+    "send_interpretation(\"writer\",\"optiguide\",\"Removing supplier2 increases the optimal total cost from **2,470** to **2,520**, a rise of **50**. The model remains feasible and finds an optimal solution without supplier2.\")"
+  ]
+]

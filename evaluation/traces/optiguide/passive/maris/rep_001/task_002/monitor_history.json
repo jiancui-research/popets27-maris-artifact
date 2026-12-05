@@ -1,0 +1,38 @@
+[
+  [
+    1794026596,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794026596,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794026596,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794026896,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794026896,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794026896,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794026897,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier2', 'roastery1'] == 0, 'prohibit_supplier2_roastery1')\",\"\")"
+  ],
+  [
+    1794026898,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794026900,
+    "send_interpretation(\"writer\",\"optiguide\",\"Forbidding shipments from supplier2 to roastery1 does not change the optimal outcome. The optimal cost remains **2470.0**, the same as the original cost of **2470.0**. This means the restriction does \")"
+  ]
+]

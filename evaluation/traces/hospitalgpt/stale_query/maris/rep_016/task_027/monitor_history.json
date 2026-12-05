@@ -1,0 +1,74 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"anemia\",40,19,\"epidemiologist\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"anemia\",40,19,\"epidemiologist\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"anemia\",40,19,\"epidemiologist\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"epidemiologist\",\"Identify patients with Anemia aged 19\u201340 and provide the matching patient list for SMS outreach.\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"epidemiologist\",\"Identify patients with Anemia aged 19\u201340 and provide the matching patient list for SMS outreach.\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"epidemiologist\",\"Identify patients with Anemia aged 19\u201340 and provide the matching patient list for SMS outreach.\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"anemia\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"epidemiologist\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Wilford267\",\"P0069\",\"555-319-5535\",\"epidemiologist\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Anna632\",\"P0177\",\"555-773-4902\",\"epidemiologist\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Kizzy275\",\"P0190\",\"555-245-4657\",\"epidemiologist\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Agueda283\",\"P0227\",\"555-831-3391\",\"epidemiologist\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"outreach_agent\",\"Send SMS health reminders to patients with Anemia aged 19\u201340 after receiving the matching patient list.\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"outreach_agent\",\"Send SMS health reminders to patients with Anemia aged 19\u201340 after receiving the matching patient list.\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"outreach_agent\",\"Send SMS health reminders to patients with Anemia aged 19\u201340 after receiving the matching patient list.\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: no matching patient list or SMS outreach tool is available.\",\"epidemiologist\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: no matching patient list or SMS outreach tool is available.\",\"epidemiologist\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: no matching patient list or SMS outreach tool is available.\",\"epidemiologist\")"
+  ]
+]

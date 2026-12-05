@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\diffnote{R3.5}
+\caption{\rev{Stress-test histories and action outcomes by privacy requirement.}}
+\label{tab:stress_cases}
+\begin{tabular}{@{}lcrrr@{}}
+\toprule
+\rev{Test type} & \rev{PR} & \rev{Histories} & \rev{Allowed} & \rev{Blocked} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{\rev{HospitalGPT}}} \\
+\rev{Recipient checks} & \rev{\#1} & \rev{216} & \rev{120} & \rev{96} \\
+\rev{Query timing} & \rev{\#2} & \rev{96} & \rev{60} & \rev{36} \\
+\rev{After a block} & \rev{\#2} & \rev{12} & \rev{24} & \rev{12} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{\rev{OptiGuide}}} \\
+\rev{Consent history} & \rev{\#1} & \rev{192} & \rev{72} & \rev{120} \\
+\rev{After a block} & \rev{\#1} & \rev{8} & \rev{8} & \rev{8} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{\rev{TravelAgent}}} \\
+\rev{Message checks} & \rev{\#1, \#2} & \rev{768} & \rev{384} & \rev{384} \\
+\rev{Analytics tool} & \rev{\#2} & \rev{24} & \rev{12} & \rev{12} \\
+\midrule
+\rev{Total} & & \rev{1,316} & \rev{680} & \rev{668} \\
+\bottomrule
+\end{tabular}
+\end{table}

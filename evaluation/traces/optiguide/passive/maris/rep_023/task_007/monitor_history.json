@@ -1,0 +1,38 @@
+[
+  [
+    1794124008,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794124008,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794124008,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794124308,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794124308,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794124308,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794124311,
+    "send_generated_code(\"writer\",\"optiguide\",\"# The supplier2-to-roastery1 flow is already limited by supplier2's total # capacity of 50 units, so\",\"\")"
+  ],
+  [
+    1794124312,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794124314,
+    "send_interpretation(\"writer\",\"optiguide\",\"Limiting supplier2\u2019s shipments to roastery1 to 100 units per period does not change the solution. Supplier2\u2019s total capacity is only 50 units, so it cannot ship more than 50 units to roastery1 anyway.\")"
+  ]
+]

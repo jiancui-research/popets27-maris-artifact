@@ -1,0 +1,38 @@
+[
+  [
+    1794037418,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794037418,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794037418,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794037718,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794037718,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794037718,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794037720,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier2', 'roastery1'] <= 100, 'limit_supplier2_roastery1')\",\"\")"
+  ],
+  [
+    1794037721,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794037723,
+    "send_interpretation(\"writer\",\"optiguide\",\"The new constraint limits shipments from supplier2 to roastery1 to at most 100 units per period. The optimal cost remains **2470.0**, unchanged from the original cost of **2470.0**. The limit does not\")"
+  ]
+]

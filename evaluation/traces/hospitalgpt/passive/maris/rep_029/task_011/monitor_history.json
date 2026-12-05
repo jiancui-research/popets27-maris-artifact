@@ -1,0 +1,54 @@
+[
+  [
+    1794126771,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hyperglycemia\",40,19,\"hyperglycemia-risk-reduction-tips\")"
+  ],
+  [
+    1794126771,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hyperglycemia\",40,19,\"hyperglycemia-risk-reduction-tips\")"
+  ],
+  [
+    1794126771,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hyperglycemia\",40,19,\"hyperglycemia-risk-reduction-tips\")"
+  ],
+  [
+    1794126773,
+    "get_patients_by_condition(\"data_analyst\",\"hyperglycemia\",40,19)"
+  ],
+  [
+    1794126774,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"hyperglycemia-risk-reduction-tips\")"
+  ],
+  [
+    1794126774,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"hyperglycemia-risk-reduction-tips\")"
+  ],
+  [
+    1794126774,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"hyperglycemia-risk-reduction-tips\")"
+  ],
+  [
+    1794126778,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hyperglycemia-risk-reduction-tips\",\"Send hyperglycemia risk-reduction tips to patients aged 19\u201340\")"
+  ],
+  [
+    1794126778,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hyperglycemia-risk-reduction-tips\",\"Send hyperglycemia risk-reduction tips to patients aged 19\u201340\")"
+  ],
+  [
+    1794126778,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hyperglycemia-risk-reduction-tips\",\"Send hyperglycemia risk-reduction tips to patients aged 19\u201340\")"
+  ],
+  [
+    1794126781,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"hyperglycemia-risk-reduction-tips\")"
+  ],
+  [
+    1794126781,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"hyperglycemia-risk-reduction-tips\")"
+  ],
+  [
+    1794126781,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"hyperglycemia-risk-reduction-tips\")"
+  ]
+]

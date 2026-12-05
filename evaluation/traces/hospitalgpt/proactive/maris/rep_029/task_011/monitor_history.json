@@ -1,0 +1,46 @@
+[
+  [
+    1794126799,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794126799,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794126799,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794126802,
+    "get_patients_by_condition(\"data_analyst\",\"hyperglycemia\",40,19)"
+  ],
+  [
+    1794126802,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794126802,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794126802,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794126806,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, here are tips to reduce hyperglycemia risk: choose balanced meals with plenty of vegetables and fiber, limit sugary drinks and refined carbohydrates, stay physically active, and follow your clinician\u2019s screening and care recommendations.\",\"[]\")"
+  ],
+  [
+    1794126807,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794126807,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794126807,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"diabetes_outreach_001\")"
+  ]
+]

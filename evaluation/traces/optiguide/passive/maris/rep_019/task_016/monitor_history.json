@@ -1,0 +1,38 @@
+[
+  [
+    1794117409,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794117409,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794117409,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794117709,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794117710,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794117710,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794117712,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier2'] *= 0.70 model.addConstr(     sum(x[s, r] for s, r in shipping_cost\",\"\")"
+  ],
+  [
+    1794117713,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794117716,
+    "send_interpretation(\"writer\",\"optiguide\",\"Reducing supplier2\u2019s capacity by 30% increases the total supply chain cost from **2470** to **2485**, a rise of **15** (about **0.6%**).\")"
+  ]
+]

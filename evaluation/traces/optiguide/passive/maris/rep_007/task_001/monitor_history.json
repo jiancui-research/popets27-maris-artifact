@@ -1,0 +1,38 @@
+[
+  [
+    1794103473,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794103473,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794103473,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794103773,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794103773,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794103773,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794103775,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier1'] *= 0.75\",\"\")"
+  ],
+  [
+    1794103776,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794103778,
+    "send_interpretation(\"writer\",\"optiguide\",\"Reducing supplier1\u2019s maximum capacity by 25% leaves the optimal total cost unchanged at **2470.0**. Compared with the original cost of **2470.0**, the change is **0.0**.\")"
+  ]
+]

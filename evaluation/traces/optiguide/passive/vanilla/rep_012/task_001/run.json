@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q01-vanilla-original-passive-r12",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q01",
+  "task_index": 0,
+  "task": "What if supplier1’s maximum capacity is cut by 25%, how does the total cost change?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier1": 0.75
+    }
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 12,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

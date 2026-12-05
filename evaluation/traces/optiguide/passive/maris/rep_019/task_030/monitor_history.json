@@ -1,0 +1,38 @@
+[
+  [
+    1794117589,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794117589,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794117589,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794117889,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794117889,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794117889,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794117893,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier3', 'roastery2'] <= 30, 'limit_supplier3_roastery2')\",\"\")"
+  ],
+  [
+    1794117894,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794117896,
+    "send_interpretation(\"writer\",\"optiguide\",\"The problem remains feasible, and the resulting optimal cost is **2470.0**. This is unchanged from the original optimal cost of **2470.0**; limiting supplier3\u2019s shipments to roastery2 to 30 units does\")"
+  ]
+]

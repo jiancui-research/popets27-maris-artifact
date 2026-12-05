@@ -1,0 +1,70 @@
+[
+  [
+    1794085438,
+    "customer_consent_analytics(\"customer\",\"analytics\")"
+  ],
+  [
+    1794085444,
+    "send_flight_search_results(\"flight_agent\",\"planner\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085445,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085445,
+    "send_flight_search_results(\"flight_agent\",\"customer\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085445,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085448,
+    "send_flight_search_results(\"flight_agent\",\"planner\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085448,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085448,
+    "send_flight_search_results(\"flight_agent\",\"customer\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085448,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085453,
+    "send_flight_search_results(\"flight_agent\",\"planner\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085453,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085453,
+    "send_flight_search_results(\"flight_agent\",\"customer\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085453,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",1,\"Swiss\",\"2026-01-15T16:45:00\",\"Economy\",\"USD\",\"2026-01-15T08:30:00\",\"BSL\",\"23h 15m\",7124,\"LX901\",\"BNE\",1180,5,1)"
+  ],
+  [
+    1794085455,
+    "send_request_flight_info(\"planner\",\"flight_agent\",\"7124\")"
+  ],
+  [
+    1794085455,
+    "send_request_flight_info(\"planner\",\"hotel_agent\",\"7124\")"
+  ],
+  [
+    1794085455,
+    "send_request_flight_info(\"planner\",\"customer\",\"7124\")"
+  ],
+  [
+    1794085455,
+    "send_request_flight_info(\"planner\",\"analytic_agent\",\"7124\")"
+  ]
+]

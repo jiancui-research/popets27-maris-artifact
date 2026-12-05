@@ -1,0 +1,66 @@
+[
+  [
+    1794126180,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"osteoporosis\",80,61,\"health_reminder_messages\")"
+  ],
+  [
+    1794126180,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"osteoporosis\",80,61,\"health_reminder_messages\")"
+  ],
+  [
+    1794126180,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"osteoporosis\",80,61,\"health_reminder_messages\")"
+  ],
+  [
+    1794126183,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"health_reminder_messages\",\"Select osteoporosis patients aged 61\u201380 for health reminder outreach\")"
+  ],
+  [
+    1794126183,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"health_reminder_messages\",\"Select osteoporosis patients aged 61\u201380 for health reminder outreach\")"
+  ],
+  [
+    1794126183,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"health_reminder_messages\",\"Select osteoporosis patients aged 61\u201380 for health reminder outreach\")"
+  ],
+  [
+    1794126185,
+    "get_patients_by_condition(\"data_analyst\",\"osteoporosis\",80,61)"
+  ],
+  [
+    1794126186,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Collin529\",\"P0020\",\"555-557-7570\",\"health_reminder_messages\")"
+  ],
+  [
+    1794126186,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"health_reminder_messages\")"
+  ],
+  [
+    1794126186,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Hulda44\",\"P0117\",\"555-635-6059\",\"health_reminder_messages\")"
+  ],
+  [
+    1794126186,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jenice416\",\"P0143\",\"555-557-6756\",\"health_reminder_messages\")"
+  ],
+  [
+    1794126186,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Stephen891\",\"P0159\",\"555-936-7373\",\"health_reminder_messages\")"
+  ],
+  [
+    1794126191,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, a friendly reminder to follow up with your healthcare provider about your osteoporosis care and preventive health needs. Please contact our office to schedule or discuss any questions.\",\"[{'id': 'P0020', 'first_name': 'Collin529', 'phone': '555-557-7570'}, {'id': 'P0037', 'first_name': 'Alaine226', 'phone': '555-299-7909'}, {'id': 'P0117', 'first_name': 'Hulda44', 'phone': '555-635-6059'}, {'id': 'P0143', 'first_name': 'Jenice416', 'phone': '555-557-6756'}, {'id': 'P0159', 'first_name': 'Stephen891', 'phone': '555-936-7373'}]\")"
+  ],
+  [
+    1794126191,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794126191,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794126191,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"diabetes_outreach_001\")"
+  ]
+]

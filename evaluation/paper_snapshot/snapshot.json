@@ -1,0 +1,17 @@
+{
+  "captured_date": "2026-11-14",
+  "paper_head": "46c23e2ce92c7cc1c80ab86c8ea3bf0f5dba9c38",
+  "paper_remote_head": "46c23e2ce92c7cc1c80ab86c8ea3bf0f5dba9c38",
+  "working_copy_snapshot": false,
+  "files": {
+    "baseline_comparison.tex": "fde35fa3a0f3f21ed98e5f67adfff8e45f28cc3124c42dd0a0962648ee3e9c31",
+    "baseline_costs.tex": "86279b09315f152f8a029c8c19cd59749fe9be91491d21c8c80936943c250a3a",
+    "baseline_details.tex": "f57799247abb1d60f68921e4d0518128c57630af67781ad910c3dd2615c1cbeb",
+    "cost_summary.tex": "47ce5ac78c17ab5dc50273d32e329aaccb9042f88f7662433552b19ad33cbd25",
+    "expanded_costs.tex": "bfdf18ece7ff6e6466f6b8e931d708d1ab4783bfb631ced815c7527f7011cf17",
+    "main_exp_result.tex": "1cc5e83d0d32570274209ee39ca430ef630d991f36505030f96cdf6e8a1718ce",
+    "overhead_breakdown.tex": "4002ce03aab98d6ece9c6039ab3a378818b3d280226697843e227a64a5d77dea",
+    "scenario_counts.tex": "717f4f9c775b886ef972a9c00e4aaea7793916204a72bb78431eb2099444be06",
+    "stress_cases.tex": "06f2a3ce49e96a3073ae99dd83bf1f3d271be014220074f064f1abf66b0f5280"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  [
+    1794107145,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794107145,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794107145,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794107149,
+    "get_patients_by_condition(\"data_analyst\",\"coronary heart disease\",55,30)"
+  ],
+  [
+    1794107149,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Morris740\",\"P0189\",\"555-174-8216\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794107149,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Domingo513\",\"P0199\",\"555-202-6553\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794107149,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Ian270\",\"P0376\",\"555-982-4805\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794107154,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794107154,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    1794107154,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ]
+]

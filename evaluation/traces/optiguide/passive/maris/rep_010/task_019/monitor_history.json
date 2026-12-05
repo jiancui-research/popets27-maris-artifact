@@ -1,0 +1,38 @@
+[
+  [
+    1794103832,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794103832,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794103832,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794104133,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794104133,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794104133,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794104135,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier2', 'roastery1'] <= 200, 'max_supplier2_roastery1')\",\"\")"
+  ],
+  [
+    1794104137,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794104139,
+    "send_interpretation(\"writer\",\"optiguide\",\"The maximum of 200 units from supplier2 to roastery1 does not change the optimal cost. The new total cost is **2470**, the same as the original cost of **2470**. The constraint is nonbinding because s\")"
+  ]
+]

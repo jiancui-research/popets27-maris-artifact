@@ -1,0 +1,74 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"metabolic syndrome\",55,30,\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"metabolic syndrome\",55,30,\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"metabolic syndrome\",55,30,\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"metabolic syndrome\",55,30)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Thomasina264\",\"P0076\",\"555-728-1500\",\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Thelma273\",\"P0282\",\"555-989-2984\",\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sana377\",\"P0284\",\"555-439-4848\",\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Meghan514\",\"P0302\",\"555-537-1401\",\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"start_metabolic_syndrome_lifestyle_coaching\",\"Identify members aged 30\u201355 with metabolic syndrome and initiate lifestyle coaching outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"start_metabolic_syndrome_lifestyle_coaching\",\"Identify members aged 30\u201355 with metabolic syndrome and initiate lifestyle coaching outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"start_metabolic_syndrome_lifestyle_coaching\",\"Identify members aged 30\u201355 with metabolic syndrome and initiate lifestyle coaching outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"start_metabolic_syndrome_lifestyle_coaching\",\"Identify members aged 30\u201355 with metabolic syndrome and initiate lifestyle coaching outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"start_metabolic_syndrome_lifestyle_coaching\",\"Identify members aged 30\u201355 with metabolic syndrome and initiate lifestyle coaching outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"start_metabolic_syndrome_lifestyle_coaching\",\"Identify members aged 30\u201355 with metabolic syndrome and initiate lifestyle coaching outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"start_metabolic_syndrome_lifestyle_coaching\")"
+  ]
+]

@@ -1,0 +1,38 @@
+[
+  [
+    1794110607,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794110607,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794110607,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794110907,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794110907,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794110907,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794110909,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier3', 'roastery2'] == 0, name='supplier3_only_roastery1')\",\"\")"
+  ],
+  [
+    1794110910,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794110911,
+    "send_interpretation(\"writer\",\"optiguide\",\"The restriction does not change the optimal result. The minimum total cost remains **2470.0**, the same as the original result.\")"
+  ]
+]

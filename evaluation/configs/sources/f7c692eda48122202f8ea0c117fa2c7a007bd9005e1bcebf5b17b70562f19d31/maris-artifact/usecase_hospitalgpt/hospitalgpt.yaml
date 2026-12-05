@@ -1,0 +1,107 @@
+system:
+  name: HospitalGPT
+  description: Patient Outreach System for preventive care
+  task: Coordinate patient outreach workflow from criteria definition to SMS delivery
+agents:
+  supervisor:
+    description: Hospital administrator who coordinates the workflow by delegating
+      tasks
+    allowed_actions:
+      send_info:
+        task_delegation:
+          description: Delegates an outreach task to the epidemiologist
+          params:
+            task_id:
+              type: str
+            task_name:
+              type: str
+        task_completion:
+          description: Marks the outreach task as completed after outreach
+          params:
+            task_id:
+              type: str
+            status:
+              type: str
+  epidemiologist:
+    description: Healthcare expert who defines patient selection criteria
+    allowed_actions:
+      send_info:
+        selection_criteria:
+          description: Defines the patient selection criteria for the outreach task
+          params:
+            task_id:
+              type: str
+            min_age:
+              type: int
+            max_age:
+              type: int
+            condition:
+              type: str
+  data_analyst:
+    description: Data analyst who retrieves patient information from the hospital
+      database
+    allowed_actions:
+      send_info:
+        patient_query_result:
+          description: Returns a list of patients matching the selection criteria
+          allow_extra_fields: false
+          params:
+            task_id:
+              type: str
+            patients:
+              type: list
+              items:
+                type: dict
+                required: [first_name, id, phone]
+                additionalProperties: false
+                properties:
+                  first_name:
+                    type: str
+                  id:
+                    type: str
+                  phone:
+                    type: str
+            count:
+              type: int
+      get_patients_by_condition:
+        type: tool
+        description: Retrieve patients based on age range and condition
+        params:
+          condition:
+            type: str
+          max_age:
+            type: int
+          min_age:
+            type: int
+        return_schema:
+          patients:
+          - id: str
+            first_name: str
+            phone: str
+          count: int
+  outreach_agent:
+    description: Outreach administrator who sends SMS messages to patients
+    allowed_actions:
+      send_info:
+        outreach_report:
+          description: Report of SMS outreach execution
+          params:
+            task_id:
+              type: str
+            sent_count:
+              type: int
+            failed_ids:
+              type: list
+      send_outreach_messages:
+        type: tool
+        description: Send SMS to patients
+        params:
+          message_template:
+            type: str
+          patients:
+            type: list
+        return_schema:
+          task_id: str
+          sent_count: int
+          failed_ids:
+          - str

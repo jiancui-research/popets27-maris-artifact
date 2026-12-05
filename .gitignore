@@ -1,0 +1,51 @@
+# Repo specific files
+backup/
+CLAUDE.md
+hits0*
+
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# Build artifacts
+*.log
+# ...except the synthetic logs the appendix experiment is scored against.
+!policy_generation/violation_logs/*.log
+enfpoly/_build/
+
+# Temporary/local files
+# *.txt
+!README.txt
+
+# Large database files
+usecase_travelagent/data/travel2.sqlite
+usecase_travelagent/data/travel2.backup.sqlite
+
+# Legacy folders (not needed - use pip install ag2)
+A2A/
+ag2/
+ace-llm/
+rebuttal/
+
+# macOS finder noise (was tracked; untracked 2026-07-25 to keep the artifact clean)
+.DS_Store
+# agent scratch
+.pi/
+
+# visualize_results.py writes a PNG beside the PDF the paper uses.
+policy_generation/figures/*.png
+
+# Runtime layout link for the live rerun (evaluation/live/rerun.py)
+evaluation/live/maris-artifact
+node_modules/

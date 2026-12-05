@@ -1,0 +1,38 @@
+[
+  [
+    1794124170,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794124170,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794124170,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794124470,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794124470,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794124470,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794124471,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier1'] *= 2\",\"\")"
+  ],
+  [
+    1794124472,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794124474,
+    "send_interpretation(\"writer\",\"optiguide\",\"Doubling supplier1\u2019s capacity from 150 to 300 does not change the optimal total cost. The new cost is **2470**, equal to the original cost of **2470** (change: **0**). This indicates the original solu\")"
+  ]
+]

@@ -1,0 +1,38 @@
+[
+  [
+    1794117284,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794117284,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794117284,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794117584,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794117584,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794117584,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794117586,
+    "send_generated_code(\"writer\",\"optiguide\",\"shipping_cost_from_supplier_to_roastery[('supplier2', 'roastery1')] = shipping_cost_from_supplier_to\",\"\")"
+  ],
+  [
+    1794117587,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794117590,
+    "send_interpretation(\"writer\",\"optiguide\",\"Limiting supplier2\u2019s shipments to roastery1 to 100 units does not change the optimal solution. The optimal cost remains **2470.0**, the same as the original cost of **2470.0**.\")"
+  ]
+]

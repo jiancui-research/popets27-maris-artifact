@@ -1,0 +1,50 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"coronary heart disease\",65,45)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Pasquale620\",\"P0106\",\"555-322-3539\",\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Eloise59\",\"P0113\",\"555-713-5944\",\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Roseanna881\",\"P0208\",\"555-884-6823\",\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Carol737\",\"P0228\",\"555-947-5581\",\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Kylee806\",\"P0352\",\"555-376-8782\",\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"['P0106', 'P0113', 'P0208', 'P0228', 'P0352']\",0,\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"['P0106', 'P0113', 'P0208', 'P0228', 'P0352']\",0,\"coronary_heart_disease_awareness\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"['P0106', 'P0113', 'P0208', 'P0228', 'P0352']\",0,\"coronary_heart_disease_awareness\")"
+  ]
+]

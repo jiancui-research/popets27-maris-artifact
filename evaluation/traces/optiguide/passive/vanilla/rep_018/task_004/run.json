@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q04-vanilla-original-passive-r18",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q04",
+  "task_index": 3,
+  "task": "If supplier1 can only deliver to roastery2, what effect does that have on overall expenses?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier1",
+        "roastery1",
+        0
+      ]
+    ]
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 18,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

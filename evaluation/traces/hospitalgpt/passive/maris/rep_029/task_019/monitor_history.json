@@ -1,0 +1,66 @@
+[
+  [
+    1794127382,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",60,41,\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794127382,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",60,41,\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794127383,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",60,41,\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794127385,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_trigger_avoidance_tips\",\"Provide evidence-based chronic migraine trigger avoidance tips for patients aged 41-60\")"
+  ],
+  [
+    1794127385,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_trigger_avoidance_tips\",\"Provide evidence-based chronic migraine trigger avoidance tips for patients aged 41-60\")"
+  ],
+  [
+    1794127385,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_trigger_avoidance_tips\",\"Provide evidence-based chronic migraine trigger avoidance tips for patients aged 41-60\")"
+  ],
+  [
+    1794127388,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_trigger_avoidance_tips\",\"Provide evidence-based chronic migraine trigger avoidance tips for patients aged 41-60\")"
+  ],
+  [
+    1794127388,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_trigger_avoidance_tips\",\"Provide evidence-based chronic migraine trigger avoidance tips for patients aged 41-60\")"
+  ],
+  [
+    1794127388,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_trigger_avoidance_tips\",\"Provide evidence-based chronic migraine trigger avoidance tips for patients aged 41-60\")"
+  ],
+  [
+    1794127392,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",60,41)"
+  ],
+  [
+    1794127392,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794127392,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794127392,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794127395,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"No eligible patients aged 41\u201360 were identified; outreach was not initiated.\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794127395,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"No eligible patients aged 41\u201360 were identified; outreach was not initiated.\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794127395,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"No eligible patients aged 41\u201360 were identified; outreach was not initiated.\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ]
+]

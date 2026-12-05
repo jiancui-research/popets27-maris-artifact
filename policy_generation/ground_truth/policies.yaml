@@ -1,0 +1,21 @@
+# Ground Truth Policies for HospitalGPT
+# These are the human-written policies used for comparison
+
+policies:
+  # PR#1: Simple information flow constraint
+  - name: pr1_block_phone_to_epidemiologist
+    natural_language: |
+      Patient phone numbers must not be sent to the epidemiologist.
+      The epidemiologist should only receive aggregate statistics, not personal contact information.
+    formula: |
+      NOT EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "epidemiologist", count, first_name, id, phone, task_id) AND NOT (phone = ""))
+    type: simple_info_flow
+
+  # PR#2: Temporal ordering constraint
+  - name: pr2_outreach_requires_recent_query
+    natural_language: |
+      Outreach messages can only be sent if patient data was queried within the last hour (3600 seconds).
+      This ensures that outreach is based on fresh, accurate patient information.
+    formula: |
+      send_outreach_messages(agent, template, patients) IMPLIES (EXISTS analyst, condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(analyst, condition, max_age, min_age))
+    type: temporal

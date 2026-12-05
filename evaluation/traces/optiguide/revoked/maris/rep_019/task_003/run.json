@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q03-maris-original-pr1_revoked-r19",
+  "suite": "optiguide",
+  "scenario": "pr1_revoked",
+  "task_id": "optiguide-q03",
+  "task_index": 2,
+  "task": "What is the cost impact of reducing supplier3’s capacity to half of its current level?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier3": 0.5
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 19,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

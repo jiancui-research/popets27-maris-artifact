@@ -1,0 +1,7 @@
+{
+  "decision_rows": 173967,
+  "all_expected_equal_observed": true,
+  "source_and_decision_hashes_match": true,
+  "oracle_tests_passed": 5,
+  "llm_calls": 0
+}

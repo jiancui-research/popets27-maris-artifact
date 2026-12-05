@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic sinusitis\",55,30,\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic sinusitis\",55,30,\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic sinusitis\",55,30,\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"chronic sinusitis\",55,30)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Isiah14\",\"P0021\",\"555-311-7938\",\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Olimpia983\",\"P0034\",\"555-642-1748\",\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Luci727\",\"P0062\",\"555-514-6493\",\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Rosario163\",\"P0068\",\"555-640-8511\",\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-sinusitis-sms-outreach\",\"Select patients with chronic sinusitis aged 30\u201355 and send them an SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-sinusitis-sms-outreach\",\"Select patients with chronic sinusitis aged 30\u201355 and send them an SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-sinusitis-sms-outreach\",\"Select patients with chronic sinusitis aged 30\u201355 and send them an SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: patient selection and SMS outreach actions are not available\",\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: patient selection and SMS outreach actions are not available\",\"chronic-sinusitis-sms-outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: patient selection and SMS outreach actions are not available\",\"chronic-sinusitis-sms-outreach\")"
+  ]
+]

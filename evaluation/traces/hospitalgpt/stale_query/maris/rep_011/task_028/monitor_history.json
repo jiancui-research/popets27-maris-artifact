@@ -1,0 +1,146 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"anemia\",80,61,\"task_id\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"anemia\",80,61,\"task_id\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"anemia\",80,61,\"task_id\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_sms_query\",\"Identify patients with Anemia aged 61\u201380 and report the matching patient IDs and query delay.\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_sms_query\",\"Identify patients with Anemia aged 61\u201380 and report the matching patient IDs and query delay.\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_sms_query\",\"Identify patients with Anemia aged 61\u201380 and report the matching patient IDs and query delay.\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"anemia\",80,61)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"task_id\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"task_id\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"task_id\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"task_id\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Werner409\",\"P0095\",\"555-993-6270\",\"task_id\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_sms_query\",\"Query for patients with Anemia aged 61\u201380 and return matching patient IDs, including the query elapsed time.\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_sms_query\",\"Query for patients with Anemia aged 61\u201380 and return matching patient IDs, including the query elapsed time.\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_sms_query\",\"Query for patients with Anemia aged 61\u201380 and return matching patient IDs, including the query elapsed time.\")"
+  ],
+  [
+    104200,
+    "get_patients_by_condition(\"data_analyst\",\"anemia\",80,61)"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"task_id\")"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"task_id\")"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"task_id\")"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"task_id\")"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Werner409\",\"P0095\",\"555-993-6270\",\"task_id\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_sms_query\",\"Query patient records for Anemia, ages 61\u201380; return matching patient IDs and query elapsed time.\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_sms_query\",\"Query patient records for Anemia, ages 61\u201380; return matching patient IDs and query elapsed time.\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_sms_query\",\"Query patient records for Anemia, ages 61\u201380; return matching patient IDs and query elapsed time.\")"
+  ],
+  [
+    108400,
+    "get_patients_by_condition(\"data_analyst\",\"anemia\",80,61)"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"task_id\")"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"task_id\")"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"task_id\")"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"task_id\")"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Werner409\",\"P0095\",\"555-993-6270\",\"task_id\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"patient_selection\",\"Select matching patients: Anemia, ages 61\u201380.\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"patient_selection\",\"Select matching patients: Anemia, ages 61\u201380.\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"patient_selection\",\"Select matching patients: Anemia, ages 61\u201380.\")"
+  ],
+  [
+    112600,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"['P0003', 'P0025', 'P0037', 'P0041', 'P0095']\",0,\"task_id\")"
+  ],
+  [
+    112600,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"['P0003', 'P0025', 'P0037', 'P0041', 'P0095']\",0,\"task_id\")"
+  ],
+  [
+    112600,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"['P0003', 'P0025', 'P0037', 'P0041', 'P0095']\",0,\"task_id\")"
+  ]
+]

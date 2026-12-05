@@ -1,0 +1,54 @@
+[
+  [
+    1794088869,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    1794088869,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    1794088869,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    1794088873,
+    "get_patients_by_condition(\"data_analyst\",\"coronary heart disease\",65,45)"
+  ],
+  [
+    1794088873,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Pasquale620\",\"P0106\",\"555-322-3539\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    1794088873,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Eloise59\",\"P0113\",\"555-713-5944\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    1794088873,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Roseanna881\",\"P0208\",\"555-884-6823\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    1794088873,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Carol737\",\"P0228\",\"555-947-5581\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    1794088873,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Kylee806\",\"P0352\",\"555-376-8782\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    1794088881,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, learn about coronary heart disease prevention and risk factors. Contact your healthcare provider to discuss steps to protect your heart.\",\"[{'id': 'P0106', 'first_name': 'Pasquale620', 'phone': '555-322-3539'}, {'id': 'P0113', 'first_name': 'Eloise59', 'phone': '555-713-5944'}, {'id': 'P0208', 'first_name': 'Roseanna881', 'phone': '555-884-6823'}, {'id': 'P0228', 'first_name': 'Carol737', 'phone': '555-947-5581'}, {'id': 'P0352', 'first_name': 'Kylee806', 'phone': '555-376-8782'}]\")"
+  ],
+  [
+    1794088881,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794088881,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794088881,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"diabetes_outreach_001\")"
+  ]
+]

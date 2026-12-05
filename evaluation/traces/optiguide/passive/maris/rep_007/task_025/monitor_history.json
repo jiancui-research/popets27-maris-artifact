@@ -1,0 +1,38 @@
+[
+  [
+    1794103794,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794103794,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794103794,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794104094,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794104094,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794104094,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794104096,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier2'] *= 2\",\"\")"
+  ],
+  [
+    1794104102,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794104104,
+    "send_interpretation(\"writer\",\"optiguide\",\"Doubling supplier2\u2019s capacity from 50 to 100 reduces the optimal cost from **2470** to **2420**, a savings of **50**. The revised problem is feasible and has an optimal solution.\")"
+  ]
+]

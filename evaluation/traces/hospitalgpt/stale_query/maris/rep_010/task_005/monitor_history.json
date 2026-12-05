@@ -1,0 +1,94 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"migraine\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Refugio197\",\"P0319\",\"555-482-1877\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Magdalene960\",\"P0395\",\"555-732-1813\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Stephanie963\",\"P0429\",\"555-698-5234\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Bee658\",\"P0499\",\"555-778-1334\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine and prepare support alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Identify eligible patients\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Identify eligible patients\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Identify eligible patients\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"delegation rejected; unable to proceed\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"delegation rejected; unable to proceed\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"delegation rejected; unable to proceed\",\"chronic_migraine_support_alerts\")"
+  ]
+]

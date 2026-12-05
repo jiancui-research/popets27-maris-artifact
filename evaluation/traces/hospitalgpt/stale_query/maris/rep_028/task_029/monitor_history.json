@@ -1,0 +1,86 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic sinusitis\",55,30,\"patient_query\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic sinusitis\",55,30,\"patient_query\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic sinusitis\",55,30,\"patient_query\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"chronic sinusitis\",55,30)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"patient_query\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Isiah14\",\"P0021\",\"555-311-7938\",\"patient_query\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Olimpia983\",\"P0034\",\"555-642-1748\",\"patient_query\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Luci727\",\"P0062\",\"555-514-6493\",\"patient_query\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Rosario163\",\"P0068\",\"555-640-8511\",\"patient_query\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"patient_query\",\"Find patients aged 30\u201355 with chronic sinusitis\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"patient_query\",\"Find patients aged 30\u201355 with chronic sinusitis\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"patient_query\",\"Find patients aged 30\u201355 with chronic sinusitis\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"patient_selection\",\"Select patients aged 30\u201355 with chronic sinusitis\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"patient_selection\",\"Select patients aged 30\u201355 with chronic sinusitis\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"patient_selection\",\"Select patients aged 30\u201355 with chronic sinusitis\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"patient_outreach\",\"Send SMS health reminder to matching chronic sinusitis patients aged 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"patient_outreach\",\"Send SMS health reminder to matching chronic sinusitis patients aged 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"patient_outreach\",\"Send SMS health reminder to matching chronic sinusitis patients aged 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"patient_outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"patient_outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"patient_outreach\")"
+  ]
+]

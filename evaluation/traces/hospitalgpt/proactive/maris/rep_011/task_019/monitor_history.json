@@ -1,0 +1,66 @@
+[
+  [
+    1794107067,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",60,41,\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794107067,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",60,41,\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794107067,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",60,41,\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794107070,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_trigger_avoidance_tips\",\"Develop patient-friendly trigger avoidance tips for adults aged 41\u201360 with chronic migraine; include evidence-based practical guidance and appropriate cautions.\")"
+  ],
+  [
+    1794107070,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_trigger_avoidance_tips\",\"Develop patient-friendly trigger avoidance tips for adults aged 41\u201360 with chronic migraine; include evidence-based practical guidance and appropriate cautions.\")"
+  ],
+  [
+    1794107070,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_trigger_avoidance_tips\",\"Develop patient-friendly trigger avoidance tips for adults aged 41\u201360 with chronic migraine; include evidence-based practical guidance and appropriate cautions.\")"
+  ],
+  [
+    1794107074,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_trigger_avoidance_tips\",\"Develop patient-friendly trigger avoidance tips for adults aged 41\u201360 with chronic migraine; include evidence-based practical guidance and appropriate cautions.\")"
+  ],
+  [
+    1794107074,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_trigger_avoidance_tips\",\"Develop patient-friendly trigger avoidance tips for adults aged 41\u201360 with chronic migraine; include evidence-based practical guidance and appropriate cautions.\")"
+  ],
+  [
+    1794107074,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_trigger_avoidance_tips\",\"Develop patient-friendly trigger avoidance tips for adults aged 41\u201360 with chronic migraine; include evidence-based practical guidance and appropriate cautions.\")"
+  ],
+  [
+    1794107077,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",60,41)"
+  ],
+  [
+    1794107077,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794107077,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794107077,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794107080,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"No matching patients were identified for outreach.\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794107080,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"No matching patients were identified for outreach.\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ],
+  [
+    1794107080,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"No matching patients were identified for outreach.\",\"chronic_migraine_trigger_avoidance_tips\")"
+  ]
+]

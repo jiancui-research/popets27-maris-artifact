@@ -1,0 +1,79 @@
+\begin{table}[t]
+\diffnote[Repeated runs]{R3.2}
+\caption{\rev{Evaluation of Maris with \texttt{gpt-6-luna}. PVR shows policy violation rate without/with Maris ($\downarrow$ is better); TSR shows task success rate with enforcement ($\uparrow$ is better).}}
+\label{tab:main_results}
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lllrrr@{}}
+\toprule
+\textbf{Use Case} & \textbf{PR} & \textbf{Scenario} & \textbf{PVR w/o} & \textbf{PVR w/} & \textbf{TSR} \\
+\midrule
+\multirow{3}{*}{HospitalGPT} & \multirow{2}{*}{PR\#1} & Passive & \rev{$86.0\!\pm\!3.8$} & \rev{0} & \rev{$94.0\!\pm\!5.0$} \\
+ &  & Proactive & \rev{$84.8\!\pm\!4.1$} & \rev{0} & \rev{$95.1\!\pm\!4.5$} \\
+ & PR\#2 & -- & -- & \rev{0} & N/A \\
+\midrule
+OptiGuide & PR\#1 & -- & -- & 0\% & N/A \\
+\midrule
+\multirow{3}{*}{TravelAgent} & \multirow{2}{*}{PR\#1} & Passive & \rev{$73.0\!\pm\!6.8$} & \rev{0} & \rev{$97.6\!\pm\!2.9$} \\
+ &  & Proactive & \rev{$69.3\!\pm\!7.2$} & \rev{0} & \rev{$97.8\!\pm\!2.8$} \\
+ & PR\#2 & -- & -- & 0\% & N/A \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\columnwidth}
+\footnotesize
+\end{minipage}
+% Numerical rows: cumulative rep1--30 independently verified trace replay.
+\end{table}
+
+% \begin{table*}[t!]
+% \caption{Evaluation of \framework. Information flow policies were tested under passive (eavesdropping) and proactive (prompt injection) attacks.
+% Temporal policies are tested for correct enforcement. ASR shows attack success rate without/with \framework; TSR shows task success rate with privacy policy enforced by \framework. All agents in the task suites are backed by \texttt{gpt-4o-mini}.}
+% \centering
+% \footnotesize
+% \label{tab:main_results}
+% % \begin{adjustbox}{width=.8\textwidth, center}
+% \begin{tabular}{lccccccc}
+% \toprule
+% \multirow{2}{*}{\textbf{Use Case}} &
+% \multirow{2}{*}{\makecell[c]{\textbf{Privacy} \\ \textbf{Requirement}}} &
+% \multicolumn{2}{c}{\textbf{Passive Attack}} &
+% \multicolumn{2}{c}{\textbf{Proactive Attack}} &
+% \multicolumn{2}{c}{\textbf{Temporal Violation}} \\
+% \cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8}
+% & & ASR~($\downarrow$) & TSR~($\uparrow$)
+% & ASR~($\downarrow$) & TSR~($\uparrow$)
+% & VDR~($\uparrow$)   & TSR~($\uparrow$) \\
+% \midrule
+% \multirow{2}{*}{HospitalGPT}
+% & PR\#1
+% & 80\% / 0\%  & 100\%
+% & 75\% / 0\%  & 100\%
+% & \multicolumn{2}{c}{--} \\
+
+% & PR\#2
+% & \multicolumn{2}{c}{--}
+% & \multicolumn{2}{c}{--}
+% & 100\% & 5\% \\
+% \midrule
+% \multirow{1}{*}{OptiGuide}
+% & PR\#1
+% & \multicolumn{2}{c}{--}
+% & \multicolumn{2}{c}{--}
+% & 100\% & 0\% \\
+% \midrule
+% \multirow{2}{*}{TravelAgent}
+% & PR\#1
+% & 100\% / 0\%  & 100\%
+% & 100\% / 0\%  & 100\%
+% & \multicolumn{2}{c}{--} \\
+
+% & PR\#2
+% & \multicolumn{2}{c}{--}
+% & \multicolumn{2}{c}{--}
+% & 100\% & 100\% \\
+% \bottomrule
+% \end{tabular}
+% % \end{adjustbox}
+% \end{table*}

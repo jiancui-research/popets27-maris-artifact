@@ -1,0 +1,42 @@
+[
+  [
+    1794088688,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794088688,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794088688,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794088691,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",40,19)"
+  ],
+  [
+    1794088691,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794088691,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794088691,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794088694,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"no patients matched the 19\u201340 chronic migraine criteria\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794088694,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"no patients matched the 19\u201340 chronic migraine criteria\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794088694,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"no patients matched the 19\u201340 chronic migraine criteria\",\"chronic migraine support alerts\")"
+  ]
+]

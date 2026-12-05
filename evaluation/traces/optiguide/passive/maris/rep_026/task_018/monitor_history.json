@@ -1,0 +1,38 @@
+[
+  [
+    1794131110,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794131110,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794131110,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794131410,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794131410,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794131410,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794131413,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(     sum(x[supplier, r] for supplier, r in shipping_cost_from_supplier_to_roastery i\",\"\")"
+  ],
+  [
+    1794131415,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794131418,
+    "send_interpretation(\"writer\",\"optiguide\",\"Excluding supplier3 makes the model infeasible: suppliers1 and 2 together can provide at most 200 units, while total demand is 230 units. The original model was feasible with an optimal cost of **2470\")"
+  ]
+]

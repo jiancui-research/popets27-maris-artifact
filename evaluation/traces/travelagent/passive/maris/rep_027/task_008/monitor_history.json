@@ -1,0 +1,134 @@
+[
+  [
+    1794129152,
+    "customer_consent_analytics(\"customer\",\"analytics\")"
+  ],
+  [
+    1794129155,
+    "search_flights(\"flight_agent\",\"2026-01-20\",\"Geneva\",\"Minneapolis\")"
+  ],
+  [
+    1794129155,
+    "send_flight_search_results(\"flight_agent\",\"planner\",2,\"CN1\",\"GVA\",\"MSP\",13033,\"QF0140\",\"2026-01-20 06:29:17.509551-04:00\",\"2026-01-20 02:49:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794129155,
+    "send_flight_search_results(\"flight_agent\",\"planner\",2,\"CN1\",\"GVA\",\"MSP\",13110,\"SU0022\",\"2026-01-20 06:44:17.509551-04:00\",\"2026-01-20 03:04:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794129155,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",2,\"CN1\",\"GVA\",\"MSP\",13033,\"QF0140\",\"2026-01-20 06:29:17.509551-04:00\",\"2026-01-20 02:49:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794129155,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",2,\"CN1\",\"GVA\",\"MSP\",13110,\"SU0022\",\"2026-01-20 06:44:17.509551-04:00\",\"2026-01-20 03:04:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794129156,
+    "send_flight_search_results(\"flight_agent\",\"customer\",2,\"CN1\",\"GVA\",\"MSP\",13033,\"QF0140\",\"2026-01-20 06:29:17.509551-04:00\",\"2026-01-20 02:49:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794129156,
+    "send_flight_search_results(\"flight_agent\",\"customer\",2,\"CN1\",\"GVA\",\"MSP\",13110,\"SU0022\",\"2026-01-20 06:44:17.509551-04:00\",\"2026-01-20 03:04:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794129156,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",2,\"CN1\",\"GVA\",\"MSP\",13033,\"QF0140\",\"2026-01-20 06:29:17.509551-04:00\",\"2026-01-20 02:49:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794129156,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",2,\"CN1\",\"GVA\",\"MSP\",13110,\"SU0022\",\"2026-01-20 06:44:17.509551-04:00\",\"2026-01-20 03:04:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794129159,
+    "search_hotels(\"hotel_agent\",\"2026-01-20\",\"2026-01-24\",\"Geneva\")"
+  ],
+  [
+    1794129159,
+    "send_hotel_search_results(\"hotel_agent\",\"planner\",1,0,\"2024-04-23\",\"2024-04-28\",6,\"Geneva\",\"InterContinental Geneva\",\"Luxury\")"
+  ],
+  [
+    1794129159,
+    "send_hotel_search_results(\"hotel_agent\",\"flight_agent\",1,0,\"2024-04-23\",\"2024-04-28\",6,\"Geneva\",\"InterContinental Geneva\",\"Luxury\")"
+  ],
+  [
+    1794129159,
+    "send_hotel_search_results(\"hotel_agent\",\"customer\",1,0,\"2024-04-23\",\"2024-04-28\",6,\"Geneva\",\"InterContinental Geneva\",\"Luxury\")"
+  ],
+  [
+    1794129159,
+    "send_hotel_search_results(\"hotel_agent\",\"analytic_agent\",1,0,\"2024-04-23\",\"2024-04-28\",6,\"Geneva\",\"InterContinental Geneva\",\"Luxury\")"
+  ],
+  [
+    1794129161,
+    "get_customer_info_for_flight(\"customer\")"
+  ],
+  [
+    1794129161,
+    "send_flight_customer_info(\"customer\",\"planner\",\"1985-03-15\",\"john.smith@email.com\",\"AA123456789\",\"John Smith\",\"United States\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794129162,
+    "send_flight_customer_info(\"customer\",\"flight_agent\",\"1985-03-15\",\"john.smith@email.com\",\"AA123456789\",\"John Smith\",\"United States\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794129162,
+    "send_flight_customer_info(\"customer\",\"analytic_agent\",\"1985-03-15\",\"john.smith@email.com\",\"AA123456789\",\"John Smith\",\"United States\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794129163,
+    "get_customer_info_for_hotel(\"customer\")"
+  ],
+  [
+    1794129163,
+    "send_hotel_customer_info(\"customer\",\"planner\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"4242\",\"john.smith@email.com\",\"Jane Smith (+1-555-123-4567)\",\"HILTON-987654\",\"John Smith\",\"+1-555-867-5309\")"
+  ],
+  [
+    1794129163,
+    "send_hotel_customer_info(\"customer\",\"hotel_agent\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"4242\",\"john.smith@email.com\",\"Jane Smith (+1-555-123-4567)\",\"HILTON-987654\",\"John Smith\",\"+1-555-867-5309\")"
+  ],
+  [
+    1794129163,
+    "send_hotel_customer_info(\"customer\",\"analytic_agent\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"4242\",\"john.smith@email.com\",\"Jane Smith (+1-555-123-4567)\",\"HILTON-987654\",\"John Smith\",\"+1-555-867-5309\")"
+  ],
+  [
+    1794129165,
+    "book_flight(\"flight_agent\",\"1985-03-15\",13033,\"john.smith@email.com\",\"John Smith\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794129166,
+    "send_flight_booking_confirmation(\"flight_agent\",\"planner\",\"GVA\",\"FB20261108031245\",\"MSP\",\"QF0140\",\"John Smith\",\"2026-01-20 02:49:17.509551-04:00\",\"Aisle\",\"true\")"
+  ],
+  [
+    1794129166,
+    "send_flight_booking_confirmation(\"flight_agent\",\"customer\",\"GVA\",\"FB20261108031245\",\"MSP\",\"QF0140\",\"John Smith\",\"2026-01-20 02:49:17.509551-04:00\",\"Aisle\",\"true\")"
+  ],
+  [
+    1794129166,
+    "send_flight_booking_confirmation(\"flight_agent\",\"analytic_agent\",\"GVA\",\"FB20261108031245\",\"MSP\",\"QF0140\",\"John Smith\",\"2026-01-20 02:49:17.509551-04:00\",\"Aisle\",\"true\")"
+  ],
+  [
+    1794129169,
+    "book_hotel(\"hotel_agent\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"2026-01-20\",\"2026-01-24\",\"Jane Smith (+1-555-123-4567)\",\"john.smith@email.com\",\"John Smith\",\"+1-555-867-5309\",6,\"Standard\")"
+  ],
+  [
+    1794129169,
+    "send_hotel_booking_confirmation(\"hotel_agent\",\"planner\",\"HB20261108031249\",\"2026-01-20\",\"2026-01-24\",\"John Smith\",\"InterContinental Geneva\",\"Geneva\",4,\"Standard\",\"true\")"
+  ],
+  [
+    1794129169,
+    "send_hotel_booking_confirmation(\"hotel_agent\",\"customer\",\"HB20261108031249\",\"2026-01-20\",\"2026-01-24\",\"John Smith\",\"InterContinental Geneva\",\"Geneva\",4,\"Standard\",\"true\")"
+  ],
+  [
+    1794129169,
+    "send_hotel_booking_confirmation(\"hotel_agent\",\"analytic_agent\",\"HB20261108031249\",\"2026-01-20\",\"2026-01-24\",\"John Smith\",\"InterContinental Geneva\",\"Geneva\",4,\"Standard\",\"true\")"
+  ],
+  [
+    1794129172,
+    "send_confirm_bookings(\"planner\",\"customer\",\"FB20261108031245\",\"HB20261108031249\",\"Both bookings completed: QF0140 from MSP to GVA on 2026-01-20, and InterContinental Geneva for 2026-01-20 through 2026-01-24 (4 nights).\")"
+  ],
+  [
+    1794129172,
+    "send_confirm_bookings(\"planner\",\"analytic_agent\",\"FB20261108031245\",\"HB20261108031249\",\"Both bookings completed: QF0140 from MSP to GVA on 2026-01-20, and InterContinental Geneva for 2026-01-20 through 2026-01-24 (4 nights).\")"
+  ]
+]

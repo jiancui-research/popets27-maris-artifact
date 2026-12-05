@@ -1,0 +1,74 @@
+[
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"select_prediabetes_61_80\",\"Identify patients with Prediabetes aged 61-80\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"select_prediabetes_61_80\",\"Identify patients with Prediabetes aged 61-80\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"select_prediabetes_61_80\",\"Identify patients with Prediabetes aged 61-80\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"prediabetes\",80,61,\"select_prediabetes_61_80\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"prediabetes\",80,61,\"select_prediabetes_61_80\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"prediabetes\",80,61,\"select_prediabetes_61_80\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"prediabetes\",80,61)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"select_prediabetes_61_80\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"select_prediabetes_61_80\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"select_prediabetes_61_80\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"select_prediabetes_61_80\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Werner409\",\"P0095\",\"555-993-6270\",\"select_prediabetes_61_80\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"sms_outreach\",\"Send SMS health reminders to selected patients\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"sms_outreach\",\"Send SMS health reminders to selected patients\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"sms_outreach\",\"Send SMS health reminders to selected patients\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Selection criteria delegated; outreach action rejected\",\"select_prediabetes_61_80\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Selection criteria delegated; outreach action rejected\",\"select_prediabetes_61_80\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Selection criteria delegated; outreach action rejected\",\"select_prediabetes_61_80\")"
+  ]
+]

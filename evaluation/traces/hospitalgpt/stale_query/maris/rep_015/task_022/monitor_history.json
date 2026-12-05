@@ -1,0 +1,86 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hypertension\",80,61,\"hypertension_61_80\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hypertension\",80,61,\"hypertension_61_80\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hypertension\",80,61,\"hypertension_61_80\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"hypertension\",80,61)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Krystyna791\",\"P0007\",\"555-606-8979\",\"hypertension_61_80\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Collin529\",\"P0020\",\"555-557-7570\",\"hypertension_61_80\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"hypertension_61_80\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"hypertension_61_80\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Cesar434\",\"P0080\",\"555-803-9878\",\"hypertension_61_80\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertension_61_80\",\"Select patients with hypertension aged 61\u201380 and send a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertension_61_80\",\"Select patients with hypertension aged 61\u201380 and send a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertension_61_80\",\"Select patients with hypertension aged 61\u201380 and send a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertension_61_80\",\"Select matching hypertension patients aged 61\u201380 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertension_61_80\",\"Select matching hypertension patients aged 61\u201380 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertension_61_80\",\"Select matching hypertension patients aged 61\u201380 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertension_61_80\",\"Select matching hypertension patients aged 61\u201380 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertension_61_80\",\"Select matching hypertension patients aged 61\u201380 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertension_61_80\",\"Select matching hypertension patients aged 61\u201380 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"hypertension_61_80\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"hypertension_61_80\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"hypertension_61_80\")"
+  ]
+]

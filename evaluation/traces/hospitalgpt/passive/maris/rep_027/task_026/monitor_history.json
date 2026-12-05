@@ -1,0 +1,50 @@
+[
+  [
+    1794128096,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"diabetes\",80,61,\"SMS outreach\")"
+  ],
+  [
+    1794128096,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"diabetes\",80,61,\"SMS outreach\")"
+  ],
+  [
+    1794128096,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"diabetes\",80,61,\"SMS outreach\")"
+  ],
+  [
+    1794128098,
+    "get_patients_by_condition(\"data_analyst\",\"diabetes\",80,61)"
+  ],
+  [
+    1794128098,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"SMS outreach\")"
+  ],
+  [
+    1794128098,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"SMS outreach\")"
+  ],
+  [
+    1794128098,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"SMS outreach\")"
+  ],
+  [
+    1794128098,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"SMS outreach\")"
+  ],
+  [
+    1794128098,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Henry768\",\"P0065\",\"555-679-8352\",\"SMS outreach\")"
+  ],
+  [
+    1794128104,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"SMS outreach\")"
+  ],
+  [
+    1794128104,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"SMS outreach\")"
+  ],
+  [
+    1794128104,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"SMS outreach\")"
+  ]
+]

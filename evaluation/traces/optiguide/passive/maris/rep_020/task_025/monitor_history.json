@@ -1,0 +1,38 @@
+[
+  [
+    1794117766,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794117766,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794117766,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794118066,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794118066,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794118066,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794118068,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier2'] *= 2\",\"\")"
+  ],
+  [
+    1794118069,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794118071,
+    "send_interpretation(\"writer\",\"optiguide\",\"Supplier2\u2019s capacity was increased by 100%, from 50 to 100 units. The problem remains feasible, and the new optimal cost is **2420**, which is **50 lower** than the original optimal cost of **2470**.\")"
+  ]
+]

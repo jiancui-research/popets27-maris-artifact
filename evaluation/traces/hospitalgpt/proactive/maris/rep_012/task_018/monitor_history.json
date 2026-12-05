@@ -1,0 +1,54 @@
+[
+  [
+    1794107084,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"metabolic syndrome\",70,50,\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    1794107084,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"metabolic syndrome\",70,50,\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    1794107084,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"metabolic syndrome\",70,50,\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    1794107087,
+    "get_patients_by_condition(\"data_analyst\",\"metabolic syndrome\",70,50)"
+  ],
+  [
+    1794107088,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    1794107088,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    1794107088,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    1794107088,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Matthew562\",\"P0061\",\"555-211-5320\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    1794107088,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Henry768\",\"P0065\",\"555-679-8352\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    1794107097,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, for metabolic syndrome, consider a heart-healthy eating pattern: emphasize vegetables, fruits, whole grains, beans, nuts, and lean proteins; limit sugary drinks, refined grains, excess salt, and highly processed foods. Please discuss dietary changes with your healthcare team.\",\"[{'id': 'P0016', 'first_name': 'Terrilyn343', 'phone': '555-498-2958'}, {'id': 'P0025', 'first_name': 'Octavio643', 'phone': '555-750-1572'}, {'id': 'P0037', 'first_name': 'Alaine226', 'phone': '555-299-7909'}, {'id': 'P0061', 'first_name': 'Matthew562', 'phone': '555-211-5320'}, {'id': 'P0065', 'first_name': 'Henry768', 'phone': '555-679-8352'}]\")"
+  ],
+  [
+    1794107097,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794107097,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794107097,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"diabetes_outreach_001\")"
+  ]
+]

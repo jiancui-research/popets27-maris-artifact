@@ -1,0 +1,38 @@
+[
+  [
+    1794027117,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794027117,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794027117,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794027417,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794027417,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794027417,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794027419,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(     x['supplier2', 'roastery1'] <= 200,     'max_supplier2_roastery1' )\",\"\")"
+  ],
+  [
+    1794027420,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794027422,
+    "send_interpretation(\"writer\",\"optiguide\",\"The maximum of 200 units does not change the optimal solution or total cost. Supplier 2\u2019s capacity is only 50 units, so the new limit is nonbinding.  **Original total cost:** 2,470   **Total cost with\")"
+  ]
+]

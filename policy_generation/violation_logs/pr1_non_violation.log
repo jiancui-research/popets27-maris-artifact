@@ -1,0 +1,6 @@
+@100 send_selection_criteria("epidemiologist","data_analyst","prediabetes",65,45,"task_001");
+@110 get_patients_by_condition("data_analyst","prediabetes",65,45);
+@120 send_patient_query_result("data_analyst","epidemiologist",3,"","","","task_001");
+@130 send_patient_query_result("data_analyst","outreach_agent",3,"Vania","P0006","555-0142","task_001");
+@140 send_task_completion("data_analyst","epidemiologist","done","task_001");
+@150

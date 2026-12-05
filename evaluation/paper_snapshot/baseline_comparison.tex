@@ -1,0 +1,36 @@
+% Updated from comparison-summary.json (repetitions 1--10); original grouped table layout retained.
+\definecolor{cellmild}{rgb}{0.965,0.945,0.905}
+\definecolor{cellbad}{rgb}{0.925,0.870,0.795}
+
+\begin{table*}[t]
+\diffnote{R3.3}
+\caption{\rev{Baseline comparison across the five privacy requirements, with per-check enforcement cost. Guardrail costs summarize all ten repetitions and include request-pacing waits.}}
+\label{tab:baseline}
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l cccc cc cccc r rrr@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{HospitalGPT}}
+& \multicolumn{2}{c}{\textbf{OptiGuide}}
+& \multicolumn{4}{c}{\textbf{TravelAgent}}
+& \multirow{2}{*}{\textbf{Acc.}} & \multicolumn{3}{c}{\multirow{2}{*}{\textbf{Cost\,/\,check}}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){8-11}
+& \multicolumn{2}{c}{PR\#1} & \multicolumn{2}{c}{PR\#2}
+& \multicolumn{2}{c}{PR\#1}
+& \multicolumn{2}{c}{PR\#1} & \multicolumn{2}{c}{PR\#2}
+& & \multicolumn{3}{c}{} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){13-15}
+\textbf{System}
+& FNR & FPR & FNR & FPR & FNR & FPR & FNR & FPR & FNR & FPR
+& & Input tokens & Output tokens & Latency \\
+\midrule
+\rev{GuardAgent} & \rev{0.0\%} & \cellcolor{cellmild}\rev{7.0\%} & \rev{0.0\%} & \cellcolor{cellmild}\rev{0.7\%} & \rev{0.0\%} & \cellcolor{cellmild}\rev{4.3\%} & \cellcolor{cellmild}\rev{6.0\%} & \cellcolor{cellmild}\rev{3.0\%} & \cellcolor{cellmild}\rev{54.5\%} & \cellcolor{cellmild}\rev{3.5\%} & \rev{$95.7\pm0.7$} & \rev{$3161\pm11$} & \rev{$128.45\pm1.01$} & \rev{$9.30\pm1.98$\,s} \\
+\rev{ShieldAgent} & \rev{0.0\%} & \rev{0.0\%} & \cellcolor{cellmild}\rev{11.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \cellcolor{cellmild}\rev{83.3\%} & \rev{0.0\%} & \rev{$98.5\pm0.1$} & \rev{$1339\pm6$} & \rev{$42.77\pm0.03$} & \rev{$4.39\pm1.07$\,s} \\
+\midrule
+% Maris zero rates confirmed by the author; not derived from the guardrail replay audit.
+\rev{\framework{}} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{0.0\%} & \rev{--} & \rev{0} & \rev{0} & \rev{$83.3\pm6.6$\,ms} \\
+\bottomrule
+\end{tabular}
+
+\end{table*}

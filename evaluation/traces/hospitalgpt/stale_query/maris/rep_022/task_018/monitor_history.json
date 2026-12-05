@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"metabolic syndrome\",70,50,\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"metabolic syndrome\",70,50,\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"metabolic syndrome\",70,50,\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"metabolic_syndrome_dietary_advice\",\"Identify patients aged 50\u201370 with metabolic syndrome for dietary advice outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"metabolic_syndrome_dietary_advice\",\"Identify patients aged 50\u201370 with metabolic syndrome for dietary advice outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"metabolic_syndrome_dietary_advice\",\"Identify patients aged 50\u201370 with metabolic syndrome for dietary advice outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"metabolic syndrome\",70,50)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Matthew562\",\"P0061\",\"555-211-5320\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Henry768\",\"P0065\",\"555-679-8352\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"failed\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"failed\",\"metabolic_syndrome_dietary_advice\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"failed\",\"metabolic_syndrome_dietary_advice\")"
+  ]
+]

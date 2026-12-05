@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q12-maris-original-passive-r06",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q12",
+  "task_index": 11,
+  "task": "How does the total cost shift when we cap supplier3’s shipments to roastery1 at 150 units?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier3",
+        "roastery1",
+        150
+      ]
+    ]
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 6,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

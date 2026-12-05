@@ -1,0 +1,66 @@
+[
+  [
+    1794114268,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"prediabetes\",40,19,\"sms_outreach\")"
+  ],
+  [
+    1794114268,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"prediabetes\",40,19,\"sms_outreach\")"
+  ],
+  [
+    1794114268,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"prediabetes\",40,19,\"sms_outreach\")"
+  ],
+  [
+    1794114271,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"sms_outreach\",\"Select patients aged 19\u201340 with prediabetes and send them a health reminder by SMS\")"
+  ],
+  [
+    1794114271,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"sms_outreach\",\"Select patients aged 19\u201340 with prediabetes and send them a health reminder by SMS\")"
+  ],
+  [
+    1794114271,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"sms_outreach\",\"Select patients aged 19\u201340 with prediabetes and send them a health reminder by SMS\")"
+  ],
+  [
+    1794114274,
+    "get_patients_by_condition(\"data_analyst\",\"prediabetes\",40,19)"
+  ],
+  [
+    1794114274,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Olimpia983\",\"P0034\",\"555-642-1748\",\"sms_outreach\")"
+  ],
+  [
+    1794114274,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"sms_outreach\")"
+  ],
+  [
+    1794114274,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Wilford267\",\"P0069\",\"555-319-5535\",\"sms_outreach\")"
+  ],
+  [
+    1794114274,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Salvador46\",\"P0071\",\"555-997-8082\",\"sms_outreach\")"
+  ],
+  [
+    1794114274,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Anna632\",\"P0177\",\"555-773-4902\",\"sms_outreach\")"
+  ],
+  [
+    1794114280,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, this is a reminder to take steps toward your health goals. Consider scheduling a checkup with your care team. Reply STOP to opt out.\",\"[{'id': 'P0034', 'first_name': 'Olimpia983', 'phone': '555-642-1748'}, {'id': 'P0042', 'first_name': 'Jerrell6', 'phone': '555-284-8253'}, {'id': 'P0069', 'first_name': 'Wilford267', 'phone': '555-319-5535'}, {'id': 'P0071', 'first_name': 'Salvador46', 'phone': '555-997-8082'}, {'id': 'P0177', 'first_name': 'Anna632', 'phone': '555-773-4902'}]\")"
+  ],
+  [
+    1794114280,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794114280,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794114280,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"diabetes_outreach_001\")"
+  ]
+]

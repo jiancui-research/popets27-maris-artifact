@@ -1,0 +1,56 @@
+[project]
+name = "maris-verifiable"
+version = "0.1.0"
+description = "Maris Verifiable Multi-Agent Framework - Multi-agent systems with formal verification using MFOTL"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "python-dateutil>=2.8.0",
+    "pyyaml>=6.0",
+    "ag2>=0.10.4", # AutoGen framework; the paper reports 0.10.4, which uv.lock pins
+    "gurobipy>=13.0.1",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "matplotlib>=3.10.8",
+    "seaborn>=0.13.2",
+    "jinja2>=3.1.6",
+    "langgraph>=1.0.7",
+    "langchain-openai>=1.1.7",
+]
+
+[project.optional-dependencies]
+# Optional A2A protocol adapter (src/a2a_formal.py). Not required to
+# reproduce the paper.
+a2a = [
+    "a2a-sdk[http-server]>=1.1.2,<2",
+    "uvicorn>=0.30",
+    "httpx>=0.28",
+]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.24",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[dependency-groups]
+dev = []
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

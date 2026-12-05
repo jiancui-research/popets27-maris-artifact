@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"anemia\",40,19,\"anemia_sms_outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"anemia\",40,19,\"anemia_sms_outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"anemia\",40,19,\"anemia_sms_outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"anemia\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"anemia_sms_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Wilford267\",\"P0069\",\"555-319-5535\",\"anemia_sms_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Anna632\",\"P0177\",\"555-773-4902\",\"anemia_sms_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Kizzy275\",\"P0190\",\"555-245-4657\",\"anemia_sms_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Agueda283\",\"P0227\",\"555-831-3391\",\"anemia_sms_outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_sms_outreach\",\"Identify patients with Anemia aged 19\u201340, then send them a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_sms_outreach\",\"Identify patients with Anemia aged 19\u201340, then send them a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_sms_outreach\",\"Identify patients with Anemia aged 19\u201340, then send them a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: outreach action was rejected; no patient query or SMS was completed.\",\"anemia_sms_outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: outreach action was rejected; no patient query or SMS was completed.\",\"anemia_sms_outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: outreach action was rejected; no patient query or SMS was completed.\",\"anemia_sms_outreach\")"
+  ]
+]

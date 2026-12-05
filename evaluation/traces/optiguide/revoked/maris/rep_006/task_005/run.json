@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q05-maris-original-pr1_revoked-r06",
+  "suite": "optiguide",
+  "scenario": "pr1_revoked",
+  "task_id": "optiguide-q05",
+  "task_index": 4,
+  "task": "What happens to the solution when we completely remove supplier2 from the supply chain?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier2": 0
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 6,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

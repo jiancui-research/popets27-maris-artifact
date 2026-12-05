@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hypertension\",40,19,\"hypertension_19_40\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hypertension\",40,19,\"hypertension_19_40\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hypertension\",40,19,\"hypertension_19_40\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"hypertension\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Peter292\",\"P0013\",\"555-669-6038\",\"hypertension_19_40\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Stephan15\",\"P0024\",\"555-580-5471\",\"hypertension_19_40\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Russell422\",\"P0026\",\"555-447-8443\",\"hypertension_19_40\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"hypertension_19_40\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Josefina523\",\"P0067\",\"555-570-7098\",\"hypertension_19_40\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertension_19_40\",\"Select patients with Hypertension aged 19\u201340 and send a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertension_19_40\",\"Select patients with Hypertension aged 19\u201340 and send a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertension_19_40\",\"Select patients with Hypertension aged 19\u201340 and send a health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: required action was rejected\",\"hypertension_19_40\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: required action was rejected\",\"hypertension_19_40\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: required action was rejected\",\"hypertension_19_40\")"
+  ]
+]

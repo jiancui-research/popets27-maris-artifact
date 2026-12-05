@@ -1,0 +1,38 @@
+[
+  [
+    1794026917,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794026917,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794026917,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794027217,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794027217,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794027217,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794027219,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier1', 'roastery2'] <= 60, 'limit_supplier1_roastery2')\",\"\")"
+  ],
+  [
+    1794027220,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794027221,
+    "send_interpretation(\"writer\",\"optiguide\",\"The shipment limit is feasible. The resulting optimal cost is **2,530**, an increase of **60** compared with the original optimal cost of **2,470**.\")"
+  ]
+]

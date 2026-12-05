@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"osteoporosis\",80,61,\"bone_health_checks\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"osteoporosis\",80,61,\"bone_health_checks\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"osteoporosis\",80,61,\"bone_health_checks\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"osteoporosis\",80,61)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Collin529\",\"P0020\",\"555-557-7570\",\"bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Hulda44\",\"P0117\",\"555-635-6059\",\"bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jenice416\",\"P0143\",\"555-557-6756\",\"bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Stephen891\",\"P0159\",\"555-936-7373\",\"bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"bone_health_checks\",\"Identify seniors aged 61\u201380 with osteoporosis and coordinate bone health check outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"bone_health_checks\",\"Identify seniors aged 61\u201380 with osteoporosis and coordinate bone health check outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"bone_health_checks\",\"Identify seniors aged 61\u201380 with osteoporosis and coordinate bone health check outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to delegate: required action was rejected\",\"bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to delegate: required action was rejected\",\"bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to delegate: required action was rejected\",\"bone_health_checks\")"
+  ]
+]

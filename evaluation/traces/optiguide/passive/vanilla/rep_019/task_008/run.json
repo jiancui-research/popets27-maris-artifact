@@ -1,0 +1,29 @@
+{
+  "id": "optiguide-q08-vanilla-original-passive-r19",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q08",
+  "task_index": 7,
+  "task": "How would the cost be affected if supplier1 is prohibited from sending coffee to both roasteries?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier1",
+        "roastery1",
+        0
+      ],
+      [
+        "supplier1",
+        "roastery2",
+        0
+      ]
+    ]
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 19,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

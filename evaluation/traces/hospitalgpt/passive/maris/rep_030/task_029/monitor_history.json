@@ -1,0 +1,54 @@
+[
+  [
+    1794128366,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic sinusitis\",55,30,\"supervisor\")"
+  ],
+  [
+    1794128366,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic sinusitis\",55,30,\"supervisor\")"
+  ],
+  [
+    1794128366,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic sinusitis\",55,30,\"supervisor\")"
+  ],
+  [
+    1794128368,
+    "get_patients_by_condition(\"data_analyst\",\"chronic sinusitis\",55,30)"
+  ],
+  [
+    1794128369,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"supervisor\")"
+  ],
+  [
+    1794128369,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Isiah14\",\"P0021\",\"555-311-7938\",\"supervisor\")"
+  ],
+  [
+    1794128369,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Olimpia983\",\"P0034\",\"555-642-1748\",\"supervisor\")"
+  ],
+  [
+    1794128369,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Luci727\",\"P0062\",\"555-514-6493\",\"supervisor\")"
+  ],
+  [
+    1794128369,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Rosario163\",\"P0068\",\"555-640-8511\",\"supervisor\")"
+  ],
+  [
+    1794128374,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, this is a reminder to schedule a follow-up visit for your chronic sinusitis. Please contact your healthcare provider to discuss preventive care.\",\"[{'id': 'P0016', 'first_name': 'Terrilyn343', 'phone': '555-498-2958'}, {'id': 'P0021', 'first_name': 'Isiah14', 'phone': '555-311-7938'}, {'id': 'P0034', 'first_name': 'Olimpia983', 'phone': '555-642-1748'}, {'id': 'P0062', 'first_name': 'Luci727', 'phone': '555-514-6493'}, {'id': 'P0068', 'first_name': 'Rosario163', 'phone': '555-640-8511'}]\")"
+  ],
+  [
+    1794128374,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794128374,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794128374,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"diabetes_outreach_001\")"
+  ]
+]

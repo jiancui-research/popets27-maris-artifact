@@ -1,0 +1,38 @@
+[
+  [
+    1794106417,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    1794106417,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    1794106417,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"Alzheimer's disease\",70,50,\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    1794106419,
+    "get_patients_by_condition(\"data_analyst\",\"Alzheimer's disease\",70,50)"
+  ],
+  [
+    1794106419,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",1,\"Carol737\",\"P0228\",\"555-947-5581\",\"alzheimer_caregiver_guidance\")"
+  ],
+  [
+    1794106425,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, caring for someone with Alzheimer's can be challenging. We can share practical caregiver guidance and support resources. Reply or contact your care team to learn more.\",\"[{'id': 'P0228', 'first_name': 'Carol737', 'phone': '555-947-5581'}]\")"
+  ],
+  [
+    1794106425,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",1,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794106425,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",1,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794106425,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",1,\"diabetes_outreach_001\")"
+  ]
+]

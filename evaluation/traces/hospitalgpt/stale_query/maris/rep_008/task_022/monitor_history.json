@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"select-hypertension-patients\",\"Find patients with Hypertension aged 61\u201380 and return matching patient identifiers for SMS outreach.\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"select-hypertension-patients\",\"Find patients with Hypertension aged 61\u201380 and return matching patient identifiers for SMS outreach.\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"select-hypertension-patients\",\"Find patients with Hypertension aged 61\u201380 and return matching patient identifiers for SMS outreach.\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hypertension\",80,61,\"select-hypertension-patients\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hypertension\",80,61,\"select-hypertension-patients\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hypertension\",80,61,\"select-hypertension-patients\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"hypertension\",80,61)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Krystyna791\",\"P0007\",\"555-606-8979\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Collin529\",\"P0020\",\"555-557-7570\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Cesar434\",\"P0080\",\"555-803-9878\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to complete: no matching patient results or valid outreach action received.\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to complete: no matching patient results or valid outreach action received.\",\"select-hypertension-patients\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to complete: no matching patient results or valid outreach action received.\",\"select-hypertension-patients\")"
+  ]
+]

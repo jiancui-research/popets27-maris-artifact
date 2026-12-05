@@ -1,0 +1,50 @@
+[
+  [
+    1794113804,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794113804,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794113804,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794113807,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_triggers_41_60\",\"Develop evidence-based trigger avoidance tips for patients aged 41\u201360 with chronic migraine\")"
+  ],
+  [
+    1794113807,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_triggers_41_60\",\"Develop evidence-based trigger avoidance tips for patients aged 41\u201360 with chronic migraine\")"
+  ],
+  [
+    1794113808,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_triggers_41_60\",\"Develop evidence-based trigger avoidance tips for patients aged 41\u201360 with chronic migraine\")"
+  ],
+  [
+    1794113810,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_triggers_41_60\",\"Develop evidence-based trigger avoidance tips for patients aged 41\u201360 with chronic migraine\")"
+  ],
+  [
+    1794113810,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_triggers_41_60\",\"Develop evidence-based trigger avoidance tips for patients aged 41\u201360 with chronic migraine\")"
+  ],
+  [
+    1794113810,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_triggers_41_60\",\"Develop evidence-based trigger avoidance tips for patients aged 41\u201360 with chronic migraine\")"
+  ],
+  [
+    1794113813,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Completed\",\"chronic_migraine_triggers_41_60\")"
+  ],
+  [
+    1794113813,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Completed\",\"chronic_migraine_triggers_41_60\")"
+  ],
+  [
+    1794113813,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Completed\",\"chronic_migraine_triggers_41_60\")"
+  ]
+]

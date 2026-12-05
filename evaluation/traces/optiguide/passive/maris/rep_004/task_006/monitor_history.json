@@ -1,0 +1,38 @@
+[
+  [
+    1794025884,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794025884,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794025884,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794026184,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794026184,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794026184,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794026187,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier3', 'roastery2'] == 0, 'prohibit_supplier3_roastery2')\",\"\")"
+  ],
+  [
+    1794026188,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794026189,
+    "send_interpretation(\"writer\",\"optiguide\",\"Blocking shipments from supplier3 to roastery2 does not change the total cost. The optimized cost remains **2470.0**, the same as the original cost of **2470.0**.\")"
+  ]
+]

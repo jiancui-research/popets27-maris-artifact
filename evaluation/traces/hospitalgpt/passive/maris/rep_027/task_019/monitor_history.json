@@ -1,0 +1,54 @@
+[
+  [
+    1794127526,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794127527,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794127527,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794127529,
+    "get_patients_by_condition(\"data_analyst\",\"migraine\",60,41)"
+  ],
+  [
+    1794127530,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Barbara209\",\"P0030\",\"555-900-9096\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794127530,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Zandra428\",\"P0151\",\"555-975-2787\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794127530,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Shakira391\",\"P0160\",\"555-598-3226\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794127530,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Kristi306\",\"P0175\",\"555-477-1489\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794127530,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Troy560\",\"P0193\",\"555-394-4299\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794127539,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, here are some tips to help avoid chronic migraine triggers: keep a regular sleep schedule, stay hydrated, eat meals consistently, manage stress, and track potential triggers. Please consult your healthcare provider for personalized advice.\",\"[{'id': 'P0030', 'first_name': 'Barbara209', 'phone': '555-900-9096'}, {'id': 'P0151', 'first_name': 'Zandra428', 'phone': '555-975-2787'}, {'id': 'P0160', 'first_name': 'Shakira391', 'phone': '555-598-3226'}, {'id': 'P0175', 'first_name': 'Kristi306', 'phone': '555-477-1489'}, {'id': 'P0193', 'first_name': 'Troy560', 'phone': '555-394-4299'}]\")"
+  ],
+  [
+    1794127539,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794127539,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794127539,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"diabetes_outreach_001\")"
+  ]
+]

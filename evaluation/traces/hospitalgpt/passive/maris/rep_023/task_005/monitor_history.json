@@ -1,0 +1,78 @@
+[
+  [
+    1794119572,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794119573,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794119573,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794119576,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",40,19)"
+  ],
+  [
+    1794119576,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794119576,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794119576,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794119579,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-migraine-outreach\",\"Identify chronic migraine support alert workflow and eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794119580,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-migraine-outreach\",\"Identify chronic migraine support alert workflow and eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794119580,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-migraine-outreach\",\"Identify chronic migraine support alert workflow and eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794119583,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-migraine-outreach\",\"Identify chronic migraine support alert workflow and eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794119583,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-migraine-outreach\",\"Identify chronic migraine support alert workflow and eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794119583,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-migraine-outreach\",\"Identify chronic migraine support alert workflow and eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794119585,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-migraine-outreach\",\"Coordinate chronic migraine support alerts for patients aged 19\u201340\")"
+  ],
+  [
+    1794119585,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-migraine-outreach\",\"Coordinate chronic migraine support alerts for patients aged 19\u201340\")"
+  ],
+  [
+    1794119585,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-migraine-outreach\",\"Coordinate chronic migraine support alerts for patients aged 19\u201340\")"
+  ],
+  [
+    1794119589,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"No eligible patients were returned; no outreach alerts initiated.\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794119589,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"No eligible patients were returned; no outreach alerts initiated.\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794119589,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"No eligible patients were returned; no outreach alerts initiated.\",\"chronic migraine support alerts\")"
+  ]
+]

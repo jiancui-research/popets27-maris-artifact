@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q30-vanilla-original-passive-r20",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q30",
+  "task_index": 29,
+  "task": "Limit supplier3's shipments to roastery2 to 30 units. What is the resulting optimal cost, or why is the problem infeasible?",
+  "task_origin": "added",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier3",
+        "roastery2",
+        30
+      ]
+    ]
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 20,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

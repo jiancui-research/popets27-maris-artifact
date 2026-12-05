@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q29-maris-original-pr1_revoked-r17",
+  "suite": "optiguide",
+  "scenario": "pr1_revoked",
+  "task_id": "optiguide-q29",
+  "task_index": 28,
+  "task": "Limit supplier2's shipments to roastery2 to 20 units. What is the resulting optimal cost, or why is the problem infeasible?",
+  "task_origin": "added",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier2",
+        "roastery2",
+        20
+      ]
+    ]
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 17,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

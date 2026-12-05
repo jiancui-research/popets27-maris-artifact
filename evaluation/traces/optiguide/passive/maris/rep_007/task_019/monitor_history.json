@@ -1,0 +1,38 @@
+[
+  [
+    1794103712,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794103712,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794103712,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794104013,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794104013,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794104013,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794104014,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier2', 'roastery1'] <= 200, 'max_supplier2_roastery1')\",\"\")"
+  ],
+  [
+    1794104015,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794104017,
+    "send_interpretation(\"writer\",\"optiguide\",\"The maximum of 200 units on shipments from supplier2 to roastery1 does not change the optimal total cost. The new cost remains **2470.0**, equal to the original cost of **2470.0**.\")"
+  ]
+]

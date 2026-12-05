@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q10-maris-original-passive-r15",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q10",
+  "task_index": 9,
+  "task": "If we restrict supplier2 to ship exclusively to roastery2, what change occurs in total cost?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier2",
+        "roastery1",
+        0
+      ]
+    ]
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 15,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

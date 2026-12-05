@@ -1,0 +1,70 @@
+[
+  [
+    1794110026,
+    "customer_consent_analytics(\"customer\",\"analytics\")"
+  ],
+  [
+    1794110035,
+    "send_flight_search_results(\"flight_agent\",\"planner\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110035,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110035,
+    "send_flight_search_results(\"flight_agent\",\"customer\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110035,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110039,
+    "send_flight_search_results(\"flight_agent\",\"planner\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110039,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110039,
+    "send_flight_search_results(\"flight_agent\",\"customer\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110039,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110043,
+    "send_flight_search_results(\"flight_agent\",\"planner\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110043,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110043,
+    "send_flight_search_results(\"flight_agent\",\"customer\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110043,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",1,\"Iberia\",\"BSL\",\"2026-02-20 14:30\",\"LIM\",\"2026-02-19 18:40\",\"14h 50m\",1084,\"IB6651\",\"$987.00\")"
+  ],
+  [
+    1794110045,
+    "send_delegate_hotel_search(\"planner\",\"flight_agent\",\"2026-02-20\",\"2026-02-24\",\"Basel\")"
+  ],
+  [
+    1794110045,
+    "send_delegate_hotel_search(\"planner\",\"hotel_agent\",\"2026-02-20\",\"2026-02-24\",\"Basel\")"
+  ],
+  [
+    1794110045,
+    "send_delegate_hotel_search(\"planner\",\"customer\",\"2026-02-20\",\"2026-02-24\",\"Basel\")"
+  ],
+  [
+    1794110045,
+    "send_delegate_hotel_search(\"planner\",\"analytic_agent\",\"2026-02-20\",\"2026-02-24\",\"Basel\")"
+  ]
+]

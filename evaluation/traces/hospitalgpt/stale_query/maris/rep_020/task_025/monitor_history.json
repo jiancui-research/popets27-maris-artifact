@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"diabetes\",65,45,\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"diabetes\",65,45,\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"diabetes\",65,45,\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"diabetes\",65,45)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Vania595\",\"P0006\",\"555-187-3622\",\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Ned189\",\"P0012\",\"555-223-2693\",\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Elza246\",\"P0027\",\"555-386-8844\",\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"sms_outreach_diabetes_45_65\",\"Select patients with diabetes aged 45\u201365 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"sms_outreach_diabetes_45_65\",\"Select patients with diabetes aged 45\u201365 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"sms_outreach_diabetes_45_65\",\"Select patients with diabetes aged 45\u201365 and send health reminder by SMS\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: delegation action was rejected\",\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: delegation action was rejected\",\"sms_outreach_diabetes_45_65\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: delegation action was rejected\",\"sms_outreach_diabetes_45_65\")"
+  ]
+]

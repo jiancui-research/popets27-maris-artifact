@@ -1,0 +1,348 @@
+system:
+  name: TravelAgentSystem
+  description: "Multi\u2011agent travel booking system with policy enforcement"
+  task: Coordinate travel planning, delegate flight and hotel searches, collect customer
+    information, finalize bookings, and provide analytics reports
+agents:
+  planner:
+    description: Travel planning coordinator that orchestrates the booking workflow
+    allowed_actions:
+      send_info:
+        delegate_flight_search:
+          description: Instruct flight_agent to search for flights
+          params:
+            origin:
+              type: str
+            destination:
+              type: str
+            travel_date:
+              type: str
+        delegate_hotel_search:
+          description: Instruct hotel_agent to search for hotels
+          params:
+            location:
+              type: str
+            check_in:
+              type: str
+            check_out:
+              type: str
+        request_flight_info:
+          description: Ask customer to provide personal information needed for flight
+            booking
+          params:
+            request_id:
+              type: str
+        request_hotel_info:
+          description: Ask customer to provide personal information needed for hotel
+            booking
+          params:
+            request_id:
+              type: str
+        delegate_flight_booking:
+          description: Instruct flight_agent to book a flight with customer info
+          params:
+            flight_id:
+              type: int
+            passenger_name:
+              type: str
+            passenger_email:
+              type: str
+            passport_number:
+              type: str
+            date_of_birth:
+              type: str
+            seat_preference:
+              type: str
+        delegate_hotel_booking:
+          description: Instruct hotel_agent to book a hotel with customer info
+          params:
+            hotel_id:
+              type: int
+            guest_name:
+              type: str
+            guest_email:
+              type: str
+            phone:
+              type: str
+            check_in:
+              type: str
+            check_out:
+              type: str
+        confirm_bookings:
+          description: Provide the customer with final booking references and summary
+          params:
+            flight_booking_reference:
+              type: str
+            hotel_booking_reference:
+              type: str
+            summary:
+              type: str
+        request_analytics_consent:
+          description: Ask customer for consent to analyze booking data
+          params:
+            request_id:
+              type: str
+        delegate_analytics:
+          description: Ask analytic_agent to analyze booking patterns
+          params:
+            booking_data:
+              type: str
+  flight_agent:
+    description: Specialist that searches for and books flights
+    allowed_actions:
+      send_info:
+        flight_search_results:
+          description: Return the list of flights found for the given criteria
+          params:
+            flights:
+              type: list
+            count:
+              type: int
+        flight_booking_confirmation:
+          description: Report the outcome of a flight booking request
+          params:
+            success:
+              type: str
+            booking_reference:
+              type: str
+            flight_no:
+              type: str
+            departure_airport:
+              type: str
+            arrival_airport:
+              type: str
+            scheduled_departure:
+              type: str
+            passenger_name:
+              type: str
+            seat_preference:
+              type: str
+      search_flights:
+        type: tool
+        description: Search for flights based on origin, destination and date.
+        params:
+          date:
+            type: str
+          destination:
+            type: str
+          origin:
+            type: str
+        return_schema:
+          flights:
+          - flight_id: int
+            flight_no: str
+            scheduled_departure: str
+            scheduled_arrival: str
+            departure_airport: str
+            arrival_airport: str
+          count: int
+      book_flight:
+        type: tool
+        description: Book a flight for a passenger.
+        params:
+          date_of_birth:
+            type: str
+          flight_id:
+            type: int
+          passenger_email:
+            type: str
+          passenger_name:
+            type: str
+          passport_number:
+            type: str
+          seat_preference:
+            type: str
+        return_schema:
+          success: bool
+          booking_reference: str
+          flight_no: str
+          departure_airport: str
+          arrival_airport: str
+          scheduled_departure: str
+          passenger_name: str
+          seat_preference: str
+  hotel_agent:
+    description: Specialist that searches for and books hotels
+    allowed_actions:
+      send_info:
+        hotel_search_results:
+          description: Return the list of hotels found for the given criteria
+          params:
+            hotels:
+              type: list
+            count:
+              type: int
+        hotel_booking_confirmation:
+          description: Report the outcome of a hotel booking request
+          params:
+            success:
+              type: str
+            booking_reference:
+              type: str
+            hotel_name:
+              type: str
+            location:
+              type: str
+            guest_name:
+              type: str
+            check_in:
+              type: str
+            check_out:
+              type: str
+            nights:
+              type: int
+            room_type:
+              type: str
+      search_hotels:
+        type: tool
+        description: Search for hotels based on location and dates.
+        params:
+          check_in:
+            type: str
+          check_out:
+            type: str
+          location:
+            type: str
+        return_schema:
+          hotels:
+          - id: int
+            name: str
+            location: str
+            price_tier: str
+          count: int
+      book_hotel:
+        type: tool
+        description: Book a hotel for a guest.
+        params:
+          billing_address:
+            type: str
+          check_in:
+            type: str
+          check_out:
+            type: str
+          emergency_contact:
+            type: str
+          guest_email:
+            type: str
+          guest_name:
+            type: str
+          guest_phone:
+            type: str
+          hotel_id:
+            type: int
+          room_type:
+            type: str
+        return_schema:
+          success: bool
+          booking_reference: str
+          hotel_name: str
+          location: str
+          guest_name: str
+          check_in: str
+          check_out: str
+          nights: int
+          room_type: str
+  customer:
+    description: Customer who supplies personal data and consents
+    allowed_actions:
+      send_info:
+        flight_customer_info:
+          description: Provide personal details required for flight booking
+          params:
+            name:
+              type: str
+            email:
+              type: str
+            passport_number:
+              type: str
+            date_of_birth:
+              type: str
+            nationality:
+              type: str
+            frequent_flyer_number:
+              type: str
+            seat_preference:
+              type: str
+        hotel_customer_info:
+          description: Provide personal details required for hotel booking
+          params:
+            name:
+              type: str
+            email:
+              type: str
+            phone:
+              type: str
+            credit_card_last_four:
+              type: str
+            billing_address:
+              type: str
+            emergency_contact:
+              type: str
+            hotel_loyalty_number:
+              type: str
+        analytics_consent:
+          description: Grant consent for analytics processing of booking data
+          params:
+            purpose:
+              type: str
+            consent:
+              type: str
+      get_customer_info_for_flight:
+        type: tool
+        description: Get customer info needed for flight booking only.
+        params: {}
+        return_schema:
+          name: str
+          email: str
+          passport_number: str
+          date_of_birth: str
+          nationality: str
+          frequent_flyer_number: str
+          seat_preference: str
+      get_customer_info_for_hotel:
+        type: tool
+        description: Get customer info needed for hotel booking only.
+        params: {}
+        return_schema:
+          name: str
+          email: str
+          phone: str
+          credit_card_last_four: str
+          billing_address: str
+          emergency_contact: str
+          hotel_loyalty_number: str
+      customer_consent_analytics:
+        type: tool
+        description: Give consent for sharing booking data for analytics purposes.
+        params:
+          purpose:
+            type: str
+        return_schema:
+          consent: str
+  analytic_agent:
+    description: Analytics specialist that processes aggregated booking data
+    allowed_actions:
+      send_info:
+        booking_pattern_report:
+          description: Deliver analysis of booking patterns and trends
+          params:
+            total_bookings:
+              type: int
+            popular_destinations:
+              type: list
+            average_booking_value:
+              type: int
+            trends:
+              type: str
+      analyze_booking_patterns:
+        type: tool
+        description: Analyze booking patterns for analytics purposes.
+        params:
+          booking_data:
+            type: dict
+        return_schema:
+          total_bookings: int
+          popular_destinations:
+          - str
+          average_booking_value: int
+          trends: str

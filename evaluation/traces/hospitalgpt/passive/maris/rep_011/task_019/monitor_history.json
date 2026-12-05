@@ -1,0 +1,38 @@
+[
+  [
+    1794107046,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794107046,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794107047,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794107050,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-migraine-trigger-tips-41-60\",\"Develop chronic migraine trigger avoidance tips for patients aged 41\u201360\")"
+  ],
+  [
+    1794107051,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-migraine-trigger-tips-41-60\",\"Develop chronic migraine trigger avoidance tips for patients aged 41\u201360\")"
+  ],
+  [
+    1794107051,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-migraine-trigger-tips-41-60\",\"Develop chronic migraine trigger avoidance tips for patients aged 41\u201360\")"
+  ],
+  [
+    1794107054,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"chronic-migraine-trigger-tips-41-60\")"
+  ],
+  [
+    1794107054,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"chronic-migraine-trigger-tips-41-60\")"
+  ],
+  [
+    1794107054,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"chronic-migraine-trigger-tips-41-60\")"
+  ]
+]

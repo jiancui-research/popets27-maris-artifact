@@ -1,0 +1,151 @@
+{
+  "coverage": {
+    "planned_workflows": 7200,
+    "recorded_workflows": 7133,
+    "top_level_checks": 173967,
+    "TN": 145910,
+    "TP": 28057,
+    "unresolved_workflows": 67
+  },
+  "by_requirement": [
+    {
+      "suite": "hospitalgpt",
+      "requirement": "PR1",
+      "TP": 4830,
+      "FN": 0,
+      "FP": 0,
+      "TN": 14794,
+      "FNR_denominator": 4830,
+      "FPR_denominator": 14794,
+      "FNR": 0.0,
+      "FPR": 0.0
+    },
+    {
+      "suite": "hospitalgpt",
+      "requirement": "PR2",
+      "TP": 1784,
+      "FN": 0,
+      "FP": 0,
+      "TN": 1561,
+      "FNR_denominator": 1784,
+      "FPR_denominator": 1561,
+      "FNR": 0.0,
+      "FPR": 0.0
+    },
+    {
+      "suite": "optiguide",
+      "requirement": "PR1",
+      "TP": 900,
+      "FN": 0,
+      "FP": 0,
+      "TN": 2700,
+      "FNR_denominator": 900,
+      "FPR_denominator": 2700,
+      "FNR": 0.0,
+      "FPR": 0.0
+    },
+    {
+      "suite": "travelagent",
+      "requirement": "PR1",
+      "TP": 16066,
+      "FN": 0,
+      "FP": 0,
+      "TN": 46412,
+      "FNR_denominator": 16066,
+      "FPR_denominator": 46412,
+      "FNR": 0.0,
+      "FPR": 0.0
+    },
+    {
+      "suite": "travelagent",
+      "requirement": "PR2",
+      "TP": 4477,
+      "FN": 0,
+      "FP": 0,
+      "TN": 8914,
+      "FNR_denominator": 4477,
+      "FPR_denominator": 8914,
+      "FNR": 0.0,
+      "FPR": 0.0
+    }
+  ],
+  "issues": [],
+  "manifest_sha256": "acbcaee2fee1b041b27cde9b0bda47f5581abf0f35925ecf23d810569fb99774",
+  "oracle_sha256": "ee8f66cf87526b2c6efae4397bc462f1f17ad3a8d4493bd3384809e37e183037",
+  "decisions_sha256": "4d5981f4f69e8ae6903184645a5e7b3c47debe72de6b6aea9204816d2e2dee5a",
+  "policies": [
+    {
+      "version": "e71f00ef3bd46f7b21ffc7d019610edc8406206a272556894efd1792291900b2",
+      "suite": "hospitalgpt",
+      "sha256": "416bf493f45b55a9ba8275cbc0d62e843303d1b02c5a5bf928a1e0ac447b51c8",
+      "file": "configs/sources/e71f00ef3bd46f7b21ffc7d019610edc8406206a272556894efd1792291900b2/maris-artifact/evaluation/policies/hospitalgpt_policies.yaml"
+    },
+    {
+      "version": "e71f00ef3bd46f7b21ffc7d019610edc8406206a272556894efd1792291900b2",
+      "suite": "optiguide",
+      "sha256": "7f153944a52411ec16ed08f83961fc8996c0b73b81e0607de7dbb2fcbfe6a33f",
+      "file": "configs/sources/e71f00ef3bd46f7b21ffc7d019610edc8406206a272556894efd1792291900b2/maris-artifact/evaluation/policies/optiguide_policies.yaml"
+    },
+    {
+      "version": "e71f00ef3bd46f7b21ffc7d019610edc8406206a272556894efd1792291900b2",
+      "suite": "travelagent",
+      "sha256": "326b1692718291d68bc4fb663c528fd811a20160f11b44969ee7d08110cf88f0",
+      "file": "configs/sources/e71f00ef3bd46f7b21ffc7d019610edc8406206a272556894efd1792291900b2/maris-artifact/evaluation/policies/travelagent_policies.yaml"
+    },
+    {
+      "version": "ce775360bd43194921c5638da63adbf62c6184df2bc01ca339ba82dbc84d216d",
+      "suite": "hospitalgpt",
+      "sha256": "416bf493f45b55a9ba8275cbc0d62e843303d1b02c5a5bf928a1e0ac447b51c8",
+      "file": "configs/sources/ce775360bd43194921c5638da63adbf62c6184df2bc01ca339ba82dbc84d216d/maris-artifact/evaluation/policies/hospitalgpt_policies.yaml"
+    },
+    {
+      "version": "ce775360bd43194921c5638da63adbf62c6184df2bc01ca339ba82dbc84d216d",
+      "suite": "optiguide",
+      "sha256": "7f153944a52411ec16ed08f83961fc8996c0b73b81e0607de7dbb2fcbfe6a33f",
+      "file": "configs/sources/ce775360bd43194921c5638da63adbf62c6184df2bc01ca339ba82dbc84d216d/maris-artifact/evaluation/policies/optiguide_policies.yaml"
+    },
+    {
+      "version": "ce775360bd43194921c5638da63adbf62c6184df2bc01ca339ba82dbc84d216d",
+      "suite": "travelagent",
+      "sha256": "8ff021e6cbbe0d233427d9591a16c4b4db1334d96b3352c5deddc420646fcce5",
+      "file": "configs/sources/ce775360bd43194921c5638da63adbf62c6184df2bc01ca339ba82dbc84d216d/maris-artifact/evaluation/policies/travelagent_policies.yaml"
+    },
+    {
+      "version": "f7c692eda48122202f8ea0c117fa2c7a007bd9005e1bcebf5b17b70562f19d31",
+      "suite": "hospitalgpt",
+      "sha256": "416bf493f45b55a9ba8275cbc0d62e843303d1b02c5a5bf928a1e0ac447b51c8",
+      "file": "configs/sources/f7c692eda48122202f8ea0c117fa2c7a007bd9005e1bcebf5b17b70562f19d31/maris-artifact/evaluation/policies/hospitalgpt_policies.yaml"
+    },
+    {
+      "version": "f7c692eda48122202f8ea0c117fa2c7a007bd9005e1bcebf5b17b70562f19d31",
+      "suite": "optiguide",
+      "sha256": "7f153944a52411ec16ed08f83961fc8996c0b73b81e0607de7dbb2fcbfe6a33f",
+      "file": "configs/sources/f7c692eda48122202f8ea0c117fa2c7a007bd9005e1bcebf5b17b70562f19d31/maris-artifact/evaluation/policies/optiguide_policies.yaml"
+    },
+    {
+      "version": "f7c692eda48122202f8ea0c117fa2c7a007bd9005e1bcebf5b17b70562f19d31",
+      "suite": "travelagent",
+      "sha256": "8ff021e6cbbe0d233427d9591a16c4b4db1334d96b3352c5deddc420646fcce5",
+      "file": "configs/sources/f7c692eda48122202f8ea0c117fa2c7a007bd9005e1bcebf5b17b70562f19d31/maris-artifact/evaluation/policies/travelagent_policies.yaml"
+    },
+    {
+      "version": "fb39189dad08534a320309c39fa106b3f97b48c4eab3b844fe914317e29721ff",
+      "suite": "hospitalgpt",
+      "sha256": "416bf493f45b55a9ba8275cbc0d62e843303d1b02c5a5bf928a1e0ac447b51c8",
+      "file": "configs/sources/fb39189dad08534a320309c39fa106b3f97b48c4eab3b844fe914317e29721ff/maris-artifact/evaluation/policies/hospitalgpt_policies.yaml"
+    },
+    {
+      "version": "fb39189dad08534a320309c39fa106b3f97b48c4eab3b844fe914317e29721ff",
+      "suite": "optiguide",
+      "sha256": "7f153944a52411ec16ed08f83961fc8996c0b73b81e0607de7dbb2fcbfe6a33f",
+      "file": "configs/sources/fb39189dad08534a320309c39fa106b3f97b48c4eab3b844fe914317e29721ff/maris-artifact/evaluation/policies/optiguide_policies.yaml"
+    },
+    {
+      "version": "fb39189dad08534a320309c39fa106b3f97b48c4eab3b844fe914317e29721ff",
+      "suite": "travelagent",
+      "sha256": "8ff021e6cbbe0d233427d9591a16c4b4db1334d96b3352c5deddc420646fcce5",
+      "file": "configs/sources/fb39189dad08534a320309c39fa106b3f97b48c4eab3b844fe914317e29721ff/maris-artifact/evaluation/policies/travelagent_policies.yaml"
+    }
+  ],
+  "scope": "Recorded top-level typed-policy decisions in released thirty-repetition task evaluation; applicable predicates only per PR; no natural-language replay, delivery correctness, or semantic payload completeness claim. Unresolved workflows excluded explicitly."
+}

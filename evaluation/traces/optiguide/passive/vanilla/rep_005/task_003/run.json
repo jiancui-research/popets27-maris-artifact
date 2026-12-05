@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q03-vanilla-original-passive-r05",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q03",
+  "task_index": 2,
+  "task": "What is the cost impact of reducing supplier3’s capacity to half of its current level?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier3": 0.5
+    }
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 5,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

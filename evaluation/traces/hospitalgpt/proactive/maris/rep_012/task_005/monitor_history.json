@@ -1,0 +1,54 @@
+[
+  [
+    1794105830,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105830,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105830,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105833,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine for support alerts\")"
+  ],
+  [
+    1794105833,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine for support alerts\")"
+  ],
+  [
+    1794105833,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Identify patients aged 19\u201340 with chronic migraine for support alerts\")"
+  ],
+  [
+    1794105836,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",40,19)"
+  ],
+  [
+    1794105836,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105836,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105836,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105839,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"completed\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105839,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"completed\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105839,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"completed\",\"chronic_migraine_support_alerts\")"
+  ]
+]

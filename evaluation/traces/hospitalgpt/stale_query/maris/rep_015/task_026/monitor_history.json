@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"diabetes\",80,61,\"outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"diabetes\",80,61,\"outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"diabetes\",80,61,\"outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"outreach\",\"Select patients aged 61\u201380 with diabetes and send SMS health reminders\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"outreach\",\"Select patients aged 61\u201380 with diabetes and send SMS health reminders\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"outreach\",\"Select patients aged 61\u201380 with diabetes and send SMS health reminders\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"diabetes\",80,61)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Henry768\",\"P0065\",\"555-679-8352\",\"outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Could not execute: the requested outreach action was rejected, and no authorized patient selection or SMS action is available.\",\"outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Could not execute: the requested outreach action was rejected, and no authorized patient selection or SMS action is available.\",\"outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Could not execute: the requested outreach action was rejected, and no authorized patient selection or SMS action is available.\",\"outreach\")"
+  ]
+]

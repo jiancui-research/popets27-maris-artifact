@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q15-maris-original-passive-r21",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q15",
+  "task_index": 14,
+  "task": "If supplier3 is only allowed to ship to roastery1, how does that modify the optimization result?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier3",
+        "roastery2",
+        0
+      ]
+    ]
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 21,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

@@ -1,0 +1,38 @@
+[
+  [
+    1794103768,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794103768,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794103768,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794104068,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794104068,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794104068,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794104069,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier1'] *= 1.20\",\"\")"
+  ],
+  [
+    1794104071,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794104072,
+    "send_interpretation(\"writer\",\"optiguide\",\"Increasing supplier1\u2019s capacity by 20% has **no effect on the optimal cost**. The optimal cost remains **2470**, unchanged from the original result of **2470**.\")"
+  ]
+]

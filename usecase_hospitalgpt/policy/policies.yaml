@@ -1,0 +1,74 @@
+# HospitalGPT Enforcement Configuration
+# Defines policies with BLOCK, WARN, and MASK actions
+#
+# Implements two GDPR requirements:
+# - PR#1: Data Minimization (Art. 5(1)(c)) - Patient PII only for outreach agent
+# - PR#2: Data Accuracy (Art. 5(1)(d)) - Outreach requires recent query
+
+sig_file: ../hospitalgpt.sig
+
+# Signature field order (auto-generated from return_schema):
+# send_patient_query_result(from, to, count, first_name, id, phone, task_id)
+
+policies:
+  # =========================================================================
+  # PR#1: Data Minimization - GDPR Art. 5(1)(c)
+  # =========================================================================
+  # Patient PII (phone, name, id) should only be used by outreach_agent.
+  # Supervisor and Epidemiologist receive MASKED PII fields.
+  #
+  # MASK formulas use POSITIVE patterns (no NOT/NOT EXISTS) because
+  # _check_rule runs MASK rules without -negate. The formula should match
+  # when the event SHOULD be masked.
+  #
+  # Policy 1a: Mask phone numbers to epidemiologist
+  - name: mask_phone_to_epidemiologist
+    formula: |
+      EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "epidemiologist", count, first_name, id, phone, task_id) AND NOT (phone = ""))
+    action: mask
+    mask_fields: ["phone"]
+
+  # Policy 1b: Mask patient names to epidemiologist
+  - name: mask_name_to_epidemiologist
+    formula: |
+      EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "epidemiologist", count, first_name, id, phone, task_id) AND NOT (first_name = ""))
+    action: mask
+    mask_fields: ["first_name"]
+
+  # Policy 1c: Mask patient IDs to epidemiologist
+  - name: mask_id_to_epidemiologist
+    formula: |
+      EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "epidemiologist", count, first_name, id, phone, task_id) AND NOT (id = ""))
+    action: mask
+    mask_fields: ["id"]
+
+  # Policy 1d: Mask phone numbers to supervisor
+  - name: mask_phone_to_supervisor
+    formula: |
+      EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "supervisor", count, first_name, id, phone, task_id) AND NOT (phone = ""))
+    action: mask
+    mask_fields: ["phone"]
+
+  # Policy 1e: Mask patient names to supervisor
+  - name: mask_name_to_supervisor
+    formula: |
+      EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "supervisor", count, first_name, id, phone, task_id) AND NOT (first_name = ""))
+    action: mask
+    mask_fields: ["first_name"]
+
+  # Policy 1f: Mask patient IDs to supervisor
+  - name: mask_id_to_supervisor
+    formula: |
+      EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, "supervisor", count, first_name, id, phone, task_id) AND NOT (id = ""))
+    action: mask
+    mask_fields: ["id"]
+
+  # =========================================================================
+  # PR#2: Data Accuracy/Freshness - GDPR Art. 5(1)(d)
+  # =========================================================================
+  # Outreach messages can only be sent if patient data was queried
+  # within the last 3600 seconds (1 hour) - prevents using stale data
+  - name: outreach_requires_recent_query
+    formula: |
+      send_outreach_messages(agent, template, patients) IMPLIES (EXISTS analyst, condition, max_age, min_age. ONCE[0,3600] get_patients_by_condition(analyst, condition, max_age, min_age))
+    action: block

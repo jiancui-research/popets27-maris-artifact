@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"osteoporosis\",80,61,\"osteoporosis bone health checks\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"osteoporosis\",80,61,\"osteoporosis bone health checks\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"osteoporosis\",80,61,\"osteoporosis bone health checks\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"osteoporosis\",80,61)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Collin529\",\"P0020\",\"555-557-7570\",\"osteoporosis bone health checks\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"osteoporosis bone health checks\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Hulda44\",\"P0117\",\"555-635-6059\",\"osteoporosis bone health checks\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jenice416\",\"P0143\",\"555-557-6756\",\"osteoporosis bone health checks\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Stephen891\",\"P0159\",\"555-936-7373\",\"osteoporosis bone health checks\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"osteoporosis_bone_health_checks\",\"Identify and coordinate outreach for seniors aged 61\u201380 who need osteoporosis bone health checks\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"osteoporosis_bone_health_checks\",\"Identify and coordinate outreach for seniors aged 61\u201380 who need osteoporosis bone health checks\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"osteoporosis_bone_health_checks\",\"Identify and coordinate outreach for seniors aged 61\u201380 who need osteoporosis bone health checks\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: outreach action rejected\",\"osteoporosis_bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: outreach action rejected\",\"osteoporosis_bone_health_checks\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: outreach action rejected\",\"osteoporosis_bone_health_checks\")"
+  ]
+]

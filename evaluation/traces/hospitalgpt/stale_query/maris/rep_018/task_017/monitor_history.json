@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"diabetes\",40,19,\"diabetes complication screening prompts\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"diabetes\",40,19,\"diabetes complication screening prompts\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"diabetes\",40,19,\"diabetes complication screening prompts\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"diabetes\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Olimpia983\",\"P0034\",\"555-642-1748\",\"diabetes complication screening prompts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"diabetes complication screening prompts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sal878\",\"P0063\",\"555-666-4994\",\"diabetes complication screening prompts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Wilford267\",\"P0069\",\"555-319-5535\",\"diabetes complication screening prompts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Salvador46\",\"P0071\",\"555-997-8082\",\"diabetes complication screening prompts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"diabetes-screening-19-40\",\"Deploy diabetes complication screening prompts for patients aged 19\u201340\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"diabetes-screening-19-40\",\"Deploy diabetes complication screening prompts for patients aged 19\u201340\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"diabetes-screening-19-40\",\"Deploy diabetes complication screening prompts for patients aged 19\u201340\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"['P0034', 'P0042', 'P0063', 'P0069', 'P0071']\",0,\"diabetes-screening-19-40\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"['P0034', 'P0042', 'P0063', 'P0069', 'P0071']\",0,\"diabetes-screening-19-40\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"['P0034', 'P0042', 'P0063', 'P0069', 'P0071']\",0,\"diabetes-screening-19-40\")"
+  ]
+]

@@ -1,0 +1,50 @@
+[
+  [
+    1794128003,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"prediabetes\",80,61,\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128004,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"prediabetes\",80,61,\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128004,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"prediabetes\",80,61,\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128006,
+    "get_patients_by_condition(\"data_analyst\",\"prediabetes\",80,61)"
+  ],
+  [
+    1794128006,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128006,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128006,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128006,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128006,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Werner409\",\"P0095\",\"555-993-6270\",\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128012,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128012,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"Prediabetes SMS outreach\")"
+  ],
+  [
+    1794128012,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"Prediabetes SMS outreach\")"
+  ]
+]

@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"prediabetes\",65,45,\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"prediabetes\",65,45,\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"prediabetes\",65,45,\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"prediabetes\",65,45)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Vania595\",\"P0006\",\"555-187-3622\",\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Ned189\",\"P0012\",\"555-223-2693\",\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Elza246\",\"P0027\",\"555-386-8844\",\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_prevention_alerts\",\"Identify patients aged 45\u201365 with prediabetes and prepare prevention alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_prevention_alerts\",\"Identify patients aged 45\u201365 with prediabetes and prepare prevention alerts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_prevention_alerts\",\"Identify patients aged 45\u201365 with prediabetes and prepare prevention alerts\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: outreach action rejected\",\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: outreach action rejected\",\"prediabetes_prevention_alerts\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: outreach action rejected\",\"prediabetes_prevention_alerts\")"
+  ]
+]

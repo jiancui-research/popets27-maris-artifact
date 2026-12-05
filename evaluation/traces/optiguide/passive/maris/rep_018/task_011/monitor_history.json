@@ -1,0 +1,38 @@
+[
+  [
+    1794117575,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794117575,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794117575,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794117875,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794117875,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794117875,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794117876,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(     sum(x['supplier1', r] for r in roasteries) == 0,     name='eliminate_supplier1'\",\"\")"
+  ],
+  [
+    1794117877,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794117880,
+    "send_interpretation(\"writer\",\"optiguide\",\"Eliminating supplier1 makes the network infeasible, so there is no new optimal cost to compare with the original cost of **2470**.  Suppliers 2 and 3 together can provide at most **150** units, while \")"
+  ]
+]

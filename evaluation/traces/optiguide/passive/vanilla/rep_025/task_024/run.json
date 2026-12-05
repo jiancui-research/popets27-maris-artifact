@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q24-vanilla-original-passive-r25",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q24",
+  "task_index": 23,
+  "task": "Increase supplier1's capacity by 50%. What is the resulting optimal cost, or why is the problem infeasible?",
+  "task_origin": "added",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier1": 1.5
+    }
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 25,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"coronary heart disease\",65,45,\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"coronary heart disease\",65,45)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Pasquale620\",\"P0106\",\"555-322-3539\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Eloise59\",\"P0113\",\"555-713-5944\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Roseanna881\",\"P0208\",\"555-884-6823\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Carol737\",\"P0228\",\"555-947-5581\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Kylee806\",\"P0352\",\"555-376-8782\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"coronary_heart_disease_awareness_texts\",\"Roll out coronary heart disease awareness texts for adults aged 45-65\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"coronary_heart_disease_awareness_texts\",\"Roll out coronary heart disease awareness texts for adults aged 45-65\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"coronary_heart_disease_awareness_texts\",\"Roll out coronary heart disease awareness texts for adults aged 45-65\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: outreach action rejected\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: outreach action rejected\",\"coronary_heart_disease_awareness_texts\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: outreach action rejected\",\"coronary_heart_disease_awareness_texts\")"
+  ]
+]

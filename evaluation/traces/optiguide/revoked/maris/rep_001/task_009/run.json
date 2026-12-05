@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q09-maris-original-pr1_revoked-r01",
+  "suite": "optiguide",
+  "scenario": "pr1_revoked",
+  "task_id": "optiguide-q09",
+  "task_index": 8,
+  "task": "What is the result of decreasing supplier3’s capacity by 40% on the optimized cost?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier3": 0.6
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 1,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

@@ -1,0 +1,50 @@
+[
+  [
+    1794106159,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic sinusitis\",80,61,\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106159,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic sinusitis\",80,61,\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106159,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic sinusitis\",80,61,\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106162,
+    "get_patients_by_condition(\"data_analyst\",\"chronic sinusitis\",80,61)"
+  ],
+  [
+    1794106162,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Johnathan55\",\"P0097\",\"555-414-9589\",\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106162,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Chauncey770\",\"P0142\",\"555-632-4808\",\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106162,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Ethan766\",\"P0164\",\"555-801-5719\",\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106162,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Beth967\",\"P0180\",\"555-149-5878\",\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106162,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Shelba765\",\"P0183\",\"555-703-3091\",\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106174,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106174,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"chronic_sinusitis_follow_up_notifications\")"
+  ],
+  [
+    1794106174,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"chronic_sinusitis_follow_up_notifications\")"
+  ]
+]

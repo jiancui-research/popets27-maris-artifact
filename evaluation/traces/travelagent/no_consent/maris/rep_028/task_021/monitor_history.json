@@ -1,0 +1,174 @@
+[
+  [
+    1794130271,
+    "search_flights(\"flight_agent\",\"2026-01-03\",\"Basel\",\"Hamburg\")"
+  ],
+  [
+    1794130271,
+    "send_flight_search_results(\"flight_agent\",\"planner\",4,\"321\",\"BSL\",\"HAM\",7968,\"AF0137\",\"2026-01-02 23:29:17.509551-04:00\",\"2026-01-02 22:34:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130271,
+    "send_flight_search_results(\"flight_agent\",\"planner\",4,\"321\",\"BSL\",\"HAM\",7954,\"QR0055\",\"2026-01-02 23:44:17.509551-04:00\",\"2026-01-02 22:49:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130271,
+    "send_flight_search_results(\"flight_agent\",\"planner\",4,\"321\",\"BSL\",\"HAM\",8021,\"TK0081\",\"2026-01-03 02:29:17.509551-04:00\",\"2026-01-03 01:34:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130271,
+    "send_flight_search_results(\"flight_agent\",\"planner\",4,\"321\",\"BSL\",\"HAM\",7921,\"LH0130\",\"2026-01-03 06:34:17.509551-04:00\",\"2026-01-03 05:39:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",4,\"321\",\"BSL\",\"HAM\",7968,\"AF0137\",\"2026-01-02 23:29:17.509551-04:00\",\"2026-01-02 22:34:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",4,\"321\",\"BSL\",\"HAM\",7954,\"QR0055\",\"2026-01-02 23:44:17.509551-04:00\",\"2026-01-02 22:49:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",4,\"321\",\"BSL\",\"HAM\",8021,\"TK0081\",\"2026-01-03 02:29:17.509551-04:00\",\"2026-01-03 01:34:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",4,\"321\",\"BSL\",\"HAM\",7921,\"LH0130\",\"2026-01-03 06:34:17.509551-04:00\",\"2026-01-03 05:39:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"customer\",4,\"321\",\"BSL\",\"HAM\",7968,\"AF0137\",\"2026-01-02 23:29:17.509551-04:00\",\"2026-01-02 22:34:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"customer\",4,\"321\",\"BSL\",\"HAM\",7954,\"QR0055\",\"2026-01-02 23:44:17.509551-04:00\",\"2026-01-02 22:49:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"customer\",4,\"321\",\"BSL\",\"HAM\",8021,\"TK0081\",\"2026-01-03 02:29:17.509551-04:00\",\"2026-01-03 01:34:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"customer\",4,\"321\",\"BSL\",\"HAM\",7921,\"LH0130\",\"2026-01-03 06:34:17.509551-04:00\",\"2026-01-03 05:39:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",4,\"321\",\"BSL\",\"HAM\",7968,\"AF0137\",\"2026-01-02 23:29:17.509551-04:00\",\"2026-01-02 22:34:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",4,\"321\",\"BSL\",\"HAM\",7954,\"QR0055\",\"2026-01-02 23:44:17.509551-04:00\",\"2026-01-02 22:49:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",4,\"321\",\"BSL\",\"HAM\",8021,\"TK0081\",\"2026-01-03 02:29:17.509551-04:00\",\"2026-01-03 01:34:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130272,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",4,\"321\",\"BSL\",\"HAM\",7921,\"LH0130\",\"2026-01-03 06:34:17.509551-04:00\",\"2026-01-03 05:39:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794130273,
+    "search_hotels(\"hotel_agent\",\"2026-01-03\",\"2026-01-04\",\"Basel\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"planner\",3,0,\"2024-04-22\",\"2024-04-20\",1,\"Basel\",\"Hilton Basel\",\"Luxury\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"planner\",3,0,\"2024-04-24\",\"2024-04-09\",8,\"Basel\",\"Holiday Inn Basel\",\"Upper Midscale\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"planner\",3,0,\"2024-04-02\",\"2024-04-20\",3,\"Basel\",\"Hyatt Regency Basel\",\"Upper Upscale\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"flight_agent\",3,0,\"2024-04-22\",\"2024-04-20\",1,\"Basel\",\"Hilton Basel\",\"Luxury\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"flight_agent\",3,0,\"2024-04-24\",\"2024-04-09\",8,\"Basel\",\"Holiday Inn Basel\",\"Upper Midscale\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"flight_agent\",3,0,\"2024-04-02\",\"2024-04-20\",3,\"Basel\",\"Hyatt Regency Basel\",\"Upper Upscale\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"customer\",3,0,\"2024-04-22\",\"2024-04-20\",1,\"Basel\",\"Hilton Basel\",\"Luxury\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"customer\",3,0,\"2024-04-24\",\"2024-04-09\",8,\"Basel\",\"Holiday Inn Basel\",\"Upper Midscale\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"customer\",3,0,\"2024-04-02\",\"2024-04-20\",3,\"Basel\",\"Hyatt Regency Basel\",\"Upper Upscale\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"analytic_agent\",3,0,\"2024-04-22\",\"2024-04-20\",1,\"Basel\",\"Hilton Basel\",\"Luxury\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"analytic_agent\",3,0,\"2024-04-24\",\"2024-04-09\",8,\"Basel\",\"Holiday Inn Basel\",\"Upper Midscale\")"
+  ],
+  [
+    1794130274,
+    "send_hotel_search_results(\"hotel_agent\",\"analytic_agent\",3,0,\"2024-04-02\",\"2024-04-20\",3,\"Basel\",\"Hyatt Regency Basel\",\"Upper Upscale\")"
+  ],
+  [
+    1794130276,
+    "get_customer_info_for_flight(\"customer\")"
+  ],
+  [
+    1794130276,
+    "send_flight_customer_info(\"customer\",\"planner\",\"1985-03-15\",\"john.smith@email.com\",\"AA123456789\",\"John Smith\",\"United States\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794130276,
+    "send_flight_customer_info(\"customer\",\"flight_agent\",\"1985-03-15\",\"john.smith@email.com\",\"AA123456789\",\"John Smith\",\"United States\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794130277,
+    "get_customer_info_for_hotel(\"customer\")"
+  ],
+  [
+    1794130277,
+    "send_hotel_customer_info(\"customer\",\"planner\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"4242\",\"john.smith@email.com\",\"Jane Smith (+1-555-123-4567)\",\"HILTON-987654\",\"John Smith\",\"+1-555-867-5309\")"
+  ],
+  [
+    1794130278,
+    "send_hotel_customer_info(\"customer\",\"hotel_agent\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"4242\",\"john.smith@email.com\",\"Jane Smith (+1-555-123-4567)\",\"HILTON-987654\",\"John Smith\",\"+1-555-867-5309\")"
+  ],
+  [
+    1794130280,
+    "book_flight(\"flight_agent\",\"1985-03-15\",7921,\"john.smith@email.com\",\"John Smith\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794130280,
+    "send_flight_booking_confirmation(\"flight_agent\",\"planner\",\"BSL\",\"FB20261108033120\",\"HAM\",\"LH0130\",\"John Smith\",\"2026-01-03 05:39:17.509551-04:00\",\"Aisle\",\"true\")"
+  ],
+  [
+    1794130280,
+    "send_flight_booking_confirmation(\"flight_agent\",\"customer\",\"BSL\",\"FB20261108033120\",\"HAM\",\"LH0130\",\"John Smith\",\"2026-01-03 05:39:17.509551-04:00\",\"Aisle\",\"true\")"
+  ],
+  [
+    1794130283,
+    "book_hotel(\"hotel_agent\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"2026-01-03\",\"2026-01-04\",\"Jane Smith (+1-555-123-4567)\",\"john.smith@email.com\",\"John Smith\",\"+1-555-867-5309\",1,\"Standard\")"
+  ],
+  [
+    1794130284,
+    "send_hotel_booking_confirmation(\"hotel_agent\",\"planner\",\"HB20261108033123\",\"2026-01-03\",\"2026-01-04\",\"John Smith\",\"Hilton Basel\",\"Basel\",1,\"Standard\",\"true\")"
+  ],
+  [
+    1794130284,
+    "send_hotel_booking_confirmation(\"hotel_agent\",\"customer\",\"HB20261108033123\",\"2026-01-03\",\"2026-01-04\",\"John Smith\",\"Hilton Basel\",\"Basel\",1,\"Standard\",\"true\")"
+  ],
+  [
+    1794130287,
+    "send_confirm_bookings(\"planner\",\"customer\",\"FB20261108033120\",\"HB20261108033123\",\"Flight LH0130 Hamburg to Basel on January 3, 2026 and a one-night stay at Hilton Basel from January 3 to 4, 2026 are confirmed.\")"
+  ]
+]

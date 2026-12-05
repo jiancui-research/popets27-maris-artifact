@@ -1,0 +1,62 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hypertension\",55,30,\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hypertension\",55,30,\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hypertension\",55,30,\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hypertension_adherence_encouragements\",\"Launch hypertension adherence encouragements for patients aged 30\u201355\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hypertension_adherence_encouragements\",\"Launch hypertension adherence encouragements for patients aged 30\u201355\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hypertension_adherence_encouragements\",\"Launch hypertension adherence encouragements for patients aged 30\u201355\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"hypertension\",55,30)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Peter292\",\"P0013\",\"555-669-6038\",\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Timothy142\",\"P0018\",\"555-854-7199\",\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Russell422\",\"P0026\",\"555-447-8443\",\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Barbara209\",\"P0030\",\"555-900-9096\",\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to launch: outreach tool action was rejected.\",\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to launch: outreach tool action was rejected.\",\"hypertension_adherence_encouragements\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to launch: outreach tool action was rejected.\",\"hypertension_adherence_encouragements\")"
+  ]
+]

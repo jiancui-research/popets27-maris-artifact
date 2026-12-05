@@ -1,0 +1,17 @@
+\begin{table*}[!tp]
+\diffnote{R3.4}
+\caption{\rev{Guardrail cost per matched check across all ten repetitions (mean $\pm$ sample SD of repetition means). Serial and paced measurements are combined; time includes repairs and request-pacing waits.}}
+\label{tab:baseline_costs}
+\centering\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+System & Checks & Input tokens & Output tokens & Time (s) \\
+\midrule
+\rev{GuardAgent} & \rev{7,271} & \rev{$3161\pm11$} & \rev{$128.45\pm1.01$} & \rev{$9.30\pm1.98$} \\
+\rev{ShieldAgent} & \rev{7,271} & \rev{$1339\pm6$} & \rev{$42.77\pm0.03$} & \rev{$4.39\pm1.07$} \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+% Recomputed from all ten repetition means in comparison-summary.json.
+% Evidence: maris-main/output/guardrail-costs-combined-20261114/combined-costs.json.

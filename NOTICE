@@ -1,0 +1,24 @@
+Third-party material redistributed in this repository
+=====================================================
+
+usecase_optiguide/
+    Adapted from OptiGuide (Microsoft, MIT licence),
+    https://github.com/microsoft/OptiGuide
+
+usecase_travelagent/
+    Adapted from the LangGraph customer-support tutorial (LangChain, MIT
+    licence). The SQLite database it uses is not redistributed here; see
+    usecase_travelagent/setup_db.py, which fetches it.
+
+baselines/shieldagent/
+    enforcer.py inlines two verification functions from ShieldAgent
+    (MIT licence, Copyright (c) 2024 Zhaorun Chen), commit 7f02c71,
+    https://github.com/BillChan226/ShieldAgent
+
+baselines/guardagent/
+    Our adapter drives the upstream GuardAgent implementation, which is NOT
+    redistributed here because it carries no licence. See baselines/README.md
+    for the one command that fetches it.
+
+Maris depends on MonPoly (LGPL-2.1), which is installed separately and is not
+redistributed here. See README.md.

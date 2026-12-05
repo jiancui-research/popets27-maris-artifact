@@ -1,0 +1,38 @@
+[
+  [
+    1794110872,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794110872,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794110872,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794111172,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794111172,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794111172,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794111174,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier3', 'roastery2'] == 0, 'supplier3_only_roastery1')\",\"\")"
+  ],
+  [
+    1794111176,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794111179,
+    "send_interpretation(\"writer\",\"optiguide\",\"Restricting supplier3 to ship only to roastery1 does not change the optimal cost: it remains **2470.0**, the same as the original result.\")"
+  ]
+]

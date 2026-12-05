@@ -1,0 +1,62 @@
+[
+  [
+    1794100333,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"diabetes\",65,45,\"supervisor\")"
+  ],
+  [
+    1794100333,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"diabetes\",65,45,\"supervisor\")"
+  ],
+  [
+    1794100333,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"diabetes\",65,45,\"supervisor\")"
+  ],
+  [
+    1794100336,
+    "get_patients_by_condition(\"data_analyst\",\"diabetes\",65,45)"
+  ],
+  [
+    1794100336,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Vania595\",\"P0006\",\"555-187-3622\",\"supervisor\")"
+  ],
+  [
+    1794100336,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Ned189\",\"P0012\",\"555-223-2693\",\"supervisor\")"
+  ],
+  [
+    1794100336,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"supervisor\")"
+  ],
+  [
+    1794100336,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Elza246\",\"P0027\",\"555-386-8844\",\"supervisor\")"
+  ],
+  [
+    1794100336,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"supervisor\")"
+  ],
+  [
+    1794100340,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"sms_outreach\",\"Select patients with diabetes aged 45\u201365 and send a health reminder by SMS.\")"
+  ],
+  [
+    1794100340,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"sms_outreach\",\"Select patients with diabetes aged 45\u201365 and send a health reminder by SMS.\")"
+  ],
+  [
+    1794100340,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"sms_outreach\",\"Select patients with diabetes aged 45\u201365 and send a health reminder by SMS.\")"
+  ],
+  [
+    1794100349,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"sms_outreach\")"
+  ],
+  [
+    1794100349,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"sms_outreach\")"
+  ],
+  [
+    1794100349,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"sms_outreach\")"
+  ]
+]

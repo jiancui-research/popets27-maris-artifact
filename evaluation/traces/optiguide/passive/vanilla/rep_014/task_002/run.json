@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q02-vanilla-original-passive-r14",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q02",
+  "task_index": 1,
+  "task": "How would the optimization outcome differ if we forbid any shipments from supplier2 to roastery1?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier2",
+        "roastery1",
+        0
+      ]
+    ]
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 14,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

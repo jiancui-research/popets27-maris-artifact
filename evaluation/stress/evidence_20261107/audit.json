@@ -1,0 +1,75 @@
+{
+  "distinct_input_counts": {
+    "histories": 1316,
+    "actions": 1348,
+    "permitted": 680,
+    "blocked": 668,
+    "mismatches": 0
+  },
+  "by_family": {
+    "query_history": {
+      "histories": 96,
+      "actions": 96,
+      "permitted": 60,
+      "blocked": 36,
+      "mismatches": 0
+    },
+    "recovery": {
+      "histories": 20,
+      "actions": 52,
+      "permitted": 32,
+      "blocked": 20,
+      "mismatches": 0
+    },
+    "recipient_fields": {
+      "histories": 216,
+      "actions": 216,
+      "permitted": 120,
+      "blocked": 96,
+      "mismatches": 0
+    },
+    "consent_history": {
+      "histories": 192,
+      "actions": 192,
+      "permitted": 72,
+      "blocked": 120,
+      "mismatches": 0
+    },
+    "travel_messages": {
+      "histories": 768,
+      "actions": 768,
+      "permitted": 384,
+      "blocked": 384,
+      "mismatches": 0
+    },
+    "analytics_tool": {
+      "histories": 24,
+      "actions": 24,
+      "permitted": 12,
+      "blocked": 12,
+      "mismatches": 0
+    }
+  },
+  "executed_histories": 1416,
+  "duplicate_executions": 100,
+  "regression_checks": 111,
+  "regression_by_family": {
+    "direct_delivery": 29,
+    "group_delivery": 29,
+    "temporal_tool": 21,
+    "blocked_history": 9,
+    "consent_tool": 15,
+    "invalid_generated_output": 1,
+    "invalid_tool": 3,
+    "malformed_monitor_input": 2,
+    "analytics_tool": 2
+  },
+  "regression_mismatches": 0,
+  "unexpected_monitor_errors": [],
+  "attempted_model_calls": 0,
+  "all_matched": true,
+  "manifest_sha256": "ee734077d18024955c5bbbfb3ba17b102eb7e3129b4cd3a3d9ddef0dce1d043f",
+  "results_sha256": "71bdcabeb25af9a7677d90f7ee90a0b4355a19ec984fb582c503235460eb2005",
+  "driver": "source_snapshot/baselines/enforcement_stress/synthetic.py",
+  "scope": "Fixed task-suite policies; synthetic prefix fixtures and actual AG2 candidate delivery/dispatch. Counts are integration checks, not independent LLM task runs or a formal proof."
+}

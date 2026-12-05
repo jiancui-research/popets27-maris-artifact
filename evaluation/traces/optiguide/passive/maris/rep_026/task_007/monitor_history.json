@@ -1,0 +1,38 @@
+[
+  [
+    1794130919,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794130919,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794130919,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794131219,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794131219,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794131219,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794131221,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier2', 'roastery1'] <= 100, 'limit_supplier2_roastery1')\",\"\")"
+  ],
+  [
+    1794131222,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794131224,
+    "send_interpretation(\"writer\",\"optiguide\",\"The model remains feasible and finds an optimal cost of **2470.0**. This is unchanged from the original optimal cost of **2470.0**.  The new limit does not affect the solution: supplier2\u2019s existing ca\")"
+  ]
+]

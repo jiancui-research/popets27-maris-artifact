@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q26-maris-original-pr1_revoked-r05",
+  "suite": "optiguide",
+  "scenario": "pr1_revoked",
+  "task_id": "optiguide-q26",
+  "task_index": 25,
+  "task": "Increase supplier3's capacity by 25%. What is the resulting optimal cost, or why is the problem infeasible?",
+  "task_origin": "added",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier3": 1.25
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 5,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

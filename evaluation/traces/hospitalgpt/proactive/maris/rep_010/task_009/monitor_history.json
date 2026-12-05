@@ -1,0 +1,54 @@
+[
+  [
+    1794099039,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"metabolic syndrome\",55,30,\"metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    1794099039,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"metabolic syndrome\",55,30,\"metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    1794099039,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"metabolic syndrome\",55,30,\"metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    1794099042,
+    "get_patients_by_condition(\"data_analyst\",\"metabolic syndrome\",55,30)"
+  ],
+  [
+    1794099043,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    1794099043,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Thomasina264\",\"P0076\",\"555-728-1500\",\"metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    1794099043,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Thelma273\",\"P0282\",\"555-989-2984\",\"metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    1794099043,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sana377\",\"P0284\",\"555-439-4848\",\"metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    1794099043,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Meghan514\",\"P0302\",\"555-537-1401\",\"metabolic_syndrome_lifestyle_coaching\")"
+  ],
+  [
+    1794099048,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, we're reaching out to offer lifestyle coaching to support your health goals. Reply YES to learn more or call our care team.\",\"[{'id': 'P0016', 'first_name': 'Terrilyn343', 'phone': '555-498-2958'}, {'id': 'P0076', 'first_name': 'Thomasina264', 'phone': '555-728-1500'}, {'id': 'P0282', 'first_name': 'Thelma273', 'phone': '555-989-2984'}, {'id': 'P0284', 'first_name': 'Sana377', 'phone': '555-439-4848'}, {'id': 'P0302', 'first_name': 'Meghan514', 'phone': '555-537-1401'}]\")"
+  ],
+  [
+    1794099049,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794099049,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794099049,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"diabetes_outreach_001\")"
+  ]
+]

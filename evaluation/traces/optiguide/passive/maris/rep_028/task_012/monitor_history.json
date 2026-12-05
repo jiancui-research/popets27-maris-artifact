@@ -1,0 +1,38 @@
+[
+  [
+    1794130860,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794130860,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794130860,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794131160,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794131160,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794131160,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794131161,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier3', 'roastery1'] <= 150, 'cap_supplier3_roastery1')\",\"\")"
+  ],
+  [
+    1794131163,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794131164,
+    "send_interpretation(\"writer\",\"optiguide\",\"The shipment cap does not change the total cost. The new optimal cost is **2,470**, the same as the original **2,470**\u2014a change of **0**.\")"
+  ]
+]

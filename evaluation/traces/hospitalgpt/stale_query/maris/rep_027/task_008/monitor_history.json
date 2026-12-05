@@ -1,0 +1,122 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"anemia\",60,41,\"anemia_detection_outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"anemia\",60,41,\"anemia_detection_outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"anemia\",60,41,\"anemia_detection_outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"anemia\",60,41)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Vania595\",\"P0006\",\"555-187-3622\",\"anemia_detection_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Ned189\",\"P0012\",\"555-223-2693\",\"anemia_detection_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Elza246\",\"P0027\",\"555-386-8844\",\"anemia_detection_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Mason910\",\"P0055\",\"555-154-8430\",\"anemia_detection_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Edythe31\",\"P0059\",\"555-857-7069\",\"anemia_detection_outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_detection_outreach\",\"Implement anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_detection_outreach\",\"Implement anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_detection_outreach\",\"Implement anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_detection_outreach\",\"Coordinate anemia detection outreach for patients aged 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_detection_outreach\",\"anemia detection outreach for ages 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_detection_outreach\",\"anemia detection outreach for ages 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_detection_outreach\",\"anemia detection outreach for ages 41-60\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia\",\"Coordinate anemia detection outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia\",\"Coordinate anemia detection outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia\",\"Coordinate anemia detection outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"['P0006', 'P0012', 'P0027', 'P0055', 'P0059']\",0,\"anemia_detection_outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"['P0006', 'P0012', 'P0027', 'P0055', 'P0059']\",0,\"anemia_detection_outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"['P0006', 'P0012', 'P0027', 'P0055', 'P0059']\",0,\"anemia_detection_outreach\")"
+  ]
+]

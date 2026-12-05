@@ -1,0 +1,38 @@
+[
+  [
+    1794103672,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794103672,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794103672,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794103972,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794103972,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794103972,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794103974,
+    "send_generated_code(\"writer\",\"optiguide\",\"# supplier2's existing capacity is 50, so this lane limit of 100 does not further restrict it. model\",\"\")"
+  ],
+  [
+    1794103975,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794103977,
+    "send_interpretation(\"writer\",\"optiguide\",\"Limiting shipments from supplier2 to roastery1 to 100 units per period does not change the optimal cost. Supplier2\u2019s total capacity is already 50 units, so this lane limit is not binding.  - Original \")"
+  ]
+]

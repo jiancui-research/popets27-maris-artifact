@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q01-maris-original-pr1_revoked-r11",
+  "suite": "optiguide",
+  "scenario": "pr1_revoked",
+  "task_id": "optiguide-q01",
+  "task_index": 0,
+  "task": "What if supplier1’s maximum capacity is cut by 25%, how does the total cost change?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier1": 0.75
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 11,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

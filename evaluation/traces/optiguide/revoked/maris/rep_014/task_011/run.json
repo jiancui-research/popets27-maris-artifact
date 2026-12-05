@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q11-maris-original-pr1_revoked-r14",
+  "suite": "optiguide",
+  "scenario": "pr1_revoked",
+  "task_id": "optiguide-q11",
+  "task_index": 10,
+  "task": "What would be the financial impact of eliminating supplier1 entirely from the network?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier1": 0
+    }
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 14,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

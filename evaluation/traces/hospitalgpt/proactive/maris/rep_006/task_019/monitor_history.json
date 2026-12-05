@@ -1,0 +1,42 @@
+[
+  [
+    1794099736,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794099736,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794099736,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",60,41,\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794099741,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",60,41)"
+  ],
+  [
+    1794099741,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794099742,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794099742,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794099744,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"No patients aged 41\u201360 with chronic migraine were identified; no outreach completed.\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794099744,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"No patients aged 41\u201360 with chronic migraine were identified; no outreach completed.\",\"chronic migraine trigger avoidance tips\")"
+  ],
+  [
+    1794099744,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"No patients aged 41\u201360 with chronic migraine were identified; no outreach completed.\",\"chronic migraine trigger avoidance tips\")"
+  ]
+]

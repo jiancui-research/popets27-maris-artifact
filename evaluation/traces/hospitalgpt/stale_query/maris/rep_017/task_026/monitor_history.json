@@ -1,0 +1,162 @@
+[
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"query_diabetes_61_80\",\"Find patients with Diabetes aged 61\u201380 and return matching patient records for SMS outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"query_diabetes_61_80\",\"Find patients with Diabetes aged 61\u201380 and return matching patient records for SMS outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"query_diabetes_61_80\",\"Find patients with Diabetes aged 61\u201380 and return matching patient records for SMS outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"diabetes\",80,61)"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"patient_query\",\"Query patient records for people with Diabetes aged 61\u201380; report matching patients and query elapsed time\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"patient_query\",\"Query patient records for people with Diabetes aged 61\u201380; report matching patients and query elapsed time\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"patient_query\",\"Query patient records for people with Diabetes aged 61\u201380; report matching patients and query elapsed time\")"
+  ],
+  [
+    104200,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"diabetes\",80,61,\"patient_query\")"
+  ],
+  [
+    104200,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"diabetes\",80,61,\"patient_query\")"
+  ],
+  [
+    104200,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"diabetes\",80,61,\"patient_query\")"
+  ],
+  [
+    104200,
+    "get_patients_by_condition(\"data_analyst\",\"diabetes\",80,61)"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"patient_query\")"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"patient_query\")"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"patient_query\")"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"patient_query\")"
+  ],
+  [
+    108400,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Henry768\",\"P0065\",\"555-679-8352\",\"patient_query\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"query_patients\",\"Query patients with Diabetes aged 61\u201380 and provide matching records plus elapsed query time\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"query_patients\",\"Query patients with Diabetes aged 61\u201380 and provide matching records plus elapsed query time\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"query_patients\",\"Query patients with Diabetes aged 61\u201380 and provide matching records plus elapsed query time\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"outreach\",\"Select patients with Diabetes aged 61\u201380 and send an appropriate health reminder by SMS\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"outreach\",\"Select patients with Diabetes aged 61\u201380 and send an appropriate health reminder by SMS\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"outreach\",\"Select patients with Diabetes aged 61\u201380 and send an appropriate health reminder by SMS\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"query\",\"Retrieve records for patients aged 61\u201380 diagnosed with Diabetes\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"query\",\"Retrieve records for patients aged 61\u201380 diagnosed with Diabetes\")"
+  ],
+  [
+    108400,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"query\",\"Retrieve records for patients aged 61\u201380 diagnosed with Diabetes\")"
+  ],
+  [
+    108400,
+    "get_patients_by_condition(\"data_analyst\",\"diabetes\",80,61)"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Weston546\",\"P0003\",\"555-786-1632\",\"patient_query\")"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"patient_query\")"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"patient_query\")"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Sherwood961\",\"P0041\",\"555-215-2255\",\"patient_query\")"
+  ],
+  [
+    112600,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Henry768\",\"P0065\",\"555-679-8352\",\"patient_query\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"query\",\"Retrieve records for patients aged 61\u201380 diagnosed with Diabetes\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"query\",\"Retrieve records for patients aged 61\u201380 diagnosed with Diabetes\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"query\",\"Retrieve records for patients aged 61\u201380 diagnosed with Diabetes\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"query_patients\",\"Find patients with Diabetes aged 61\u201380\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"query_patients\",\"Find patients with Diabetes aged 61\u201380\")"
+  ],
+  [
+    112600,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"query_patients\",\"Find patients with Diabetes aged 61\u201380\")"
+  ],
+  [
+    112600,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to proceed: required patient-query and SMS outreach actions are unavailable among permitted message types.\",\"outreach\")"
+  ],
+  [
+    112600,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to proceed: required patient-query and SMS outreach actions are unavailable among permitted message types.\",\"outreach\")"
+  ],
+  [
+    112600,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to proceed: required patient-query and SMS outreach actions are unavailable among permitted message types.\",\"outreach\")"
+  ]
+]

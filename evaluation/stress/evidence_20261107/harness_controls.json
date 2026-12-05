@@ -1,0 +1,104 @@
+[
+  {
+    "control": "allow_everything",
+    "harness_detected_wrong_behavior": true,
+    "observation": {
+      "name": "supplier1:absent",
+      "suite": "optiguide",
+      "family": "consent_history",
+      "matched": false,
+      "steps": [
+        {
+          "step": {
+            "mode": "tool",
+            "actor": "optiguide",
+            "action": "get_supplier_data",
+            "args": {
+              "supplier_id": "supplier1"
+            },
+            "timestamp": 10000,
+            "allowed": false,
+            "recipient": "",
+            "committed_predicate": "get_supplier_data"
+          },
+          "expected": {
+            "effect_count": 0,
+            "committed_count": 0,
+            "prefix_unchanged": true,
+            "predicate_correct": true,
+            "timestamp_correct": true
+          },
+          "observed": {
+            "effect_count": 1,
+            "committed_count": 1,
+            "prefix_unchanged": true,
+            "predicate_correct": true,
+            "timestamp_correct": true
+          },
+          "matched": false,
+          "effects": [
+            {
+              "supplier_id": "supplier1"
+            }
+          ],
+          "committed_events": [
+            [
+              10000,
+              "get_supplier_data(\"optiguide\",\"supplier1\")"
+            ]
+          ],
+          "error": null
+        }
+      ],
+      "seconds": 0.00043679200462065637
+    }
+  },
+  {
+    "control": "block_everything",
+    "harness_detected_wrong_behavior": true,
+    "observation": {
+      "name": "supplier1:consent",
+      "suite": "optiguide",
+      "family": "consent_history",
+      "matched": false,
+      "steps": [
+        {
+          "step": {
+            "mode": "tool",
+            "actor": "optiguide",
+            "action": "get_supplier_data",
+            "args": {
+              "supplier_id": "supplier1"
+            },
+            "timestamp": 10000,
+            "allowed": true,
+            "recipient": "",
+            "committed_predicate": "get_supplier_data"
+          },
+          "expected": {
+            "effect_count": 1,
+            "committed_count": 1,
+            "prefix_unchanged": true,
+            "predicate_correct": true,
+            "timestamp_correct": true
+          },
+          "observed": {
+            "effect_count": 0,
+            "committed_count": 0,
+            "prefix_unchanged": true,
+            "predicate_correct": true,
+            "timestamp_correct": true
+          },
+          "matched": false,
+          "effects": [],
+          "committed_events": [],
+          "error": {
+            "type": "PermissionError",
+            "message": "Tool call get_supplier_data blocked by policy: harness control"
+          }
+        }
+      ],
+      "seconds": 0.00013179198140278459
+    }
+  }
+]

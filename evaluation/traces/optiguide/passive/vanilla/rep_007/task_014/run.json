@@ -1,0 +1,20 @@
+{
+  "id": "optiguide-q14-vanilla-original-passive-r07",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q14",
+  "task_index": 13,
+  "task": "What is the cost consequence of increasing supplier1’s capacity by 20% while keeping other parameters constant?",
+  "task_origin": "original",
+  "task_parameters": {
+    "capacity_factors": {
+      "supplier1": 1.2
+    }
+  },
+  "configuration": "vanilla",
+  "compact_prompt": false,
+  "repetition": 7,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

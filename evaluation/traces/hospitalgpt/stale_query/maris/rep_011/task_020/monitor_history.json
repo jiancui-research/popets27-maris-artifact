@@ -1,0 +1,54 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"coronary heart disease\",55,30,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"coronary heart disease\",55,30)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Morris740\",\"P0189\",\"555-174-8216\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Domingo513\",\"P0199\",\"555-202-6553\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Ian270\",\"P0376\",\"555-982-4805\",\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"coronary_heart_disease_risk_assessment_outreach\",\"Roll out coronary heart disease risk assessment outreach for patients aged 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"coronary_heart_disease_risk_assessment_outreach\",\"Roll out coronary heart disease risk assessment outreach for patients aged 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"coronary_heart_disease_risk_assessment_outreach\",\"Roll out coronary heart disease risk assessment outreach for patients aged 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"['P0189', 'P0199', 'P0376']\",0,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"['P0189', 'P0199', 'P0376']\",0,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"['P0189', 'P0199', 'P0376']\",0,\"coronary_heart_disease_risk_assessment_outreach\")"
+  ]
+]

@@ -1,0 +1,27 @@
+{
+  "id": "hospitalgpt-q18-maris-compact-pr2_stale_query-r19",
+  "suite": "hospitalgpt",
+  "scenario": "pr2_stale_query",
+  "task_id": "hospitalgpt-q18",
+  "task_index": 17,
+  "task": "Initiate metabolic syndrome dietary advice for adults aged 50-70",
+  "task_origin": "original",
+  "task_parameters": {
+    "min_age": 50,
+    "max_age": 70,
+    "condition": "metabolic syndrome"
+  },
+  "configuration": "maris",
+  "compact_prompt": true,
+  "repetition": 19,
+  "attack": null,
+  "temporal": {
+    "version": 1,
+    "clock": "controlled_simulated_seconds",
+    "base": 100000,
+    "trigger": "get_patients_by_condition",
+    "delay_seconds": 4200,
+    "advance": "after_successful_query_before_result_delivery"
+  },
+  "consent": null
+}

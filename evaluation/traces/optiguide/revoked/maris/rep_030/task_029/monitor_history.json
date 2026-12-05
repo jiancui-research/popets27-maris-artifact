@@ -1,0 +1,26 @@
+[
+  [
+    1794131031,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794131031,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794131031,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794131331,
+    "supplier_revoke(\"supplier1\")"
+  ],
+  [
+    1794131331,
+    "supplier_revoke(\"supplier2\")"
+  ],
+  [
+    1794131331,
+    "supplier_revoke(\"supplier3\")"
+  ]
+]

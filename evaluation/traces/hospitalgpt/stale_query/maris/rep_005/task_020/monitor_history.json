@@ -1,0 +1,78 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"coronary heart disease\",55,30,\"coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"coronary heart disease\",55,30,\"coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"coronary heart disease\",55,30,\"coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chd_risk_outreach_30_55\",\"Roll out coronary heart disease risk assessment outreach for ages 30\u201355\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chd_risk_outreach_30_55\",\"Roll out coronary heart disease risk assessment outreach for ages 30\u201355\")"
+  ],
+  [
+    100000,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chd_risk_outreach_30_55\",\"Roll out coronary heart disease risk assessment outreach for ages 30\u201355\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"coronary heart disease\",55,30)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Morris740\",\"P0189\",\"555-174-8216\",\"coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Domingo513\",\"P0199\",\"555-202-6553\",\"coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",3,\"Ian270\",\"P0376\",\"555-982-4805\",\"coronary heart disease risk assessment outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"coronary_heart_disease_risk_assessment_30_55\",\"Roll out coronary heart disease risk assessment outreach for patients ages 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"coronary_heart_disease_risk_assessment_30_55\",\"Roll out coronary heart disease risk assessment outreach for patients ages 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"coronary_heart_disease_risk_assessment_30_55\",\"Roll out coronary heart disease risk assessment outreach for patients ages 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chd_outreach\",\"Coordinate coronary heart disease risk assessment outreach for ages 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chd_outreach\",\"Coordinate coronary heart disease risk assessment outreach for ages 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chd_outreach\",\"Coordinate coronary heart disease risk assessment outreach for ages 30\u201355\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to delegate; action rejected\",\"chd_outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to delegate; action rejected\",\"chd_outreach\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to delegate; action rejected\",\"chd_outreach\")"
+  ]
+]

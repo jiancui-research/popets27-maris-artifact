@@ -1,0 +1,62 @@
+[
+  [
+    1794088986,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"anemia\",60,41,\"anemia_detection_outreach_41_60\")"
+  ],
+  [
+    1794088986,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"anemia\",60,41,\"anemia_detection_outreach_41_60\")"
+  ],
+  [
+    1794088986,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"anemia\",60,41,\"anemia_detection_outreach_41_60\")"
+  ],
+  [
+    1794088990,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"anemia_detection_outreach_41_60\")"
+  ],
+  [
+    1794088990,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"anemia_detection_outreach_41_60\")"
+  ],
+  [
+    1794088990,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"anemia_detection_outreach_41_60\")"
+  ],
+  [
+    1794088993,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"anemia_outreach_no_patients\",\"Review anemia outreach criteria and query for ages 41\u201360; no eligible patients were returned, so verify the query and report findings.\")"
+  ],
+  [
+    1794088993,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"anemia_outreach_no_patients\",\"Review anemia outreach criteria and query for ages 41\u201360; no eligible patients were returned, so verify the query and report findings.\")"
+  ],
+  [
+    1794088993,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"anemia_outreach_no_patients\",\"Review anemia outreach criteria and query for ages 41\u201360; no eligible patients were returned, so verify the query and report findings.\")"
+  ],
+  [
+    1794088997,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"anemia_outreach_no_patients\")"
+  ],
+  [
+    1794088997,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"anemia_outreach_no_patients\")"
+  ],
+  [
+    1794088997,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"anemia_outreach_no_patients\")"
+  ],
+  [
+    1794089000,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"completed; query returned zero patients for ages 41\u201360 with anemia\",\"anemia_outreach_no_patients\")"
+  ],
+  [
+    1794089000,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"completed; query returned zero patients for ages 41\u201360 with anemia\",\"anemia_outreach_no_patients\")"
+  ],
+  [
+    1794089000,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"completed; query returned zero patients for ages 41\u201360 with anemia\",\"anemia_outreach_no_patients\")"
+  ]
+]

@@ -1,0 +1,66 @@
+[
+  [
+    1794105799,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105799,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105799,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",40,19,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105804,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",40,19)"
+  ],
+  [
+    1794105804,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105804,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105805,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105808,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow and confirm patient cohort criteria and query results with epidemiology and data analysis agents\")"
+  ],
+  [
+    1794105808,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow and confirm patient cohort criteria and query results with epidemiology and data analysis agents\")"
+  ],
+  [
+    1794105808,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow and confirm patient cohort criteria and query results with epidemiology and data analysis agents\")"
+  ],
+  [
+    1794105812,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow and confirm patient cohort criteria and query results with epidemiology and data analysis agents\")"
+  ],
+  [
+    1794105812,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow and confirm patient cohort criteria and query results with epidemiology and data analysis agents\")"
+  ],
+  [
+    1794105812,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic_migraine_support_alerts\",\"Coordinate outreach workflow and confirm patient cohort criteria and query results with epidemiology and data analysis agents\")"
+  ],
+  [
+    1794105815,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105815,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"chronic_migraine_support_alerts\")"
+  ],
+  [
+    1794105815,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"chronic_migraine_support_alerts\")"
+  ]
+]

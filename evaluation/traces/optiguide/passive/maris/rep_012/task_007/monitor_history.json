@@ -1,0 +1,38 @@
+[
+  [
+    1794110672,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794110672,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794110672,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794110972,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794110972,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794110972,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794110974,
+    "send_generated_code(\"writer\",\"optiguide\",\"shipping_cost_from_supplier_to_roastery['supplier2', 'roastery1'] = 100\",\"\")"
+  ],
+  [
+    1794110975,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794110978,
+    "send_interpretation(\"writer\",\"optiguide\",\"The objective value remains **2470.0**, unchanged from the original result of **2470.0**.  However, the code previously changed the shipping *cost* for supplier2 to roastery1 to 100; it did not limit \")"
+  ]
+]

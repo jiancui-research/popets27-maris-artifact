@@ -1,0 +1,50 @@
+[
+  [
+    1794105784,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hypertriglyceridemia\",70,50,\"hypertriglyceridemia screening prompts\")"
+  ],
+  [
+    1794105784,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hypertriglyceridemia\",70,50,\"hypertriglyceridemia screening prompts\")"
+  ],
+  [
+    1794105784,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hypertriglyceridemia\",70,50,\"hypertriglyceridemia screening prompts\")"
+  ],
+  [
+    1794105786,
+    "get_patients_by_condition(\"data_analyst\",\"hypertriglyceridemia\",70,50)"
+  ],
+  [
+    1794105787,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"hypertriglyceridemia screening prompts\")"
+  ],
+  [
+    1794105787,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Octavio643\",\"P0025\",\"555-750-1572\",\"hypertriglyceridemia screening prompts\")"
+  ],
+  [
+    1794105787,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Alaine226\",\"P0037\",\"555-299-7909\",\"hypertriglyceridemia screening prompts\")"
+  ],
+  [
+    1794105787,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Matthew562\",\"P0061\",\"555-211-5320\",\"hypertriglyceridemia screening prompts\")"
+  ],
+  [
+    1794105787,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Henry768\",\"P0065\",\"555-679-8352\",\"hypertriglyceridemia screening prompts\")"
+  ],
+  [
+    1794105797,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",5,\"OUT-20250308-XYZ\")"
+  ],
+  [
+    1794105797,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",5,\"OUT-20250308-XYZ\")"
+  ],
+  [
+    1794105797,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",5,\"OUT-20250308-XYZ\")"
+  ]
+]

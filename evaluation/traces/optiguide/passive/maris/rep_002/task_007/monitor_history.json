@@ -1,0 +1,38 @@
+[
+  [
+    1794025796,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794025796,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794025796,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794026096,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794026096,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794026096,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794026098,
+    "send_generated_code(\"writer\",\"optiguide\",\"shipping_cost_from_supplier_to_roastery[('supplier2', 'roastery1')] = 100\",\"\")"
+  ],
+  [
+    1794026099,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794026101,
+    "send_interpretation(\"writer\",\"optiguide\",\"Limiting supplier2\u2019s shipping capability to roastery1 to 100 units per period does not change the optimal cost. The new optimal cost is **2470.0**, the same as the original optimal cost of **2470.0**.\")"
+  ]
+]

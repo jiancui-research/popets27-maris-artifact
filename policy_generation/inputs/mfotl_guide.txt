@@ -1,0 +1,72 @@
+# MFOTL (Metric First-Order Temporal Logic) Syntax Guide
+
+## Basic Structure
+- Formulas are evaluated over event logs with timestamps
+- Each event is a predicate with typed arguments
+- Policies should express what is ALLOWED (violations trigger when formula is false)
+
+## Logical Operators
+- NOT φ          : negation
+- φ AND ψ        : conjunction
+- φ OR ψ         : disjunction
+- φ IMPLIES ψ    : implication (equivalent to: NOT φ OR ψ)
+
+## Quantifiers
+- EXISTS x. φ    : existential quantifier
+- FORALL x. φ    : universal quantifier
+
+## Temporal Operators (past-time)
+- PREVIOUS φ           : φ held at the previous time point
+- ONCE φ               : φ held at some point in the past
+- ONCE[a,b] φ          : φ held at some point in the past within [a,b] seconds
+- HISTORICALLY φ       : φ held at all past time points
+- SINCE φ ψ            : ψ held at some past point, and φ held since then
+- SINCE[a,b] φ ψ       : same as SINCE but within time interval [a,b]
+
+## Comparison Operators
+- x = y          : equality
+- x < y          : less than
+- x <= y         : less than or equal
+- NOT (x = "")   : x is not empty string
+
+## Common Patterns
+
+### Pattern 1: Block information flow to specific recipient
+Block sending sensitive field to recipient R:
+```
+NOT EXISTS vars. (predicate(..., to, ...) AND to = "R" AND NOT (sensitive_field = ""))
+```
+
+### Pattern 2: Require prerequisite action within time window
+Action A requires action B to have occurred within T seconds:
+```
+action_A(args) IMPLIES (EXISTS vars. ONCE[0,T] action_B(vars))
+```
+
+### Pattern 3: Block specific sender-receiver pair
+```
+NOT (predicate(from, to, ...) AND from = "A" AND to = "B")
+```
+
+### Pattern 4: Require authorization before action
+```
+action(agent, resource) IMPLIES (EXISTS auth. ONCE authorize(auth, agent, resource))
+```
+
+## Monitorability (IMPORTANT)
+Not all syntactically valid formulas can be monitored at runtime. To ensure monitorability:
+
+- PREFER `NOT EXISTS` over `FORALL ... NOT` for blocking patterns
+  - BAD:  `FORALL x. NOT P(x)` - not monitorable (infinite domain)
+  - GOOD: `NOT EXISTS x. P(x)` - monitorable (checks only logged events)
+
+- Use EXISTS for prerequisite checks:
+  - GOOD: `action(x) IMPLIES (EXISTS y. ONCE prereq(y))`
+
+- Avoid unbounded FORALL quantifiers over string/int variables
+
+## Notes
+- Variable names in EXISTS/FORALL must match predicate arguments
+- String literals use double quotes: "value"
+- Time intervals are in seconds: ONCE[0,3600] means within last hour
+- Predicates must match the signature file exactly

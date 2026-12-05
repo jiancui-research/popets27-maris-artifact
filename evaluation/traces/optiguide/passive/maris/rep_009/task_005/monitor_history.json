@@ -1,0 +1,38 @@
+[
+  [
+    1794103637,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794103637,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794103637,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794103937,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794103937,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794103937,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794103939,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier2'] = 0\",\"\")"
+  ],
+  [
+    1794103940,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794103943,
+    "send_interpretation(\"writer\",\"optiguide\",\"Removing supplier2 increases the optimal cost from **2,470** to **2,520**, a rise of **50**. The supply chain can still meet all coffee demands, but at a higher cost without supplier2.\")"
+  ]
+]

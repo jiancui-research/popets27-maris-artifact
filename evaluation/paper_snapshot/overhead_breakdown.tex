@@ -1,0 +1,15 @@
+\begin{table*}[!tp]
+\diffnote[Performance \& token costs]{R3.4}
+\caption{\rev{Enforcement time per passive execution (mean $\pm$ sample SD). \#Chk: number of policy checks. Samples match Table~\ref{tab:expanded_costs}.}}
+\label{tab:overhead_breakdown}
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Task suite} & \textbf{Validation (ms)} & \textbf{Serialization (ms)} & \textbf{Checking (ms)} & \textbf{Total (ms)} & \textbf{\#Chk} \\
+\midrule
+\rev{HospitalGPT} & \rev{$0.16\pm0.06$} & \rev{$0.20\pm0.04$} & \rev{$766.6\pm111.7$} & \rev{$767.0\pm111.7$} & \rev{$18.2\pm1.6$} \\
+\rev{OptiGuide} & \rev{$0.05\pm0.02$} & \rev{$0.08\pm0.03$} & \rev{$57.9\pm11.0$} & \rev{$58.1\pm11.0$} & \rev{$3.0\pm0.0$} \\
+\rev{TravelAgent} & \rev{$0.25\pm0.06$} & \rev{$0.45\pm0.05$} & \rev{$4864.2\pm646.6$} & \rev{$4864.9\pm646.7$} & \rev{$43.6\pm1.9$} \\
+\bottomrule
+\end{tabular}
+\end{table*}

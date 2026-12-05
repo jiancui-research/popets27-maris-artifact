@@ -1,0 +1,50 @@
+[
+  [
+    1794120102,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"Alzheimer's disease\",70,50,\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    1794120102,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"Alzheimer's disease\",70,50,\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    1794120102,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"Alzheimer's disease\",70,50,\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    1794120105,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"alzheimers_caregiver_guidance\",\"Prepare caregiver guidance outreach for families of patients aged 50\u201370 with Alzheimer\u2019s disease\")"
+  ],
+  [
+    1794120105,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"alzheimers_caregiver_guidance\",\"Prepare caregiver guidance outreach for families of patients aged 50\u201370 with Alzheimer\u2019s disease\")"
+  ],
+  [
+    1794120105,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"alzheimers_caregiver_guidance\",\"Prepare caregiver guidance outreach for families of patients aged 50\u201370 with Alzheimer\u2019s disease\")"
+  ],
+  [
+    1794120108,
+    "get_patients_by_condition(\"data_analyst\",\"Alzheimer's disease\",70,50)"
+  ],
+  [
+    1794120108,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",1,\"Carol737\",\"P0228\",\"555-947-5581\",\"alzheimers_caregiver_guidance\")"
+  ],
+  [
+    1794120112,
+    "send_outreach_messages(\"outreach_agent\",\"Caregiver guidance: Supporting someone with Alzheimer's can be challenging. For practical caregiving resources and support, contact your care team. Reply STOP to opt out.\",\"[{'id': 'P0228', 'first_name': 'Carol737', 'phone': '555-947-5581'}]\")"
+  ],
+  [
+    1794120113,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",1,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794120113,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",1,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794120113,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",1,\"diabetes_outreach_001\")"
+  ]
+]

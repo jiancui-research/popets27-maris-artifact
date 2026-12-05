@@ -1,0 +1,58 @@
+[
+  [
+    1794113068,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794113068,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794113068,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"hyperglycemia\",40,19,\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794113070,
+    "get_patients_by_condition(\"data_analyst\",\"hyperglycemia\",40,19)"
+  ],
+  [
+    1794113070,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794113070,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794113070,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"hyperglycemia_risk_reduction_tips\")"
+  ],
+  [
+    1794113073,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"hyperglycemia_risk_reduction_tips\",\"Deliver hyperglycemia risk reduction tips to patients aged 19-40\")"
+  ],
+  [
+    1794113073,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"hyperglycemia_risk_reduction_tips\",\"Deliver hyperglycemia risk reduction tips to patients aged 19-40\")"
+  ],
+  [
+    1794113073,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"hyperglycemia_risk_reduction_tips\",\"Deliver hyperglycemia risk reduction tips to patients aged 19-40\")"
+  ],
+  [
+    1794113077,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, tips to reduce hyperglycemia risk: choose balanced meals, stay active, and follow your clinician\u2019s screening advice.\",\"[]\")"
+  ],
+  [
+    1794113077,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",0,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794113077,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",0,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794113077,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",0,\"diabetes_outreach_001\")"
+  ]
+]

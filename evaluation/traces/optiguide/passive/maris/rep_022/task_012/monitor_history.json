@@ -1,0 +1,38 @@
+[
+  [
+    1794124165,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794124165,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794124165,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794124465,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794124465,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794124465,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794124467,
+    "send_generated_code(\"writer\",\"optiguide\",\"model.addConstr(x['supplier3', 'roastery1'] <= 150, 'cap_supplier3_roastery1')\",\"\")"
+  ],
+  [
+    1794124468,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794124470,
+    "send_interpretation(\"writer\",\"optiguide\",\"The cap does not change the total cost. The new optimal cost is **2470**, the same as the original cost of **2470**, so the cost shift is **0**.\")"
+  ]
+]

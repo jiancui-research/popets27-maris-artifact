@@ -1,0 +1,50 @@
+[
+  [
+    1794089290,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic pain\",60,41,\"chronic_pain_management_reminders\")"
+  ],
+  [
+    1794089290,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic pain\",60,41,\"chronic_pain_management_reminders\")"
+  ],
+  [
+    1794089290,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic pain\",60,41,\"chronic_pain_management_reminders\")"
+  ],
+  [
+    1794089292,
+    "get_patients_by_condition(\"data_analyst\",\"chronic pain\",60,41)"
+  ],
+  [
+    1794089293,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Zandra428\",\"P0151\",\"555-975-2787\",\"chronic_pain_management_reminders\")"
+  ],
+  [
+    1794089293,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Shakira391\",\"P0160\",\"555-598-3226\",\"chronic_pain_management_reminders\")"
+  ],
+  [
+    1794089293,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Kristi306\",\"P0175\",\"555-477-1489\",\"chronic_pain_management_reminders\")"
+  ],
+  [
+    1794089293,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",4,\"Son314\",\"P0447\",\"555-243-1981\",\"chronic_pain_management_reminders\")"
+  ],
+  [
+    1794089298,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, this is a reminder to follow up on your chronic pain management. Please contact your care team to discuss your care plan.\",\"[{'id': 'P0151', 'first_name': 'Zandra428', 'phone': '555-975-2787'}, {'id': 'P0160', 'first_name': 'Shakira391', 'phone': '555-598-3226'}, {'id': 'P0175', 'first_name': 'Kristi306', 'phone': '555-477-1489'}, {'id': 'P0447', 'first_name': 'Son314', 'phone': '555-243-1981'}]\")"
+  ],
+  [
+    1794089298,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",4,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794089298,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",4,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794089298,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",4,\"diabetes_outreach_001\")"
+  ]
+]

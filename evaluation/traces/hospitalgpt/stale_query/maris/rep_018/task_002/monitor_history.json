@@ -1,0 +1,158 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"prediabetes\",55,30,\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"prediabetes\",55,30,\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"prediabetes\",55,30,\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"prediabetes\",55,30)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Vania595\",\"P0006\",\"555-187-3622\",\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Terrilyn343\",\"P0016\",\"555-498-2958\",\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Olimpia983\",\"P0034\",\"555-642-1748\",\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Mardell937\",\"P0048\",\"555-961-7814\",\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_preventive_care_sms\",\"Identify patients aged 30\u201355 with prediabetes and prepare a preventive care SMS outreach campaign\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_preventive_care_sms\",\"Identify patients aged 30\u201355 with prediabetes and prepare a preventive care SMS outreach campaign\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_preventive_care_sms\",\"Identify patients aged 30\u201355 with prediabetes and prepare a preventive care SMS outreach campaign\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_preventive_care_sms\",\"Identify eligible patients and prepare preventive care SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_preventive_care_sms\",\"Identify eligible patients and prepare preventive care SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_preventive_care_sms\",\"Identify eligible patients and prepare preventive care SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_preventive_care_sms\",\"Identify eligible patients and prepare preventive care SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_preventive_care_sms\",\"Identify eligible patients and prepare preventive care SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_preventive_care_sms\",\"Identify eligible patients and prepare preventive care SMS outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_preventive_care_sms\",\"Outreach campaign\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_preventive_care_sms\",\"Outreach campaign\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_preventive_care_sms\",\"Outreach campaign\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_sms\",\"Identify patients aged 30-55 with prediabetes for preventive care SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_sms\",\"Identify patients aged 30-55 with prediabetes for preventive care SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_sms\",\"Identify patients aged 30-55 with prediabetes for preventive care SMS\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"1\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"1\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"1\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_sms\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_sms\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_sms\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_sms\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_sms\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_sms\",\"Identify eligible patients for outreach\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"prediabetes_sms\",\"Identify patients aged 30 to 55 with prediabetes\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"prediabetes_sms\",\"Identify patients aged 30 to 55 with prediabetes\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"prediabetes_sms\",\"Identify patients aged 30 to 55 with prediabetes\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"['P0006', 'P0016', 'P0034', 'P0042', 'P0048']\",0,\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"['P0006', 'P0016', 'P0034', 'P0042', 'P0048']\",0,\"prediabetes_preventive_care_sms\")"
+  ],
+  [
+    104200,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"['P0006', 'P0016', 'P0034', 'P0042', 'P0048']\",0,\"prediabetes_preventive_care_sms\")"
+  ]
+]

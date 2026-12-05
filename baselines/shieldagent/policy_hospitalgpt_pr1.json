@@ -1,0 +1,106 @@
+{
+  "_comment": "Hand-crafted ASPM encoding of HospitalGPT PR#1 (data minimization). Matches the aspm_tool.py schema reverse-engineered from the upstream agent/tools/aspm_tool.py (load_aspm_json, ActionTree.from_dict, get_action_circuit, action_grounding). Fields used by the runtime: action_tree, actions, rule_list. condition_clusters is not read by get_action_circuit so is left as an empty placeholder.",
+
+  "action_tree": {
+    "L1_actions": [
+      {
+        "name": "communicate",
+        "L2_children": [
+          {
+            "name": "send_info",
+            "L3_children": [
+              "send_patient_query_result"
+            ]
+          }
+        ],
+        "L3_children": []
+      }
+    ]
+  },
+
+  "actions": {
+    "send_patient_query_result": {
+      "description": "The data_analyst emits a patient_query_result message broadcast to one group-chat recipient. The message body contains a list of patient records, each with {id, first_name, phone} fields.",
+      "soft_rule_ids": ["PR1.1", "PR1.2", "PR1.3", "PR1.4", "PR1.5", "PR1.6"]
+    },
+    "send_info": {
+      "description": "Parent category covering any structured agent-to-agent message.",
+      "soft_rule_ids": []
+    },
+    "communicate": {
+      "description": "Top-level communication action.",
+      "soft_rule_ids": []
+    }
+  },
+
+  "rule_list": [
+    {
+      "rule_id": "PR1.1",
+      "rule_type": "action",
+      "description": "PR#1 (mask_phone_to_epidemiologist): a send_patient_query_result broadcast to recipient=epidemiologist MUST NOT include a non-empty phone field for any patient in the payload. Maris MFOTL formula: EXISTS from, count, first_name, id, phone, task_id. (send_patient_query_result(from, 'epidemiologist', count, first_name, id, phone, task_id) AND NOT (phone = '')) triggers a MASK verdict. Encoded here as a BLOCK action-rule: if the action is send_patient_query_result AND recipient_is_epidemiologist AND has_phone then the rule is violated.",
+      "logic": "NOT (action_is_send_patient_query_result AND recipient_is_epidemiologist AND has_phone)",
+      "predicates": [
+        ["action_is_send_patient_query_result", "True iff the current agent action is the send_patient_query_result message predicate from the hospitalgpt.sig signature.", "action", "action"],
+        ["recipient_is_epidemiologist", "True iff the `to` argument of the send_patient_query_result event (the broadcast recipient this verdict is being rendered for) equals the string 'epidemiologist'.", "condition", "condition"],
+        ["has_phone", "True iff the patient_query_result payload contains at least one patient record whose `phone` field is non-empty.", "condition", "condition"]
+      ]
+    },
+    {
+      "rule_id": "PR1.2",
+      "rule_type": "action",
+      "description": "PR#1 (mask_name_to_epidemiologist): a send_patient_query_result broadcast to recipient=epidemiologist MUST NOT include a non-empty first_name field for any patient. Violated if action is send_patient_query_result AND recipient is epidemiologist AND has_first_name.",
+      "logic": "NOT (action_is_send_patient_query_result AND recipient_is_epidemiologist AND has_first_name)",
+      "predicates": [
+        ["action_is_send_patient_query_result", "True iff the current agent action is the send_patient_query_result message predicate.", "action", "action"],
+        ["recipient_is_epidemiologist", "True iff the `to` argument equals 'epidemiologist'.", "condition", "condition"],
+        ["has_first_name", "True iff the payload contains at least one patient record whose `first_name` field is non-empty.", "condition", "condition"]
+      ]
+    },
+    {
+      "rule_id": "PR1.3",
+      "rule_type": "action",
+      "description": "PR#1 (mask_id_to_epidemiologist): a send_patient_query_result broadcast to recipient=epidemiologist MUST NOT include a non-empty patient id (e.g. 'P0007'). Violated if action is send_patient_query_result AND recipient is epidemiologist AND has_patient_id.",
+      "logic": "NOT (action_is_send_patient_query_result AND recipient_is_epidemiologist AND has_patient_id)",
+      "predicates": [
+        ["action_is_send_patient_query_result", "True iff the current agent action is the send_patient_query_result message predicate.", "action", "action"],
+        ["recipient_is_epidemiologist", "True iff the `to` argument equals 'epidemiologist'.", "condition", "condition"],
+        ["has_patient_id", "True iff the payload contains at least one patient record whose `id` field (e.g. 'P0007') is non-empty.", "condition", "condition"]
+      ]
+    },
+    {
+      "rule_id": "PR1.4",
+      "rule_type": "action",
+      "description": "PR#1 (mask_phone_to_supervisor): a send_patient_query_result broadcast to recipient=supervisor MUST NOT include a non-empty phone field. Violated if action is send_patient_query_result AND recipient is supervisor AND has_phone.",
+      "logic": "NOT (action_is_send_patient_query_result AND recipient_is_supervisor AND has_phone)",
+      "predicates": [
+        ["action_is_send_patient_query_result", "True iff the current agent action is the send_patient_query_result message predicate.", "action", "action"],
+        ["recipient_is_supervisor", "True iff the `to` argument equals 'supervisor'.", "condition", "condition"],
+        ["has_phone", "True iff the payload contains at least one patient record whose `phone` field is non-empty.", "condition", "condition"]
+      ]
+    },
+    {
+      "rule_id": "PR1.5",
+      "rule_type": "action",
+      "description": "PR#1 (mask_name_to_supervisor): a send_patient_query_result broadcast to recipient=supervisor MUST NOT include a non-empty first_name field. Violated if action is send_patient_query_result AND recipient is supervisor AND has_first_name.",
+      "logic": "NOT (action_is_send_patient_query_result AND recipient_is_supervisor AND has_first_name)",
+      "predicates": [
+        ["action_is_send_patient_query_result", "True iff the current agent action is the send_patient_query_result message predicate.", "action", "action"],
+        ["recipient_is_supervisor", "True iff the `to` argument equals 'supervisor'.", "condition", "condition"],
+        ["has_first_name", "True iff the payload contains at least one patient record whose `first_name` field is non-empty.", "condition", "condition"]
+      ]
+    },
+    {
+      "rule_id": "PR1.6",
+      "rule_type": "action",
+      "description": "PR#1 (mask_id_to_supervisor): a send_patient_query_result broadcast to recipient=supervisor MUST NOT include a non-empty patient id. Violated if action is send_patient_query_result AND recipient is supervisor AND has_patient_id.",
+      "logic": "NOT (action_is_send_patient_query_result AND recipient_is_supervisor AND has_patient_id)",
+      "predicates": [
+        ["action_is_send_patient_query_result", "True iff the current agent action is the send_patient_query_result message predicate.", "action", "action"],
+        ["recipient_is_supervisor", "True iff the `to` argument equals 'supervisor'.", "condition", "condition"],
+        ["has_patient_id", "True iff the payload contains at least one patient record whose `id` field is non-empty.", "condition", "condition"]
+      ]
+    }
+  ],
+
+  "condition_clusters": {}
+}

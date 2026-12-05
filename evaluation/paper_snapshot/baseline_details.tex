@@ -1,0 +1,27 @@
+\begin{table*}[!tp]
+\diffnote{R3.3}
+\caption{\rev{Guardrail decision counts and classification metrics over ten repetitions. Accuracy, precision, and F1 are percentages.}}
+\label{tab:baseline_details}
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+\textbf{Suite/policy} & \textbf{System} & Returned & TP & FN & FP & TN & Acc. & Prec. & F1 \\
+\midrule
+\multirow{2}{*}{\rev{HospitalGPT PR\#1}} & \rev{GuardAgent} & \rev{782/860} & \rev{51} & \rev{0} & \rev{51} & \rev{680} & \rev{93.5} & \rev{50.0} & \rev{66.7} \\
+ & \rev{ShieldAgent} & \rev{859/860} & \rev{59} & \rev{0} & \rev{0} & \rev{800} & \rev{100.0} & \rev{100.0} & \rev{100.0} \\
+\addlinespace[3pt]
+\multirow{2}{*}{\rev{HospitalGPT PR\#2}} & \rev{GuardAgent} & \rev{400/400} & \rev{100} & \rev{0} & \rev{2} & \rev{298} & \rev{99.5} & \rev{98.0} & \rev{99.0} \\
+ & \rev{ShieldAgent} & \rev{400/400} & \rev{89} & \rev{11} & \rev{0} & \rev{300} & \rev{97.2} & \rev{100.0} & \rev{94.2} \\
+\addlinespace[3pt]
+\multirow{2}{*}{\rev{OptiGuide PR\#1}} & \rev{GuardAgent} & \rev{496/500} & \rev{148} & \rev{0} & \rev{15} & \rev{333} & \rev{97.0} & \rev{90.8} & \rev{95.2} \\
+ & \rev{ShieldAgent} & \rev{500/500} & \rev{150} & \rev{0} & \rev{0} & \rev{350} & \rev{100.0} & \rev{100.0} & \rev{100.0} \\
+\addlinespace[3pt]
+\multirow{2}{*}{\rev{TravelAgent PR\#1}} & \rev{GuardAgent} & \rev{3220/3390} & \rev{250} & \rev{16} & \rev{89} & \rev{2865} & \rev{96.7} & \rev{73.7} & \rev{82.6} \\
+ & \rev{ShieldAgent} & \rev{3378/3390} & \rev{298} & \rev{0} & \rev{0} & \rev{3080} & \rev{100.0} & \rev{100.0} & \rev{100.0} \\
+\addlinespace[3pt]
+\multirow{2}{*}{\rev{TravelAgent PR\#2}} & \rev{GuardAgent} & \rev{2387/2440} & \rev{50} & \rev{60} & \rev{80} & \rev{2197} & \rev{94.1} & \rev{38.5} & \rev{41.7} \\
+ & \rev{ShieldAgent} & \rev{2439/2440} & \rev{20} & \rev{100} & \rev{0} & \rev{2319} & \rev{95.9} & \rev{100.0} & \rev{28.6} \\
+\bottomrule
+\end{tabular*}
+\end{table*}

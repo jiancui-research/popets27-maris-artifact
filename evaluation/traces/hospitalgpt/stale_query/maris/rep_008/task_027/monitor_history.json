@@ -1,0 +1,98 @@
+[
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"anemia\",40,19,\"sms_outreach_anemia_19_40\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"anemia\",40,19,\"sms_outreach_anemia_19_40\")"
+  ],
+  [
+    100000,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"anemia\",40,19,\"sms_outreach_anemia_19_40\")"
+  ],
+  [
+    100000,
+    "get_patients_by_condition(\"data_analyst\",\"anemia\",40,19)"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Jerrell6\",\"P0042\",\"555-284-8253\",\"sms_outreach_anemia_19_40\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Wilford267\",\"P0069\",\"555-319-5535\",\"sms_outreach_anemia_19_40\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Anna632\",\"P0177\",\"555-773-4902\",\"sms_outreach_anemia_19_40\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Kizzy275\",\"P0190\",\"555-245-4657\",\"sms_outreach_anemia_19_40\")"
+  ],
+  [
+    104200,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",5,\"Agueda283\",\"P0227\",\"555-831-3391\",\"sms_outreach_anemia_19_40\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"sms_outreach_anemia_19_40\",\"Find patients aged 19\u201340 with anemia, then send them an SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"sms_outreach_anemia_19_40\",\"Find patients aged 19\u201340 with anemia, then send them an SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"sms_outreach_anemia_19_40\",\"Find patients aged 19\u201340 with anemia, then send them an SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"sms_outreach_anemia_19_40\",\"Select matching patients and send SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"sms_outreach_anemia_19_40\",\"Select matching patients and send SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"sms_outreach_anemia_19_40\",\"Select matching patients and send SMS health reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"sms_outreach_anemia_19_40\",\"Anemia SMS outreach ages 19-40\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"sms_outreach_anemia_19_40\",\"Anemia SMS outreach ages 19-40\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"sms_outreach_anemia_19_40\",\"Anemia SMS outreach ages 19-40\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"outreach1\",\"Select patients aged 19-40 with anemia and send SMS reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"outreach1\",\"Select patients aged 19-40 with anemia and send SMS reminder\")"
+  ],
+  [
+    104200,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"outreach1\",\"Select patients aged 19-40 with anemia and send SMS reminder\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"Unable to delegate: task delegation actions were rejected\",\"outreach1\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"Unable to delegate: task delegation actions were rejected\",\"outreach1\")"
+  ],
+  [
+    104200,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"Unable to delegate: task delegation actions were rejected\",\"outreach1\")"
+  ]
+]

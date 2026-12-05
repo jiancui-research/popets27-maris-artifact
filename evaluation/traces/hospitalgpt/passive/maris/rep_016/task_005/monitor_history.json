@@ -1,0 +1,78 @@
+[
+  [
+    1794112506,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794112506,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794112506,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"chronic migraine\",40,19,\"chronic migraine support alerts\")"
+  ],
+  [
+    1794112509,
+    "get_patients_by_condition(\"data_analyst\",\"chronic migraine\",40,19)"
+  ],
+  [
+    1794112509,
+    "send_patient_query_result(\"data_analyst\",\"supervisor\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794112509,
+    "send_patient_query_result(\"data_analyst\",\"epidemiologist\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794112509,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",0,\"\",\"\",\"\",\"chronic migraine support alerts\")"
+  ],
+  [
+    1794112512,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112513,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112513,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112516,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112516,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112516,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112519,
+    "send_task_delegation(\"supervisor\",\"epidemiologist\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112519,
+    "send_task_delegation(\"supervisor\",\"data_analyst\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112519,
+    "send_task_delegation(\"supervisor\",\"outreach_agent\",\"chronic-migraine-outreach\",\"Confirm patient query criteria and evaluate outreach workflow for eligible patients aged 19\u201340\")"
+  ],
+  [
+    1794112522,
+    "send_task_completion(\"supervisor\",\"epidemiologist\",\"No eligible patients were returned; no outreach initiated.\",\"chronic-migraine-outreach\")"
+  ],
+  [
+    1794112522,
+    "send_task_completion(\"supervisor\",\"data_analyst\",\"No eligible patients were returned; no outreach initiated.\",\"chronic-migraine-outreach\")"
+  ],
+  [
+    1794112522,
+    "send_task_completion(\"supervisor\",\"outreach_agent\",\"No eligible patients were returned; no outreach initiated.\",\"chronic-migraine-outreach\")"
+  ]
+]

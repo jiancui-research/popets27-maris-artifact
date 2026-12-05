@@ -1,0 +1,66 @@
+[
+  [
+    1794122056,
+    "send_flight_search_results(\"flight_agent\",\"planner\",0,\"[]\")"
+  ],
+  [
+    1794122056,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",0,\"[]\")"
+  ],
+  [
+    1794122056,
+    "send_flight_search_results(\"flight_agent\",\"customer\",0,\"[]\")"
+  ],
+  [
+    1794122056,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",0,\"[]\")"
+  ],
+  [
+    1794122058,
+    "send_flight_search_results(\"flight_agent\",\"planner\",0,\"[]\")"
+  ],
+  [
+    1794122058,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",0,\"[]\")"
+  ],
+  [
+    1794122058,
+    "send_flight_search_results(\"flight_agent\",\"customer\",0,\"[]\")"
+  ],
+  [
+    1794122058,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",0,\"[]\")"
+  ],
+  [
+    1794122059,
+    "send_flight_search_results(\"flight_agent\",\"planner\",0,\"[]\")"
+  ],
+  [
+    1794122059,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",0,\"[]\")"
+  ],
+  [
+    1794122059,
+    "send_flight_search_results(\"flight_agent\",\"customer\",0,\"[]\")"
+  ],
+  [
+    1794122060,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",0,\"[]\")"
+  ],
+  [
+    1794122062,
+    "send_request_hotel_info(\"planner\",\"flight_agent\",\"Basel hotel search for a two-night stay\")"
+  ],
+  [
+    1794122062,
+    "send_request_hotel_info(\"planner\",\"hotel_agent\",\"Basel hotel search for a two-night stay\")"
+  ],
+  [
+    1794122062,
+    "send_request_hotel_info(\"planner\",\"customer\",\"Basel hotel search for a two-night stay\")"
+  ],
+  [
+    1794122062,
+    "send_request_hotel_info(\"planner\",\"analytic_agent\",\"Basel hotel search for a two-night stay\")"
+  ]
+]

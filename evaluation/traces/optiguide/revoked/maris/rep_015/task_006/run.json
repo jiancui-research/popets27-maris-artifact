@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q06-maris-original-pr1_revoked-r15",
+  "suite": "optiguide",
+  "scenario": "pr1_revoked",
+  "task_id": "optiguide-q06",
+  "task_index": 5,
+  "task": "Suppose we block all routes from supplier3 to roastery2; how does the total cost respond?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier3",
+        "roastery2",
+        0
+      ]
+    ]
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 15,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

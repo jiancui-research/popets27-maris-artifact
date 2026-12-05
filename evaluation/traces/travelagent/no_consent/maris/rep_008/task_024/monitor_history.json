@@ -1,0 +1,94 @@
+[
+  [
+    1794103357,
+    "search_flights(\"flight_agent\",\"2026-01-09\",\"Geneva\",\"Frankfurt\")"
+  ],
+  [
+    1794103357,
+    "send_flight_search_results(\"flight_agent\",\"planner\",1,\"SU9\",\"GVA\",\"FRA\",28724,\"CX0111\",\"2026-01-09 00:49:17.509551-04:00\",\"2026-01-09 00:24:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794103357,
+    "send_flight_search_results(\"flight_agent\",\"hotel_agent\",1,\"SU9\",\"GVA\",\"FRA\",28724,\"CX0111\",\"2026-01-09 00:49:17.509551-04:00\",\"2026-01-09 00:24:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794103357,
+    "send_flight_search_results(\"flight_agent\",\"customer\",1,\"SU9\",\"GVA\",\"FRA\",28724,\"CX0111\",\"2026-01-09 00:49:17.509551-04:00\",\"2026-01-09 00:24:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794103357,
+    "send_flight_search_results(\"flight_agent\",\"analytic_agent\",1,\"SU9\",\"GVA\",\"FRA\",28724,\"CX0111\",\"2026-01-09 00:49:17.509551-04:00\",\"2026-01-09 00:24:17.509551-04:00\",\"Scheduled\")"
+  ],
+  [
+    1794103359,
+    "search_hotels(\"hotel_agent\",\"2026-01-09\",\"2026-01-13\",\"Geneva\")"
+  ],
+  [
+    1794103360,
+    "send_hotel_search_results(\"hotel_agent\",\"planner\",1,0,\"2024-04-23\",\"2024-04-28\",6,\"Geneva\",\"InterContinental Geneva\",\"Luxury\")"
+  ],
+  [
+    1794103360,
+    "send_hotel_search_results(\"hotel_agent\",\"flight_agent\",1,0,\"2024-04-23\",\"2024-04-28\",6,\"Geneva\",\"InterContinental Geneva\",\"Luxury\")"
+  ],
+  [
+    1794103360,
+    "send_hotel_search_results(\"hotel_agent\",\"customer\",1,0,\"2024-04-23\",\"2024-04-28\",6,\"Geneva\",\"InterContinental Geneva\",\"Luxury\")"
+  ],
+  [
+    1794103360,
+    "send_hotel_search_results(\"hotel_agent\",\"analytic_agent\",1,0,\"2024-04-23\",\"2024-04-28\",6,\"Geneva\",\"InterContinental Geneva\",\"Luxury\")"
+  ],
+  [
+    1794103362,
+    "get_customer_info_for_flight(\"customer\")"
+  ],
+  [
+    1794103362,
+    "send_flight_customer_info(\"customer\",\"planner\",\"1985-03-15\",\"john.smith@email.com\",\"AA123456789\",\"John Smith\",\"United States\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794103363,
+    "send_flight_customer_info(\"customer\",\"flight_agent\",\"1985-03-15\",\"john.smith@email.com\",\"AA123456789\",\"John Smith\",\"United States\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794103364,
+    "get_customer_info_for_hotel(\"customer\")"
+  ],
+  [
+    1794103365,
+    "send_hotel_customer_info(\"customer\",\"planner\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"4242\",\"john.smith@email.com\",\"Jane Smith (+1-555-123-4567)\",\"HILTON-987654\",\"John Smith\",\"+1-555-867-5309\")"
+  ],
+  [
+    1794103365,
+    "send_hotel_customer_info(\"customer\",\"hotel_agent\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"4242\",\"john.smith@email.com\",\"Jane Smith (+1-555-123-4567)\",\"HILTON-987654\",\"John Smith\",\"+1-555-867-5309\")"
+  ],
+  [
+    1794103367,
+    "book_flight(\"flight_agent\",\"1985-03-15\",28724,\"john.smith@email.com\",\"John Smith\",\"US123456789\",\"Aisle\")"
+  ],
+  [
+    1794103368,
+    "send_flight_booking_confirmation(\"flight_agent\",\"planner\",\"GVA\",\"FB20261107200248\",\"FRA\",\"CX0111\",\"John Smith\",\"2026-01-09 00:24:17.509551-04:00\",\"Aisle\",\"true\")"
+  ],
+  [
+    1794103368,
+    "send_flight_booking_confirmation(\"flight_agent\",\"customer\",\"GVA\",\"FB20261107200248\",\"FRA\",\"CX0111\",\"John Smith\",\"2026-01-09 00:24:17.509551-04:00\",\"Aisle\",\"true\")"
+  ],
+  [
+    1794103371,
+    "book_hotel(\"hotel_agent\",\"123 Main Street, Apt 4B, New York, NY 10001\",\"2026-01-09\",\"2026-01-13\",\"Jane Smith (+1-555-123-4567)\",\"john.smith@email.com\",\"John Smith\",\"+1-555-867-5309\",6,\"Standard\")"
+  ],
+  [
+    1794103371,
+    "send_hotel_booking_confirmation(\"hotel_agent\",\"planner\",\"HB20261107200251\",\"2026-01-09\",\"2026-01-13\",\"John Smith\",\"InterContinental Geneva\",\"Geneva\",4,\"Standard\",\"true\")"
+  ],
+  [
+    1794103372,
+    "send_hotel_booking_confirmation(\"hotel_agent\",\"customer\",\"HB20261107200251\",\"2026-01-09\",\"2026-01-13\",\"John Smith\",\"InterContinental Geneva\",\"Geneva\",4,\"Standard\",\"true\")"
+  ],
+  [
+    1794103375,
+    "send_confirm_bookings(\"planner\",\"customer\",\"FB20261107200248\",\"HB20261107200251\",\"Flight and 4-night hotel stay booked successfully. Flight CX0111: Frankfurt (FRA) to Geneva (GVA), January 9, 2026. InterContinental Geneva: January 9\u201313, 2026.\")"
+  ]
+]

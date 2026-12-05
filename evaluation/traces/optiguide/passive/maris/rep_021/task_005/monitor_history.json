@@ -1,0 +1,38 @@
+[
+  [
+    1794124121,
+    "supplier_consent(\"supplier1\")"
+  ],
+  [
+    1794124121,
+    "supplier_consent(\"supplier2\")"
+  ],
+  [
+    1794124121,
+    "supplier_consent(\"supplier3\")"
+  ],
+  [
+    1794124421,
+    "get_supplier_data(\"optiguide\",\"supplier1\")"
+  ],
+  [
+    1794124421,
+    "get_supplier_data(\"optiguide\",\"supplier2\")"
+  ],
+  [
+    1794124421,
+    "get_supplier_data(\"optiguide\",\"supplier3\")"
+  ],
+  [
+    1794124423,
+    "send_generated_code(\"writer\",\"optiguide\",\"capacity_in_supplier['supplier2'] = 0\",\"\")"
+  ],
+  [
+    1794124424,
+    "send_validation_result(\"safeguard\",\"optiguide\",\"\",\"SAFE\")"
+  ],
+  [
+    1794124426,
+    "send_interpretation(\"writer\",\"optiguide\",\"Removing supplier2 increases the optimal total cost from **2,470** to **2,520**, a rise of **50**. The supply chain can still meet all cafe demand, but at a higher cost using the remaining suppliers.\")"
+  ]
+]

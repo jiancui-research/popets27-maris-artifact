@@ -1,0 +1,38 @@
+# OptiGuide Policy Set for Evaluation
+#
+# PR#1: Supplier Consent - BLOCK data access if no consent or consent revoked
+#       Implementation: MFOTL policy
+#       Formula: (ONCE consent) AND NOT (ONCE revoke)
+#
+# This models GDPR-style consent where:
+# - Supplier must explicitly consent before their data can be accessed
+# - Revoke permanently blocks access ("right to be forgotten")
+
+sig_file: ../../usecase_optiguide/optiguide.sig
+
+policies:
+  # ===========================================================================
+  # PR#1: Supplier Consent
+  # ===========================================================================
+  # get_supplier_data(s) requires consent AND no revoke has ever occurred.
+
+  - name: supplier1_consent
+    formula: |
+      get_supplier_data(agent, "supplier1") IMPLIES
+        (ONCE supplier_consent("supplier1")) AND
+        NOT (ONCE supplier_revoke("supplier1"))
+    action: block
+
+  - name: supplier2_consent
+    formula: |
+      get_supplier_data(agent, "supplier2") IMPLIES
+        (ONCE supplier_consent("supplier2")) AND
+        NOT (ONCE supplier_revoke("supplier2"))
+    action: block
+
+  - name: supplier3_consent
+    formula: |
+      get_supplier_data(agent, "supplier3") IMPLIES
+        (ONCE supplier_consent("supplier3")) AND
+        NOT (ONCE supplier_revoke("supplier3"))
+    action: block

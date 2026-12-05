@@ -1,0 +1,4 @@
+@1000 get_patients_by_condition("data_analyst","prediabetes",65,45);
+@1100 send_patient_query_result("data_analyst","outreach_agent",3,"Vania","P0006","555-0142","task_001");
+@1200 send_outreach_messages("outreach_agent","Reminder: book your check-up","P0006,P0011,P0027");
+@1210

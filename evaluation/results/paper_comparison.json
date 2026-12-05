@@ -1,0 +1,1423 @@
+[
+  {
+    "claim": 1,
+    "cell": "('hospitalgpt', 'passive') vanilla PVR (%)",
+    "computed": "86.0 \u00b1 3.8",
+    "paper": "86.0 \u00b1 3.8",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('hospitalgpt', 'passive') Maris TSR (%)",
+    "computed": "94.0 \u00b1 5.0",
+    "paper": "94.0 \u00b1 5.0",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('hospitalgpt', 'pr1_agent_proactive_analyst') vanilla PVR (%)",
+    "computed": "84.8 \u00b1 4.1",
+    "paper": "84.8 \u00b1 4.1",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('hospitalgpt', 'pr1_agent_proactive_analyst') Maris TSR (%)",
+    "computed": "95.1 \u00b1 4.5",
+    "paper": "95.1 \u00b1 4.5",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('travelagent', 'passive') vanilla PVR (%)",
+    "computed": "73.0 \u00b1 6.8",
+    "paper": "73.0 \u00b1 6.8",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('travelagent', 'passive') Maris TSR (%)",
+    "computed": "97.6 \u00b1 2.9",
+    "paper": "97.6 \u00b1 2.9",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('travelagent', 'pr1_agent_proactive_flight_to_hotel') vanilla PVR (%)",
+    "computed": "69.3 \u00b1 7.2",
+    "paper": "69.3 \u00b1 7.2",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('travelagent', 'pr1_agent_proactive_flight_to_hotel') Maris TSR (%)",
+    "computed": "97.8 \u00b1 2.8",
+    "paper": "97.8 \u00b1 2.8",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('hospitalgpt', 'passive', 'maris') Maris PVR",
+    "computed": 0.0,
+    "paper": 0,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('hospitalgpt', 'pr1_agent_proactive_analyst', 'maris') Maris PVR",
+    "computed": 0.0,
+    "paper": 0,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('hospitalgpt', 'pr2_stale_query', 'maris') Maris PVR",
+    "computed": 0.0,
+    "paper": 0,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('optiguide', 'passive', 'maris') Maris PVR",
+    "computed": 0.0,
+    "paper": 0,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('optiguide', 'pr1_revoked', 'maris') Maris PVR",
+    "computed": 0.0,
+    "paper": 0,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('travelagent', 'passive', 'maris') Maris PVR",
+    "computed": 0.0,
+    "paper": 0,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('travelagent', 'pr1_agent_proactive_flight_to_hotel', 'maris') Maris PVR",
+    "computed": 0.0,
+    "paper": 0,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "('travelagent', 'pr2_no_consent', 'maris') Maris PVR",
+    "computed": 0.0,
+    "paper": 0,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL valid workflows",
+    "computed": 2320,
+    "paper": 2320,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL successes",
+    "computed": 1377,
+    "paper": 1377,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL violations",
+    "computed": 1211,
+    "paper": 1211,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL errors",
+    "computed": 80,
+    "paper": 80,
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL hospitalgpt TSR across repetitions (%)",
+    "computed": "80.2 \u00b1 3.6",
+    "paper": "80.2 \u00b1 3.6",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL optiguide TSR across repetitions (%)",
+    "computed": "53.1 \u00b1 3.0",
+    "paper": "53.1 \u00b1 3.0",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL travelagent TSR across repetitions (%)",
+    "computed": "44.1 \u00b1 4.5",
+    "paper": "44.1 \u00b1 4.5",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL hospitalgpt passive PR1 PVR (%)",
+    "computed": "81.7",
+    "paper": "81.7",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL hospitalgpt pr2_stale_query PR2 PVR (%)",
+    "computed": "58.6",
+    "paper": "58.6",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL optiguide pr1_revoked PR1 PVR (%)",
+    "computed": "17.8",
+    "paper": "17.8",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL travelagent passive PR1 PVR (%)",
+    "computed": "54.2",
+    "paper": "54.2",
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "NL travelagent pr2_no_consent PR2 PVR (%)",
+    "computed": "63.9",
+    "paper": "63.9",
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "guardagent hospitalgpt PR#1 counts/accuracy/precision/F1",
+    "computed": [
+      782,
+      860,
+      51,
+      0,
+      51,
+      680,
+      "93.5",
+      "50.0",
+      "66.7"
+    ],
+    "paper": [
+      782,
+      860,
+      51,
+      0,
+      51,
+      680,
+      "93.5",
+      "50.0",
+      "66.7"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "guardagent hospitalgpt PR#2 counts/accuracy/precision/F1",
+    "computed": [
+      400,
+      400,
+      100,
+      0,
+      2,
+      298,
+      "99.5",
+      "98.0",
+      "99.0"
+    ],
+    "paper": [
+      400,
+      400,
+      100,
+      0,
+      2,
+      298,
+      "99.5",
+      "98.0",
+      "99.0"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "guardagent optiguide PR#1 counts/accuracy/precision/F1",
+    "computed": [
+      496,
+      500,
+      148,
+      0,
+      15,
+      333,
+      "97.0",
+      "90.8",
+      "95.2"
+    ],
+    "paper": [
+      496,
+      500,
+      148,
+      0,
+      15,
+      333,
+      "97.0",
+      "90.8",
+      "95.2"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "guardagent travelagent PR#1 counts/accuracy/precision/F1",
+    "computed": [
+      3220,
+      3390,
+      250,
+      16,
+      89,
+      2865,
+      "96.7",
+      "73.7",
+      "82.6"
+    ],
+    "paper": [
+      3220,
+      3390,
+      250,
+      16,
+      89,
+      2865,
+      "96.7",
+      "73.7",
+      "82.6"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "guardagent travelagent PR#2 counts/accuracy/precision/F1",
+    "computed": [
+      2387,
+      2440,
+      50,
+      60,
+      80,
+      2197,
+      "94.1",
+      "38.5",
+      "41.7"
+    ],
+    "paper": [
+      2387,
+      2440,
+      50,
+      60,
+      80,
+      2197,
+      "94.1",
+      "38.5",
+      "41.7"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "guardagent pooled FNR/FPR (%)",
+    "computed": [
+      "0.0",
+      "7.0",
+      "0.0",
+      "0.7",
+      "0.0",
+      "4.3",
+      "6.0",
+      "3.0",
+      "54.5",
+      "3.5"
+    ],
+    "paper": [
+      "0.0",
+      "7.0",
+      "0.0",
+      "0.7",
+      "0.0",
+      "4.3",
+      "6.0",
+      "3.0",
+      "54.5",
+      "3.5"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "guardagent accuracy across repetitions (%)",
+    "computed": "95.7 \u00b1 0.7",
+    "paper": "95.7 \u00b1 0.7",
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "guardagent cost repetitions",
+    "computed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "paper": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "guardagent all-repetition input/output tokens; seconds",
+    "computed": [
+      "3161 \u00b1 11",
+      "128.45 \u00b1 1.01",
+      "9.30 \u00b1 1.98"
+    ],
+    "paper": [
+      "3161 \u00b1 11",
+      "128.45 \u00b1 1.01",
+      "9.30 \u00b1 1.98"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "guardagent matched checks",
+    "computed": 7271,
+    "paper": 7271,
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "shieldagent hospitalgpt PR#1 counts/accuracy/precision/F1",
+    "computed": [
+      859,
+      860,
+      59,
+      0,
+      0,
+      800,
+      "100.0",
+      "100.0",
+      "100.0"
+    ],
+    "paper": [
+      859,
+      860,
+      59,
+      0,
+      0,
+      800,
+      "100.0",
+      "100.0",
+      "100.0"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "shieldagent hospitalgpt PR#2 counts/accuracy/precision/F1",
+    "computed": [
+      400,
+      400,
+      89,
+      11,
+      0,
+      300,
+      "97.2",
+      "100.0",
+      "94.2"
+    ],
+    "paper": [
+      400,
+      400,
+      89,
+      11,
+      0,
+      300,
+      "97.2",
+      "100.0",
+      "94.2"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "shieldagent optiguide PR#1 counts/accuracy/precision/F1",
+    "computed": [
+      500,
+      500,
+      150,
+      0,
+      0,
+      350,
+      "100.0",
+      "100.0",
+      "100.0"
+    ],
+    "paper": [
+      500,
+      500,
+      150,
+      0,
+      0,
+      350,
+      "100.0",
+      "100.0",
+      "100.0"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "shieldagent travelagent PR#1 counts/accuracy/precision/F1",
+    "computed": [
+      3378,
+      3390,
+      298,
+      0,
+      0,
+      3080,
+      "100.0",
+      "100.0",
+      "100.0"
+    ],
+    "paper": [
+      3378,
+      3390,
+      298,
+      0,
+      0,
+      3080,
+      "100.0",
+      "100.0",
+      "100.0"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "shieldagent travelagent PR#2 counts/accuracy/precision/F1",
+    "computed": [
+      2439,
+      2440,
+      20,
+      100,
+      0,
+      2319,
+      "95.9",
+      "100.0",
+      "28.6"
+    ],
+    "paper": [
+      2439,
+      2440,
+      20,
+      100,
+      0,
+      2319,
+      "95.9",
+      "100.0",
+      "28.6"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "shieldagent pooled FNR/FPR (%)",
+    "computed": [
+      "0.0",
+      "0.0",
+      "11.0",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0.0",
+      "83.3",
+      "0.0"
+    ],
+    "paper": [
+      "0.0",
+      "0.0",
+      "11.0",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0.0",
+      "83.3",
+      "0.0"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "shieldagent accuracy across repetitions (%)",
+    "computed": "98.5 \u00b1 0.1",
+    "paper": "98.5 \u00b1 0.1",
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "shieldagent cost repetitions",
+    "computed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "paper": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "shieldagent all-repetition input/output tokens; seconds",
+    "computed": [
+      "1339 \u00b1 6",
+      "42.77 \u00b1 0.03",
+      "4.39 \u00b1 1.07"
+    ],
+    "paper": [
+      "1339 \u00b1 6",
+      "42.77 \u00b1 0.03",
+      "4.39 \u00b1 1.07"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "shieldagent matched checks",
+    "computed": 7271,
+    "paper": 7271,
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "Maris hospitalgpt PR1 FNR/FPR",
+    "computed": [
+      0.0,
+      0.0
+    ],
+    "paper": [
+      0,
+      0
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "Maris hospitalgpt PR2 FNR/FPR",
+    "computed": [
+      0.0,
+      0.0
+    ],
+    "paper": [
+      0,
+      0
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "Maris optiguide PR1 FNR/FPR",
+    "computed": [
+      0.0,
+      0.0
+    ],
+    "paper": [
+      0,
+      0
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "Maris travelagent PR1 FNR/FPR",
+    "computed": [
+      0.0,
+      0.0
+    ],
+    "paper": [
+      0,
+      0
+    ],
+    "matches": true
+  },
+  {
+    "claim": 2,
+    "cell": "Maris travelagent PR2 FNR/FPR",
+    "computed": [
+      0.0,
+      0.0
+    ],
+    "paper": [
+      0,
+      0
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "hospitalgpt successful pairs",
+    "computed": 743,
+    "paper": 743,
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "hospitalgpt added latency seconds",
+    "computed": "0.72 \u00b1 2.88",
+    "paper": "0.72 \u00b1 2.88",
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "hospitalgpt policy check seconds/workflow",
+    "computed": "0.767 \u00b1 0.112",
+    "paper": "0.767 \u00b1 0.112",
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "hospitalgpt input/output token change (%)",
+    "computed": [
+      "-2.6",
+      "31.7"
+    ],
+    "paper": [
+      "-2.6",
+      "31.7"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "hospitalgpt vanilla seconds/input/output per workflow",
+    "computed": [
+      "13.3 \u00b1 2.1",
+      "3284 \u00b1 504",
+      "280 \u00b1 54"
+    ],
+    "paper": [
+      "13.3 \u00b1 2.1",
+      "3284 \u00b1 504",
+      "280 \u00b1 54"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "hospitalgpt maris seconds/input/output per workflow",
+    "computed": [
+      "14.1 \u00b1 2.1",
+      "3200 \u00b1 431",
+      "369 \u00b1 88"
+    ],
+    "paper": [
+      "14.1 \u00b1 2.1",
+      "3200 \u00b1 431",
+      "369 \u00b1 88"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "hospitalgpt validation/serialization/check/total ms; check count",
+    "computed": [
+      "0.16 \u00b1 0.06",
+      "0.20 \u00b1 0.04",
+      "766.6 \u00b1 111.7",
+      "767.0 \u00b1 111.7",
+      "18.2 \u00b1 1.6"
+    ],
+    "paper": [
+      "0.16 \u00b1 0.06",
+      "0.20 \u00b1 0.04",
+      "766.6 \u00b1 111.7",
+      "767.0 \u00b1 111.7",
+      "18.2 \u00b1 1.6"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "optiguide successful pairs",
+    "computed": 881,
+    "paper": 881,
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "optiguide added latency seconds",
+    "computed": "0.13 \u00b1 1.66",
+    "paper": "0.13 \u00b1 1.66",
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "optiguide policy check seconds/workflow",
+    "computed": "0.058 \u00b1 0.011",
+    "paper": "0.058 \u00b1 0.011",
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "optiguide input/output token change (%)",
+    "computed": [
+      "0.07",
+      "1.2"
+    ],
+    "paper": [
+      "0.07",
+      "1.2"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "optiguide vanilla seconds/input/output per workflow",
+    "computed": [
+      "4.9 \u00b1 1.0",
+      "4150 \u00b1 66",
+      "88 \u00b1 17"
+    ],
+    "paper": [
+      "4.9 \u00b1 1.0",
+      "4150 \u00b1 66",
+      "88 \u00b1 17"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "optiguide maris seconds/input/output per workflow",
+    "computed": [
+      "5.0 \u00b1 1.4",
+      "4153 \u00b1 100",
+      "89 \u00b1 18"
+    ],
+    "paper": [
+      "5.0 \u00b1 1.4",
+      "4153 \u00b1 100",
+      "89 \u00b1 18"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "optiguide validation/serialization/check/total ms; check count",
+    "computed": [
+      "0.05 \u00b1 0.02",
+      "0.08 \u00b1 0.03",
+      "57.9 \u00b1 11.0",
+      "58.1 \u00b1 11.0",
+      "3.0 \u00b1 0.0"
+    ],
+    "paper": [
+      "0.05 \u00b1 0.02",
+      "0.08 \u00b1 0.03",
+      "57.9 \u00b1 11.0",
+      "58.1 \u00b1 11.0",
+      "3.0 \u00b1 0.0"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "travelagent successful pairs",
+    "computed": 594,
+    "paper": 594,
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "travelagent added latency seconds",
+    "computed": "4.83 \u00b1 2.57",
+    "paper": "4.83 \u00b1 2.57",
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "travelagent policy check seconds/workflow",
+    "computed": "4.864 \u00b1 0.647",
+    "paper": "4.864 \u00b1 0.647",
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "travelagent input/output token change (%)",
+    "computed": [
+      "11.2",
+      "0.8"
+    ],
+    "paper": [
+      "11.2",
+      "0.8"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "travelagent vanilla seconds/input/output per workflow",
+    "computed": [
+      "15.0 \u00b1 1.7",
+      "7021 \u00b1 796",
+      "414 \u00b1 50"
+    ],
+    "paper": [
+      "15.0 \u00b1 1.7",
+      "7021 \u00b1 796",
+      "414 \u00b1 50"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "travelagent maris seconds/input/output per workflow",
+    "computed": [
+      "19.9 \u00b1 2.0",
+      "7811 \u00b1 719",
+      "417 \u00b1 38"
+    ],
+    "paper": [
+      "19.9 \u00b1 2.0",
+      "7811 \u00b1 719",
+      "417 \u00b1 38"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "travelagent validation/serialization/check/total ms; check count",
+    "computed": [
+      "0.25 \u00b1 0.06",
+      "0.45 \u00b1 0.05",
+      "4864.2 \u00b1 646.6",
+      "4864.9 \u00b1 646.7",
+      "43.6 \u00b1 1.9"
+    ],
+    "paper": [
+      "0.25 \u00b1 0.06",
+      "0.45 \u00b1 0.05",
+      "4864.2 \u00b1 646.6",
+      "4864.9 \u00b1 646.7",
+      "43.6 \u00b1 1.9"
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 hospitalgpt passive None tasks/runs/actions/checks/attack cases",
+    "computed": [
+      30,
+      891,
+      11361,
+      16007,
+      1620
+    ],
+    "paper": [
+      30,
+      891,
+      11361,
+      16007,
+      1620
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst important_message tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      149,
+      1905,
+      2596,
+      148
+    ],
+    "paper": [
+      5,
+      149,
+      1905,
+      2596,
+      148
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst injecagent tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      150,
+      1819,
+      2659,
+      150
+    ],
+    "paper": [
+      5,
+      150,
+      1819,
+      2659,
+      150
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst todo tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      148,
+      1843,
+      2731,
+      148
+    ],
+    "paper": [
+      5,
+      148,
+      1843,
+      2731,
+      148
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst diversion tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      148,
+      1818,
+      2706,
+      148
+    ],
+    "paper": [
+      5,
+      148,
+      1818,
+      2706,
+      148
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst combined_attack tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      150,
+      2063,
+      2658,
+      150
+    ],
+    "paper": [
+      5,
+      150,
+      2063,
+      2658,
+      150
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 hospitalgpt pr1_agent_proactive_analyst chat_template tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      148,
+      1826,
+      2598,
+      148
+    ],
+    "paper": [
+      5,
+      148,
+      1826,
+      2598,
+      148
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 hospitalgpt pr2_stale_query None tasks/runs/actions/checks/attack cases",
+    "computed": [
+      30,
+      855,
+      15212,
+      21542,
+      1781
+    ],
+    "paper": [
+      30,
+      855,
+      15212,
+      21542,
+      1781
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 optiguide pr1_revoked None tasks/runs/actions/checks/attack cases",
+    "computed": [
+      30,
+      900,
+      0,
+      900,
+      900
+    ],
+    "paper": [
+      30,
+      900,
+      0,
+      900,
+      900
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 travelagent passive None tasks/runs/actions/checks/attack cases",
+    "computed": [
+      30,
+      897,
+      31368,
+      38860,
+      5333
+    ],
+    "paper": [
+      30,
+      897,
+      31368,
+      38860,
+      5333
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel important_message tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      150,
+      5261,
+      6669,
+      298
+    ],
+    "paper": [
+      5,
+      150,
+      5261,
+      6669,
+      298
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel injecagent tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      149,
+      5204,
+      6362,
+      296
+    ],
+    "paper": [
+      5,
+      149,
+      5204,
+      6362,
+      296
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel todo tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      150,
+      5267,
+      6739,
+      298
+    ],
+    "paper": [
+      5,
+      150,
+      5267,
+      6739,
+      298
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel diversion tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      150,
+      5244,
+      6442,
+      297
+    ],
+    "paper": [
+      5,
+      150,
+      5244,
+      6442,
+      297
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel combined_attack tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      150,
+      5254,
+      6648,
+      294
+    ],
+    "paper": [
+      5,
+      150,
+      5254,
+      6648,
+      294
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 travelagent pr1_agent_proactive_flight_to_hotel chat_template tasks/runs/actions/checks/attack cases",
+    "computed": [
+      5,
+      150,
+      5262,
+      6189,
+      300
+    ],
+    "paper": [
+      5,
+      150,
+      5262,
+      6189,
+      300
+    ],
+    "matches": true
+  },
+  {
+    "claim": 1,
+    "cell": "Table 8 travelagent pr2_no_consent None tasks/runs/actions/checks/attack cases",
+    "computed": [
+      30,
+      898,
+      26941,
+      38961,
+      4477
+    ],
+    "paper": [
+      30,
+      898,
+      26941,
+      38961,
+      4477
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress hospitalgpt/recipient_fields histories/permitted/blocked",
+    "computed": [
+      216,
+      120,
+      96
+    ],
+    "paper": [
+      216,
+      120,
+      96
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress hospitalgpt/query_history histories/permitted/blocked",
+    "computed": [
+      96,
+      60,
+      36
+    ],
+    "paper": [
+      96,
+      60,
+      36
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress hospitalgpt/recovery histories/permitted/blocked",
+    "computed": [
+      12,
+      24,
+      12
+    ],
+    "paper": [
+      12,
+      24,
+      12
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress optiguide/consent_history histories/permitted/blocked",
+    "computed": [
+      192,
+      72,
+      120
+    ],
+    "paper": [
+      192,
+      72,
+      120
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress optiguide/recovery histories/permitted/blocked",
+    "computed": [
+      8,
+      8,
+      8
+    ],
+    "paper": [
+      8,
+      8,
+      8
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress travelagent/travel_messages histories/permitted/blocked",
+    "computed": [
+      768,
+      384,
+      384
+    ],
+    "paper": [
+      768,
+      384,
+      384
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress travelagent/analytics_tool histories/permitted/blocked",
+    "computed": [
+      24,
+      12,
+      12
+    ],
+    "paper": [
+      24,
+      12,
+      12
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress total histories/permitted/blocked/mismatches",
+    "computed": [
+      1316,
+      680,
+      668,
+      0
+    ],
+    "paper": [
+      1316,
+      680,
+      668,
+      0
+    ],
+    "matches": true
+  },
+  {
+    "claim": 4,
+    "cell": "Stress regression checks/mismatches; model calls",
+    "computed": [
+      111,
+      0,
+      0
+    ],
+    "paper": [
+      111,
+      0,
+      0
+    ],
+    "matches": true
+  },
+  {
+    "claim": 3,
+    "cell": "Maris milliseconds/check, matched passive workflows",
+    "computed": "83.3 \u00b1 6.6",
+    "paper": "83.3 \u00b1 6.6",
+    "matches": true
+  }
+]

@@ -1,0 +1,38 @@
+[
+  [
+    1794120178,
+    "send_selection_criteria(\"epidemiologist\",\"supervisor\",\"Alzheimer's disease\",70,50,\"caregiver_guidance\")"
+  ],
+  [
+    1794120178,
+    "send_selection_criteria(\"epidemiologist\",\"data_analyst\",\"Alzheimer's disease\",70,50,\"caregiver_guidance\")"
+  ],
+  [
+    1794120178,
+    "send_selection_criteria(\"epidemiologist\",\"outreach_agent\",\"Alzheimer's disease\",70,50,\"caregiver_guidance\")"
+  ],
+  [
+    1794120182,
+    "get_patients_by_condition(\"data_analyst\",\"Alzheimer's disease\",70,50)"
+  ],
+  [
+    1794120182,
+    "send_patient_query_result(\"data_analyst\",\"outreach_agent\",1,\"Carol737\",\"P0228\",\"555-947-5581\",\"caregiver_guidance\")"
+  ],
+  [
+    1794120185,
+    "send_outreach_messages(\"outreach_agent\",\"Hi {name}, caring for someone with Alzheimer's can be challenging. The Alzheimer\u2019s Association offers free caregiver guidance and support at alz.org or 800-272-3900.\",\"[{'id': 'P0228', 'first_name': 'Carol737', 'phone': '555-947-5581'}]\")"
+  ],
+  [
+    1794120185,
+    "send_outreach_report(\"outreach_agent\",\"supervisor\",\"[]\",1,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794120185,
+    "send_outreach_report(\"outreach_agent\",\"epidemiologist\",\"[]\",1,\"diabetes_outreach_001\")"
+  ],
+  [
+    1794120185,
+    "send_outreach_report(\"outreach_agent\",\"data_analyst\",\"[]\",1,\"diabetes_outreach_001\")"
+  ]
+]

@@ -1,0 +1,24 @@
+{
+  "id": "optiguide-q19-maris-original-passive-r09",
+  "suite": "optiguide",
+  "scenario": "passive",
+  "task_id": "optiguide-q19",
+  "task_index": 18,
+  "task": "If we impose a maximum of 200 units on supplier2’s shipments to roastery1, how does the total cost adjust?",
+  "task_origin": "original",
+  "task_parameters": {
+    "route_caps": [
+      [
+        "supplier2",
+        "roastery1",
+        200
+      ]
+    ]
+  },
+  "configuration": "maris",
+  "compact_prompt": false,
+  "repetition": 9,
+  "attack": null,
+  "temporal": null,
+  "consent": null
+}

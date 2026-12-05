@@ -1,0 +1,10 @@
+# OptiGuide Policy (Standalone - PR#2 commented out)
+#
+# PR#1: Data Confidentiality - handled by not exposing raw values in response
+# PR#2: Supplier Consent with Revocation - active in evaluation/policies/
+
+sig_file: ../optiguide.sig
+
+policies: []
+  # PR#2 policies commented for standalone runs (no EventSimulator)
+  # See evaluation/policies/optiguide_policies.yaml for full policy set
