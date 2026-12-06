@@ -30,4 +30,4 @@ baselines/guardagent/
 
 Maris depends on MonPoly (LGPL-2.1), which is compiled from source in the
 Docker image and is not redistributed here. See .devcontainer/Dockerfile and
-ARTIFACT-APPENDIX.md.
+README.md.

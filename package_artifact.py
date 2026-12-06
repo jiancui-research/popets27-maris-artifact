@@ -3,7 +3,7 @@
 import argparse,shutil
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
-FILES=('README.md','ARTIFACT-APPENDIX.md','VALIDATION.md','LICENSE','NOTICE','.env.example','.gitignore','pyproject.toml','uv.lock','reproduce_artifact.py','reproduce_paper.py','package_artifact.py')
+FILES=('README.md','VALIDATION.md','LICENSE','NOTICE','.env.example','.gitignore','pyproject.toml','uv.lock','reproduce_artifact.py','reproduce_paper.py','package_artifact.py')
 DIRS=('src','tests','evaluation','examples','baselines','benchmarks','policy_generation','usecase_hospitalgpt','usecase_hospitalgpt_langgraph','usecase_optiguide','usecase_travelagent','.devcontainer')
 EXCLUDE={'.venv','__pycache__','.pytest_cache','.ruff_cache','.DS_Store','.env','logs','backup','.git','node_modules','vendored'}
 def export(out):
